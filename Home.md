@@ -45,7 +45,7 @@ How to download your log files after an event.
 * [RobotX Interactive Preparation](https://github.com/osrf/vrx/wiki/RobotX_Interactive_Preparation): Information to get ready for tutorials and hackathon.
 * Tutorial 1: [Building Custom RobotX Worlds](https://github.com/osrf/vrx/wiki/tutorials-rxi-custom_worlds)
 * Tutorial 2: [Simulating Multiple USVs](https://github.com/osrf/vrx/wiki/tutorials-rxi-multivehicle)
-* [Hackathon - WAMV Command](https://github.com/osrf/vrx/wiki/tutorials/rxi-hackathon_2019)
+* [Hackathon - WAMV Command](https://github.com/osrf/vrx/wiki/tutorials-rxi-hackaton_2019)
 
 ## Additional Resources
 

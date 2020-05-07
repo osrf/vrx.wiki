@@ -7,7 +7,7 @@ The [VRX Tasks: Examples](https://github.com/osrf/vrx/wiki/tutorials-vrx_tasks_2
  1. How to locally test each task with multiple trials
  1. How to evaluate and verify your performance
 
-For this tutorial, all of your testing will be done locally, on the host machine or a local docker container.  For the actual competition, these solutions will be evaluated automatically.  If you are interested in testing that aspect of the evaluation, you can setup your own evaluation setup, equivalent to the one used in the competition, using the tools describe in the [vrx-docker repository](https://github.com/osrf/vrx-docker/blob/master/).
+For this tutorial, all of your testing will be done locally, on the host machine or a local docker container.  For the actual competition, these solutions will be evaluated automatically.  If you are interested in testing that aspect of the evaluation, you can setup your own evaluation setup, equivalent to the one used in the competition, using the tools describe in the [vrx-docker repository](https://github.com/osrf/vrx-docker/).
 
 
 ## Example Trials ##

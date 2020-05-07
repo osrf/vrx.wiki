@@ -6,7 +6,7 @@ These instructions contain information for preparing your system environment.
 
 * Because the simulation uses some relatively new (as of winter 2019) features in ROS and Gazebo, it is highly recommended that you upgrade the packages installed on your system:
 
-```
+```bash
 $ sudo apt update
 $ sudo apt full-upgrade
 ```
@@ -28,26 +28,22 @@ $ sudo apt install cmake mercurial git ruby libeigen3-dev ${GAZ} lib${GAZ}-dev p
 
 # Option 1: Install our pre-built package
 
-```
-#!bash
-
-    $ sudo apt install ros-melodic-vrx-gazebo
+```bash
+$ sudo apt install ros-melodic-vrx-gazebo
 ```
 
 ## To test:
 
 * Source the ROS `setup.bash` file*****:
 
-```
-#!bash
-    $ source /opt/ros/melodic/setup.bash
+```bash
+$ source /opt/ros/melodic/setup.bash
 ```
 
 * Launch the VRX simulation with a simple world:
 
-```
-#!bash
-    $ roslaunch vrx_gazebo sandisland.launch
+```bash
+$ roslaunch vrx_gazebo sandisland.launch
 ```
 
 
@@ -56,52 +52,44 @@ $ sudo apt install cmake mercurial git ruby libeigen3-dev ${GAZ} lib${GAZ}-dev p
 * Now build a workspace for VRX. If you are familiar with ROS catkin
 workspaces, this is a similar concept. The steps to setup the workspace are:
 
-```
-#!bash
-
-    $ mkdir -p ~/vrx_ws/src
-    $ cd ~/vrx_ws/src
+```bash
+$ mkdir -p ~/vrx_ws/src
+$ cd ~/vrx_ws/src
 ```
 
 * Clone the VRX repository:
 
-```
-#!bash
-    $ hg clone https://bitbucket.org/osrf/vrx
+```bash
+$ hg clone https://bitbucket.org/osrf/vrx
 ```
 
 ## Build instructions ##
 
 * Source the ROS `setup.bash` file:
 
-```
-#!bash
-
-    $ source /opt/ros/melodic/setup.bash
+```bash
+$ source /opt/ros/melodic/setup.bash
 ```
 
 * Build all the software:
 
-```
-#!bash
-    $ cd ~/vrx_ws
-    $ catkin_make
+```bash
+$ cd ~/vrx_ws
+$ catkin_make
 ```
 
 ## To test:
 
 * Source the VRX `setup.bash` file*****:
 
-```
-#!bash
-    $ source  ~/vrx_ws/devel/setup.bash
+```bash
+$ source  ~/vrx_ws/devel/setup.bash
 ```
 
 * Launch the VRX simulation with a simple world:
 
-```
-#!bash
-    $ roslaunch vrx_gazebo sandisland.launch
+```bash
+$ roslaunch vrx_gazebo sandisland.launch
 ```
 
-*****Remember to run this command every time you open a new terminal.
+*Remember to run this command every time you open a new terminal.

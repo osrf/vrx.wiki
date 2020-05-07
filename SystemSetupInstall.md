@@ -80,7 +80,7 @@ $ catkin_make
 
 ## To test:
 
-* Source the VRX `setup.bash` file*****:
+* Source the VRX `setup.bash` file*:
 
 ```bash
 $ source  ~/vrx_ws/devel/setup.bash

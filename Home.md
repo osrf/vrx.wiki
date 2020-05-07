@@ -18,7 +18,7 @@ OCEANS 2019 conference paper, "Toward Maritime Robotic Simulation in Gazebo".
 ```
 
 
-## [Tutorials](https://bitbucket.org/osrf/vrx/wiki/tutorials)
+## [Tutorials](https://github.com/osrf/vrx/wiki/tutorials)
 A set of tutorials to help you get started with VRX.
 
 ## VRX Challenge 2019 Events and Deadlines

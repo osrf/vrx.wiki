@@ -2,7 +2,7 @@
 
 This is the entry point for teams participating in the VRX.  For programmatic information (registration, rules, technical guide, etc.) see the [RobotX VRX]( https://www.robotx.org/index.php/about/about-virtual-robotx) main page.
 
-## [Documentation](https://bitbucket.org/osrf/vrx/wiki/documentation)
+## [Documentation](https://github.com/osrf/vrx/wiki/documentation)
 VRX documents, system requirements and theory of operation for Gazebo plugins. 
 
 OCEANS 2019 conference paper, "Toward Maritime Robotic Simulation in Gazebo".

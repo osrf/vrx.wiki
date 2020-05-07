@@ -1,6 +1,6 @@
 # Virtual RobotX (VRX)
 
-This is the entry point for teams participating in the VRX.  For programmatic information (registration, rules, technical guide, etc.) see the [RobotX VRX]( https://www.robotx.org/index.php/about/about-virtual-robotx) main page.
+This is the entry point for teams participating in the VRX.  For programmatic information (registration, rules, technical guide, etc.) see the [RobotX VRX](https://robonationforum.vbulletin.net/forum/robotx/virtual-robotx-aa) forum.
 
 ## [Documentation](https://github.com/osrf/vrx/wiki/documentation)
 VRX documents, system requirements and theory of operation for Gazebo plugins. 

@@ -2,7 +2,7 @@
 
 You will need to install Docker:
 
-* [Install Docker](https://bitbucket.org/osrf/vrx/wiki/tutorials/installDocker)
+* [Install Docker](https://github.com/osrf/vrx/wiki/tutorials/installDocker)
     * [**Optional**: Install Nvidia Docker](https://bitbucket.org/osrf/vrx/wiki/tutorials/installNvidiaDocker) The simulation will run faster using a GPU.  If you computer has an NVIDIA GPU, and you'd like to make the GPU available to the container running the simulation, follow these directions.
 
 There are two options for running a VRX Docker Image:

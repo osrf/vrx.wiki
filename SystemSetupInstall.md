@@ -7,8 +7,6 @@ These instructions contain information for preparing your system environment.
 * Because the simulation uses some relatively new (as of winter 2019) features in ROS and Gazebo, it is highly recommended that you upgrade the packages installed on your system:
 
 ```
-#!bash
-
     $ sudo apt update
     $ sudo apt full-upgrade
 ```

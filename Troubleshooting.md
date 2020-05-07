@@ -3,8 +3,7 @@
 *  [Adding a package with network trouble](#Adding-a-package-with-network-trouble)
 *  [Network trouble](#Network-trouble)
 *  [ROS key issues](#ROS-key-issues)
-*  [How to update existing docker container - perhaps adding some packages](#)
-
+*  [How to update existing docker container](#How-to-update-existing-docker-container)
 
 # Setup and Install #
 
@@ -152,7 +151,7 @@ W: An error occurred during the signature verification. The repository is not up
 Which is a non-docker specific issue described here: https://answers.ros.org/question/325039/apt-update-fails-cannot-install-pkgs-key-not-working/
 
 
-# How to update existing docker container - perhaps adding some packages #
+# How to update existing docker container #
 
 These instructions are a bit specific  to BSB's setup.
 

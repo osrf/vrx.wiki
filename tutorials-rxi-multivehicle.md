@@ -15,7 +15,7 @@ The following resources and reference discuss the use of namespaces and remappin
 
 ### RXI package
 
-We will be using the same RXI ROS Package as we work through this scenario.  The previous tutorial ,[Custom Worlds](https://github.com/osrf/vrx/wiki/tutorials-rxi-custom_worlds), describes setting up that tutorial in your VRX catkin workspace.  We will continue to assume that this ROS package is located in `~/vrx_ws/src/vrx`.
+We will be using the same RXI ROS Package as we work through this scenario.  The previous tutorial, [Custom Worlds](https://github.com/osrf/vrx/wiki/tutorials-rxi-custom_worlds), describes setting up that tutorial in your VRX catkin workspace.  We will continue to assume that this ROS package is located in `~/vrx_ws/src/vrx`.
 
 ### Start with working launch file
 

@@ -52,7 +52,7 @@ As of June 30 2019, we have added thruster articulation control functionality to
 
 If you are using the Logitech F310 with the default configuration, make sure the [Mode light](http://support.logitech.com/en_my/article/21691?product=a0qi00000069ueWAAQ) is unlit.
 
-If you are using a different input device compatible with the joy package, you can edit the [diffdrive.yaml](https://bitbucket.org/osrf/vrx/blob/master/vrx_gazebo/config/diffdrive.yaml) configuration file so that the pertinent axis of your device are used.
+If you are using a different input device compatible with the joy package, you can edit the [diffdrive.yaml](https://github.com/osrf/vrx/blob/master/vrx_gazebo/config/diffdrive.yaml) configuration file so that the pertinent axis of your device are used.
 
 ## Programmatic ##
 

@@ -4,7 +4,7 @@
 
 ```bash
 $ mkdir -p ~/vrx/docker && cd ~/vrx/docker
-$ wget https://bitbucket.org/osrf/vrx/raw/default/docker/run.bash
+$ wget https://raw.githubusercontent.com/osrf/vrx/master/docker/run.bash
 $ chmod u+x run.bash
 ```
 

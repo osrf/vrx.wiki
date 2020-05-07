@@ -4,7 +4,7 @@ We recommend following the tutorials in numerical order as each one builds off t
 
 1. System Setup: Guides for configuring your personal PC and installing software for VRX.  Make sure to review the [System Requirements](https://github.com/osrf/vrx/wiki/system_requirements) before you begin.
 
-    * [Install on Host](https://github.com/osrf/vrx/wiki/SystemSetupInstall): Install ROS, Gazebo and the current VRX repositories on your Ubuntu host.  Use this option if your computer satisfies all of the hardware requirements in [System Requirements](https://github.com/osrf/vrx/wiki/system_requirements) and you are willing to setup your system with the specific version of Ubuntu/ROS/Gazebo for VRX.
+    * [Install on Host](https://github.com/osrf/vrx/wiki/tutorials/SystemSetupInstall): Install ROS, Gazebo and the current VRX repositories on your Ubuntu host.  Use this option if your computer satisfies all of the hardware requirements in [System Requirements](https://github.com/osrf/vrx/wiki/system_requirements) and you are willing to setup your system with the specific version of Ubuntu/ROS/Gazebo for VRX.
 
     * [Run Using Docker](https://github.com/osrf/vrx/wiki/tutorials/SystemSetupDocker): Install Docker on your Linux host and run ROS, Gazebo and the latest VRX code within a Docker container.  Use this option if you are using the same host for many development projects that make use of different software environments, or just prefer to leave your host system untouched.
 

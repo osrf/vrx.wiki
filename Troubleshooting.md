@@ -1,6 +1,6 @@
 # Contents
 *  [Setup and install](#Setup-and-Install)
-*  [Adding a package - with network trouble](#Adding a package---with network trouble)
+*  [Adding a package with network trouble](#Adding-a-package-with-network-trouble)
 *  [Network trouble](#Network-trouble)
 *  [ROS key issues](#ROS-key-issues)
 *  [How to update existing docker container - perhaps adding some packages](#)
@@ -130,7 +130,7 @@ References:
  * https://stackoverflow.com/questions/24151129/docker-network-calls-fail-during-image-build-on-corporate-network
  * https://development.robinwinslow.uk/2016/06/23/fix-docker-networking-dns/
 
-# Adding a package  - with network trouble
+# Adding a package with network trouble
 
 We want to add a package - say iputils-ping so that we can use the ping command
 

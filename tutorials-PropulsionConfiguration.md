@@ -4,7 +4,7 @@ The effect of thrusters on the WAM-V is simulated by the [usv_gazebo_thrust_plug
 
 The image below illustrates a few possible thruster configurations.
 
-![Propulsion Options.png](https://bitbucket.org/repo/BgXLzgM/images/2101300599-Propulsion%20Options.png)
+![Propulsion Options.png](images/2101300599-Propulsion%20Options.png)
 
 The topics below illustrate how to run three of the four configurations.  The "Differential Thrust. Variable Angle" configuration is not currently supported.
 
@@ -20,7 +20,7 @@ roslaunch vrx_gazebo sandisland.launch
 
 The thruster configuration should like similar to the image below.
 
-![wamv_full_H.png](https://bitbucket.org/repo/BgXLzgM/images/3341119966-wamv_full_H.png)
+![wamv_full_H.png](images/3341119966-wamv_full_H.png)
 
 
 # "T": Differential Thrust with An Additional Lateral/Bow Thruster #
@@ -38,7 +38,7 @@ roslaunch vrx_gazebo sandisland.launch thrust_config:=T
 
 To generate a WAM-V propulsion/thruster configuration that looks like the image below.
 
-![wamv_full_t.png](https://bitbucket.org/repo/BgXLzgM/images/3753451461-wamv_full_t.png)
+![wamv_full_t.png](images/3753451461-wamv_full_t.png)
 
 
 
@@ -51,7 +51,7 @@ Using the same process describe above, we can add a new set of URDF descriptions
 roslaunch vrx_gazebo sandisland.launch thrust_config:=X
 ```
 
-![wamv_full_x.png](https://bitbucket.org/repo/BgXLzgM/images/1776480031-wamv_full_x.png)
+![wamv_full_x.png](images/1776480031-wamv_full_x.png)
 
 
-![wamv_full_x2.png](https://bitbucket.org/repo/BgXLzgM/images/2544748307-wamv_full_x2.png)
+![wamv_full_x2.png](images/2544748307-wamv_full_x2.png)

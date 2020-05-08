@@ -17,7 +17,7 @@ Start Gazebo and spawn WAM-V with propulsion and sensor configuration.
 ```
 roslaunch vrx_gazebo vrx.launch
 ```
-![vrx.jpg](https://bitbucket.org/repo/BgXLzgM/images/3012785430-vrx.jpg)
+![vrx.jpg](images/3012785430-vrx.jpg)
 
 ## Robot Localization
 
@@ -37,4 +37,4 @@ After executing both commands above, open a third terminal and start RViz with e
 roslaunch wamv_gazebo rviz_vrx.launch
 ```
 
-![rviz_vrx.png](https://bitbucket.org/repo/BgXLzgM/images/1103626992-rviz_vrx.png)
+![rviz_vrx.png](images/1103626992-rviz_vrx.png)

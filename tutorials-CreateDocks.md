@@ -117,4 +117,4 @@ The `layout` variable controls the layout of the dock. Feel free to modify this 
 
 * Insert your new dock by clicking on `Insert->my_dock_base`:
 
-![my_dock.png](https://bitbucket.org/repo/BgXLzgM/images/109597433-my_dock.png)
+![my_dock.png](images/109597433-my_dock.png)

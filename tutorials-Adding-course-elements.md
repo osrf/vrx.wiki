@@ -94,4 +94,4 @@ roslaunch vrx_gazebo sandisland.launch world:=`pwd`/my_world.world
 ```
 If everything went well, you should see three new objects added into Gazebo:
 
-![customobjects.png](https://bitbucket.org/repo/BgXLzgM/images/3874067301-customobjects.png)
+![customobjects.png](images/3874067301-customobjects.png)

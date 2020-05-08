@@ -6,7 +6,7 @@ Docking is a fundamental capability that is used for both Task 5 (Dock) and Task
 
 The [VRX Competition and Task Descriptions](https://github.com/osrf/vrx/wiki/documentation) defines the docking sequence at a high level.  Within the VRX simulation this is implemented using the [Gazebo ContainPlugin](http://gazebosim.org/tutorials?tut=contain_plugin&cat=plugins) which generates an event when the origin of the WAM-V enters or exits a set of "activation zones".  For each docking bay, two activation zones are included as illustrated in this image:
 
-![docking_ex.png](https://bitbucket.org/repo/BgXLzgM/images/2862828839-docking_ex.png)
+![docking_ex.png](images/2862828839-docking_ex.png)
 
 The Internal Activation Zone is used to determine when the WAM-V enters or exits the dock.  The External Activation Zone is used to make sure that the WAM-V exits the bay in the proper direction.  Successful docking consists of
 
@@ -21,7 +21,7 @@ The Internal Activation Zone is used to determine when the WAM-V enters or exits
 
 The diagram below describes this sequence as state transitions during docking maneuvers.
 
-![docking_states.png](https://bitbucket.org/repo/BgXLzgM/images/2431361064-docking_states.png)
+![docking_states.png](images/2431361064-docking_states.png)
 
 ## Activation Zone Visualization ##
 

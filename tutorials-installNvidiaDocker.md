@@ -43,4 +43,4 @@ $ docker run --runtime=nvidia --rm nvidia/cuda:9.1-devel nvidia-smi
 
 This command should print your GPU information, for example...
 
-![Screenshot from 2018-06-20 08-21-43.png](https://bitbucket.org/repo/BgXLzgM/images/403079041-Screenshot%20from%202018-06-20%2008-21-43.png)
+![Screenshot from 2018-06-20 08-21-43.png](images/403079041-Screenshot%20from%202018-06-20%2008-21-43.png)

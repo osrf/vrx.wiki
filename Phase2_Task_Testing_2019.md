@@ -123,15 +123,15 @@ Note: As discussed in the current VRX Competition and Task Descriptions document
 
 ### stationkeeping0.world ###
 
-![sk0.png](https://bitbucket.org/repo/BgXLzgM/images/2774369190-sk0.png)
+![sk0.png](images/2774369190-sk0.png)
 
 ### stationkeeping1.world ###
 
-![SK1.png](https://bitbucket.org/repo/BgXLzgM/images/70001950-SK1.png)
+![SK1.png](images/70001950-SK1.png)
 
 ### stationkeeping2.world ###
 
-![sk2.png](https://bitbucket.org/repo/BgXLzgM/images/1018026200-sk2.png)
+![sk2.png](images/1018026200-sk2.png)
 
 ## Task 2: Wayfinding ##
 The three example worlds provided for the Wayfinding task are as follows:
@@ -164,19 +164,19 @@ Note: As discussed in the current VRX Competition and Task Descriptions document
 
 Easy environment. Three waypoints, relatively close together.
 
-![wayfinding0.png](https://bitbucket.org/repo/BgXLzgM/images/1116678533-wayfinding0.png)
+![wayfinding0.png](images/1116678533-wayfinding0.png)
 
 ### wayfinding1.world ###
 
 Medium difficulty environment. Four waypoints, more widely dispersed.
 
-![wayfinding1.png](https://bitbucket.org/repo/BgXLzgM/images/33173320-wayfinding1.png)
+![wayfinding1.png](images/33173320-wayfinding1.png)
 
 ### wayfinding2.world ###
 
 Hard difficulty environment.  Five waypoints in a more challenging arrangement.
 
-![wayfinding2.png](https://bitbucket.org/repo/BgXLzgM/images/1278469224-wayfinding2.png)
+![wayfinding2.png](images/1278469224-wayfinding2.png)
 
 ## Task 3: Perception ##
 The three example worlds provided for the Perception task are as follows:
@@ -191,19 +191,19 @@ See below for screenshots showing the objects spawn in each trial.
 
 In this world, there is up to one object per trial.
 
-![perception_0.png](https://bitbucket.org/repo/BgXLzgM/images/851874491-perception_0.png)
+![perception_0.png](images/851874491-perception_0.png)
 
 ### perception1.world ###
 
 In this world, there is up to two objects per trial and even repeated models.
 
-![perception_1.png](https://bitbucket.org/repo/BgXLzgM/images/3018688757-perception_1.png)
+![perception_1.png](images/3018688757-perception_1.png)
 
 ### perception2.world ###
 
 In this world, there is up to six objects per trial, partial occlusions and objects at long distance.
 
-![perception_2.png](https://bitbucket.org/repo/BgXLzgM/images/1612892141-perception_2.png)
+![perception_2.png](images/1612892141-perception_2.png)
 
 ## Task 4: Navigation ##
 The three example worlds provided for the Navigation task are as follows:
@@ -218,19 +218,19 @@ See below for screenshots showing the arrangement of the navigation course in ea
 
 This is very similar to the RobotX navigation channel.
 
-![nav_0.png](https://bitbucket.org/repo/BgXLzgM/images/3581781577-nav_0.png)
+![nav_0.png](images/3581781577-nav_0.png)
 
 ### nav_challenge1.world ###
 
 This layout has low obstacle density.
 
-![nav_1.png](https://bitbucket.org/repo/BgXLzgM/images/2459925737-nav_1.png)
+![nav_1.png](images/2459925737-nav_1.png)
 
 ### nav_challenge2.world ###
 
 This is the hardest layout! Medium obstacle density.
 
-![nav_2.png](https://bitbucket.org/repo/BgXLzgM/images/3187437283-nav_2.png)
+![nav_2.png](images/3187437283-nav_2.png)
 
 
 ## Task 5: Dock ##
@@ -245,19 +245,19 @@ Three example worlds are supplied to represent three potential trials of the Doc
 
 Easy environment.  Correct bay is the red_cross directly ahead of the WAM-V in its initial position.
 
-![dock0.png](https://bitbucket.org/repo/BgXLzgM/images/81999219-dock0.png)
+![dock0.png](images/81999219-dock0.png)
 
 ### dock1.world ###
 
  Medium difficulty environment.  Correct bay is the green_triangle.
 
-![dock1.png](https://bitbucket.org/repo/BgXLzgM/images/3348985337-dock1.png)
+![dock1.png](images/3348985337-dock1.png)
 
 ### dock2.world ###
 
 Hard difficulty environment.  The correct bay is red_triangle.
 
-![dock2b.png](https://bitbucket.org/repo/BgXLzgM/images/2950511854-dock2b.png)
+![dock2b.png](images/2950511854-dock2b.png)
 
 ### Development and Debugging Recommendations ###
 
@@ -273,15 +273,15 @@ The three example trials for this task have the same environmental and dock layo
 
 ### scan_and_dock0.world ###
 
-![scandock0.png](https://bitbucket.org/repo/BgXLzgM/images/2522946443-scandock0.png)
+![scandock0.png](images/2522946443-scandock0.png)
 
 ### scan_and_dock1.world ###
 
-![scandock1.png](https://bitbucket.org/repo/BgXLzgM/images/2101582440-scandock1.png)
+![scandock1.png](images/2101582440-scandock1.png)
 
 ### scan_and_dock2.world ###
 
-![scandock2b.png](https://bitbucket.org/repo/BgXLzgM/images/1386018359-scandock2b.png)
+![scandock2b.png](images/1386018359-scandock2b.png)
 
 ### Development and Debugging Recommendations ###
 

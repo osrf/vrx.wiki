@@ -6,11 +6,11 @@ For the 2019 RobotX Interactive event the challenge is based upon the classic ga
 
 The game consists of a series of attackers, where each attacker is a simplified WAM-V craft colored red, green or yellow.  The attackers are attempting to reach the beach is defined by the land-water interface included between the two ground station models as shown in the image below.
 
-![scenario_annote.png](https://bitbucket.org/repo/BgXLzgM/images/344213614-scenario_annote.png)
+![scenario_annote.png](images/344213614-scenario_annote.png)
 
 The attackers spawn roughly 75 m from the beach and approach the beach with a constant velocity.  You score points by having your WAM-V intercept the attackers.  The WAM-V intercepts an attacker when the distance between the WAM-V and an attacker is less than 5 m.  When an attacker is intercepted it disappears from the scene and 1 point is awarded.  
 
-![Screenshot from 2019-12-01 16-30-24b.png](https://bitbucket.org/repo/BgXLzgM/images/1272893178-Screenshot%20from%202019-12-01%2016-30-24b.png)
+![Screenshot from 2019-12-01 16-30-24b.png](images/1272893178-Screenshot%20from%202019-12-01%2016-30-24b.png)
 
 The game is over when one of the attackers reaches the beach.  An attacker reaches the beach when it gets within roughly 5 m of the shoreline.
 

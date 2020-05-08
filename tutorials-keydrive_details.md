@@ -3,7 +3,7 @@
 The [telop_twist_keyboard](http://wiki.ros.org/teleop_twist_keyboard) is a convenient way to test motion functionality by manually specifying Twist message contents to be published on the `cmd_vel` topic.  The typical use-case for terrestrial robots is the teleoperation provides velocity setpoint commands (forward speed, yaw-rate, etc.) as Twist commands which are inputs to a low-level feedback controller which regulates the motion control.
 
 For the WAM-V use-case we are using this at an even lower level.  We are using the keyboard interface to set the thrust commands provided to the propulsion system.  Following the [Driving](https://github.com/osrf/vrx/wiki/tutorials-Driving) example should generate a ROS graph that looks like this
-![key_drive.png](https://bitbucket.org/repo/BgXLzgM/images/1981347365-key_drive.png) 
+![key_drive.png](images/1981347365-key_drive.png) 
 The custom `twist2thrust` node translates the published Twist messages as thrust messages for the left and right thrusters.  In effect, this is an open-loop velocity controller where
 
 1. Commanded forward velocity (Twist.linear.x) maps to the propulsion thrust commands
@@ -48,4 +48,4 @@ roslaunch vrx_gazebo sandisland.launch thrust_config:=X
 roslaunch vrx_gazebo usv_keydrive.launch thrust_config:=X
 ```
 
-![key_drivex.png](https://bitbucket.org/repo/BgXLzgM/images/3768413413-key_drivex.png)
+![key_drivex.png](images/3768413413-key_drivex.png)

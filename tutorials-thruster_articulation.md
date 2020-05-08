@@ -15,7 +15,7 @@ The VRX simulator has thrusters that allow for thruster articulation, which refe
 
 2. Look at the WAM-V in sand island. It should have the default thruster configuration and sensor configuration for `sandisland.launch` (as of June 17, 2019, default is H thruster configuration and no sensors). 
 
-    ![Default_Sensors_And_Thrusters.png](https://bitbucket.org/repo/BgXLzgM/images/2154255799-Default_Sensors_And_Thrusters.png)
+    ![Default_Sensors_And_Thrusters.png](images/2154255799-Default_Sensors_And_Thrusters.png)
 
     You can click _View => Transparent_ to see the thrusters. They should both be pointing straight backwards in the negative x-direction with respect to the boat. 
 
@@ -61,20 +61,20 @@ The VRX simulator has thrusters that allow for thruster articulation, which refe
     ```
 
 
-    ![RQT_Publisher.png](https://bitbucket.org/repo/BgXLzgM/images/3233543218-RQT_Publisher.png)
+    ![RQT_Publisher.png](images/3233543218-RQT_Publisher.png)
 
 
 9. Test publishing `2` for the thrust_cmd and `0` for the thrust_angle by clicking on the drop-down arrow next to the topic, double clicking the expression value for the topic, and changing the number. Be sure to click the box to fill it with a checkmark to start publishing. The WAM-V should move forward normally, as it would with fixed thrusters. Note: if there is wind in the simulation, you might not see the WAM-V. You can click _CTRL+SHIFT+R_ to reset the WAM-V to the start position.
 
-    ![RQT_PUB_1.png](https://bitbucket.org/repo/BgXLzgM/images/2140541476-RQT_PUB_1.png)
+    ![RQT_PUB_1.png](images/2140541476-RQT_PUB_1.png)
 
 10. Test publishing `2` for the thrust_cmd and `1.57` for the thrust_angle. This should rotate the thruster by 90 degrees (pi/2 radians) in the counter-clockwise (positive) direction, as shown below. The force from the thrust should match what is shown visually, making it spin in the clockwise direction.
 
-    ![90 Degree Thrusters.png](https://bitbucket.org/repo/BgXLzgM/images/1573770290-90%20Degree%20Thrusters.png)
+    ![90 Degree Thrusters.png](images/1573770290-90%20Degree%20Thrusters.png)
 
 11. Test publishing `2` for the thrust_cmd and `-10` for the thrust_angle. We have set `<maxAngle>${pi/2}</maxAngle>`, so `-10` will be clipped to `${-pi/2}` or `-1.57`. This should rotate the thruster by -90 degrees (-pi/2 radians) in the clockwise (negative) direction, as shown below. The force from the thrust should match what is shown visually, making it spin in the counter-clockwise direction.
 
-    ![Neg 90 Degree Thrusters.png](https://bitbucket.org/repo/BgXLzgM/images/1788754463-Neg%2090%20Degree%20Thrusters.png)
+    ![Neg 90 Degree Thrusters.png](images/1788754463-Neg%2090%20Degree%20Thrusters.png)
 
 12. Close gazebo
 

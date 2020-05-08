@@ -42,14 +42,14 @@ You may notice that the USV starts drifting along the x-axis.  That is due to th
 
 If you zoom in you will see the WAM-V model like this (use the scroll wheel for controlling the zoom, and click and hold it to adjust the angle):
 
-![Screenshot from 2019-07-19 10-58-18.png](https://bitbucket.org/repo/BgXLzgM/images/942399769-Screenshot%20from%202019-07-19%2010-58-18.png)
+![Screenshot from 2019-07-19 10-58-18.png](images/942399769-Screenshot%20from%202019-07-19%2010-58-18.png)
 
 The shoreline is a coarse approximation of the RobotX competition area, Sand Island, Honolulu, HI.
 
-![map_colage.png](https://bitbucket.org/repo/BgXLzgM/images/869375701-map_colage.png)
+![map_colage.png](images/869375701-map_colage.png)
 
 The navigation course task is represented by the two pairs of red and green buoys.
 
-![3195009535-out.png](https://bitbucket.org/repo/BgXLzgM/images/3465846643-3195009535-out.png)
+![3195009535-out.png](images/3465846643-3195009535-out.png)
 
 For an introduction to the Gazebo Graphical User Interface follow [this tutorial](http://gazebosim.org/tutorials?cat=guided_b&tut=guided_b2).

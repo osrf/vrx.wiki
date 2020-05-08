@@ -14,7 +14,7 @@ The individual tasks are described in the competition documents posted on the [D
 After launch, all examples given below should begin with the wamv floating on the water near the
 shore, as shown:
 
-![start600.png](https://bitbucket.org/repo/BgXLzgM/images/599749426-start600.png)
+![start600.png](images/599749426-start600.png)
 
 Additional course elements will vary from task to task.
 

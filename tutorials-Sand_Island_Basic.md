@@ -36,7 +36,7 @@ $ roslaunch vrx_gazebo sandisland.launch
 
 You should see a new Gazebo window similar to this one:
 
-![Screenshot from 2019-07-19 10-47-27.png](https://bitbucket.org/repo/BgXLzgM/images/653091278-Screenshot%20from%202019-07-19%2010-47-27.png)
+![Screenshot from 2019-07-19 10-47-27.png](images/653091278-Screenshot%20from%202019-07-19%2010-47-27.png)
 
 You may notice that the USV starts drifting along the x-axis.  That is due to the wind.  More on that [later](https://github.com/osrf/vrx/wiki/tutorials-ChangingPluginParameters).
 

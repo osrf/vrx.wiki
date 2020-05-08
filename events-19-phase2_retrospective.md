@@ -31,7 +31,7 @@ In one of the practice worlds for the stationkeeping task the goal pose was far 
 
 Going through the submissions for Phase 2, we noticed that the teams include the P3D plugin in their sensor_config.yaml file. The P3D plugin provides a ROS published ground truth - true, noiseless pose information from Gazebo.  During development it is often handy to know the true state of the system, but the system should estimate the state of the system from sensors - not use the ground truth directly in the solution.  
 
-This "sensor" is not included in the Technical Guide, but the [Sensor Configuration Wiki ](https://github.com/osrf/vrx/wiki/tutorials/Creating%20a%20custom%20WAM-V%20Thruster%20and%20Sensor%20Configuration%20For%20Competition) points to the `numeric.yaml` file which could be interpreted to suggest that a sensor configuration that includes one P3D sensor is compliant.
+This "sensor" is not included in the Technical Guide, but the [Sensor Configuration Wiki ](https://github.com/osrf/vrx/wiki/tutorials-Creating%20a%20custom%20WAM-V%20Thruster%20and%20Sensor%20Configuration%20For%20Competition) points to the `numeric.yaml` file which could be interpreted to suggest that a sensor configuration that includes one P3D sensor is compliant.
 
 For Phase 3 including the P3D sensor in the `sensor_config.yaml` file will result in a non-compliant configuration.
 

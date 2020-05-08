@@ -21,17 +21,17 @@ Submissions will be made though the [vrx-events](https://github.com/osrf/vrx-eve
 
 Great, now you have a copy of the VRX events repository, but it's not very convenient to interact with it through the browser. You want to have it in your computer. You will use the `mercurial` command line tool to pull that code from the internet to your computer as follows:
 
-1 . Make sure you have `mercurial` (`hg`) installed:
+1 . Make sure you have `git` installed:
 
 ```
 sudo apt update
-sudo apt install mercurial
+sudo apt install git
 ```
 
 2 . Now we use mercurial to "clone" our fork. What the clone command does is copy all the code across all branches from the internet to your computer:
 
 ```
-hg clone https://github.com/<yourname>/vrx-events
+git clone https://github.com/<yourname>/vrx-events
 ```
 
 3 . Now you should have a local copy of `vrx-events` under `~/vrx-events`. Let's move to that folder:
@@ -71,35 +71,33 @@ Before submitted your pull request we recommend that you test your submission to
 1 . In preparation for your pull request, create a branch, e.g.:
 
 ```
-hg branch 2019_rehearsal_team_osrf
+git checkout -b 2019_rehearsal_team_osrf
 ```
 
 2 . Add your files on the next commit, e.g.:
 
 ```
-hg add *
+git add *
 ```
 
 3 . Verify the changed files:
 
 ```
-hg status
+git status
 ```
 
 4 . Commit and push your changes to your fork:
 
 Commit your changes locally:
 ```
-hg commit -m "Team OSRF submission for 2019/rehearsal event." -u"Carlos Aguero"
+git commit -m "Team OSRF submission for 2019/rehearsal event."
 ```
 * The `-m TEXT` argument provides a commit message/comment.
-* The `-u USER` argument specifies the provided user as the committer.  You can omit this if you have configured mercurial for your user information.
 
 The push the local changes to the remote (online) repository.
 ```
-hg push --new
+git push -u origin 2019_rehearsal_team_osrf
 ```
-* The `--new` is requires since you are creating a new branch.
 
 5 . Open a pull request for `vrx-events` on this link:
 

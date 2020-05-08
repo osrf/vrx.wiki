@@ -2,7 +2,7 @@
 
 [TOC]
 
-For each of the individual tasks in the 2019 VRX competition we provide examples of simulation worlds and Gazebo plugins to evaluate and score task performance.  Instructions for running these examples are given below. Please see the [Description of Tasks](https://bitbucket.org/osrf/vrx/downloads/VRX%202019%20Task%20Descriptions_v1.1.pdf) and [Technical Guide](https://bitbucket.org/osrf/vrx/downloads/VRX%202019%20Technical%20Guide_v1.1.pdf) documents for descriptions of each task, its application interface (API) and the scoring.
+For each of the individual tasks in the 2019 VRX competition we provide examples of simulation worlds and Gazebo plugins to evaluate and score task performance.  Instructions for running these examples are given below. Please see the [Description of Tasks](files/VRX%202019%20Task%20Descriptions_v1.1.pdf) and [Technical Guide](files/VRX%202019%20Technical%20Guide_v1.1.pdf) documents for descriptions of each task, its application interface (API) and the scoring.
 
 ## Descriptions of Tasks ##
 
@@ -26,7 +26,7 @@ The [vrx_gazebo/Task](https://github.com/osrf/vrx/blob/master/vrx_gazebo/msg/Tas
 * current score
 * timing information
 
-Task status is published to `/vrx/task/info` (further details of the API are in the [Technical Guide](https://bitbucket.org/osrf/vrx/downloads/VRX%202019%20Technical%20Guide_v1.1.pdf)).  We recommend that you monitor the task status during simulation. One way to do this, for example, is to run:
+Task status is published to `/vrx/task/info` (further details of the API are in the [Technical Guide](files/VRX%202019%20Technical%20Guide_v1.1.pdf)).  We recommend that you monitor the task status during simulation. One way to do this, for example, is to run:
 
 ```
 rostopic echo /vrx/task/info
@@ -55,7 +55,7 @@ of launching your environment and subscribing to any available task-specific mes
     * The current position error values:
         * `rostopic echo /vrx/station_keeping/pose_error`
         * `rostopic echo /vrx/station_keeping/rms_error`
-1. For implementation details, see "4.1.1. Task 1: Station-Keeping" in the [Competition and Task Descriptions](https://bitbucket.org/osrf/vrx/downloads/VRX%202019%20Task%20Descriptions_v1.1.pdf), or refer to the [stationkeeping scoring plugin](https://github.com/osrf/vrx/blob/master/vrx_gazebo/include/vrx_gazebo/stationkeeping_scoring_plugin.hh).
+1. For implementation details, see "4.1.1. Task 1: Station-Keeping" in the [Competition and Task Descriptions](files/VRX%202019%20Task%20Descriptions_v1.1.pdf), or refer to the [stationkeeping scoring plugin](https://github.com/osrf/vrx/blob/master/vrx_gazebo/include/vrx_gazebo/stationkeeping_scoring_plugin.hh).
 
 ### 2. Wayfinding ###
 
@@ -69,7 +69,7 @@ of launching your environment and subscribing to any available task-specific mes
         * `rostopic echo /vrx/wayfinding/min_errors`
     * The current mean of the minimum errors: 
         * `rostopic echo /vrx/wayfinding/mean_error`
-1. For implementation details, see "4.1.2. Task 2: Wayfinding" in the [Competition and Task Descriptions](https://bitbucket.org/osrf/vrx/downloads/VRX%202019%20Task%20Descriptions_v1.1.pdf), or refer to the [wayfinding scoring plugin](https://github.com/osrf/vrx/blob/master/vrx_gazebo/include/vrx_gazebo/wayfinding_scoring_plugin.hh).
+1. For implementation details, see "4.1.2. Task 2: Wayfinding" in the [Competition and Task Descriptions](files/VRX%202019%20Task%20Descriptions_v1.1.pdf), or refer to the [wayfinding scoring plugin](https://github.com/osrf/vrx/blob/master/vrx_gazebo/include/vrx_gazebo/wayfinding_scoring_plugin.hh).
 
 ### 3. Perception ###
 
@@ -85,7 +85,7 @@ of launching your environment and subscribing to any available task-specific mes
     * Each trial will last for 5 seconds.
     * Solutions must be submitted before the end of the trial.
     * Only the first submission for each trial will be considered.
-1. For further details, including a table of 3D objects that may appear during trials, see "4.2.3. Task 3: Landmark Localization and Characterization" in the [Competition and Task Descriptions](https://bitbucket.org/osrf/vrx/downloads/VRX%202019%20Task%20Descriptions_v1.1.pdf), or refer to the [perception scoring plugin](https://github.com/osrf/vrx/blob/master/vrx_gazebo/include/vrx_gazebo/perception_scoring_plugin.hh).
+1. For further details, including a table of 3D objects that may appear during trials, see "4.2.3. Task 3: Landmark Localization and Characterization" in the [Competition and Task Descriptions](files/VRX%202019%20Task%20Descriptions_v1.1.pdf), or refer to the [perception scoring plugin](https://github.com/osrf/vrx/blob/master/vrx_gazebo/include/vrx_gazebo/perception_scoring_plugin.hh).
 
 ### 4. Navigation Channel ###
 
@@ -93,7 +93,7 @@ of launching your environment and subscribing to any available task-specific mes
 
 1. Start the example: `roslaunch vrx_gazebo navigation_task.launch verbose:=true`
 1. There are no ROS topics specific to this task. However, relevant Gazebo messages such as "New gate crossed!" will be printed to the terminal.
-1. For further details, see "4.3.1. Task 4: Traverse Navigation Channel" in the [Competition and Task Descriptions](https://bitbucket.org/osrf/vrx/downloads/VRX%202019%20Task%20Descriptions_v1.1.pdf), or refer to the [navigation scoring plugin](https://github.com//osrf/vrx/blob/master/vrx_gazebo/include/vrx_gazebo/navigation_scoring_plugin.hh).
+1. For further details, see "4.3.1. Task 4: Traverse Navigation Channel" in the [Competition and Task Descriptions](files/VRX%202019%20Task%20Descriptions_v1.1.pdf), or refer to the [navigation scoring plugin](https://github.com//osrf/vrx/blob/master/vrx_gazebo/include/vrx_gazebo/navigation_scoring_plugin.hh).
 
 ### 5 and 6: Dock and Scan-and-Dock ###
 
@@ -140,4 +140,4 @@ If you would like to change the color and shape of the symbols there are a coupl
         * The service only returns once, that is you can only call the service one time.  The first time you call the service it returns true, even if the sequence is incorrect.  If the sequence is correct, the score is incremented by the colorBonusPOints value (typ. 10 points).  You can monitor the score with `rostopic echo  /vrx/task/info` 
 1. Dock in the bay displaying the symbol that corresponds to the correct color sequence.
 
-For further details on either task, see "4.3.2. Task 5: Scan-the-code and Dock" in the [Competition and Task Descriptions](https://bitbucket.org/osrf/vrx/downloads/VRX%202019%20Task%20Descriptions_v1.1.pdf), or refer to the [scan and dock scoring plugin](https://github.com/osrf/vrx/blob/master/vrx_gazebo/include/vrx_gazebo/scan_dock_scoring_plugin.hh)
+For further details on either task, see "4.3.2. Task 5: Scan-the-code and Dock" in the [Competition and Task Descriptions](files/VRX%202019%20Task%20Descriptions_v1.1.pdf), or refer to the [scan and dock scoring plugin](https://github.com/osrf/vrx/blob/master/vrx_gazebo/include/vrx_gazebo/scan_dock_scoring_plugin.hh)

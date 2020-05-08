@@ -60,7 +60,7 @@ $ cd ~/vrx_ws/src
 * Clone the VRX repository:
 
 ```bash
-$ hg clone https://bitbucket.org/osrf/vrx
+$ git clone https://github.com/osrf/vrx
 ```
 
 ## Build instructions ##

@@ -23,7 +23,7 @@ cd ~/vrx_ws/src
 2 . Clone the `vrx-docker` repository.
 
 ```bash
-hg clone https://bitbucket.org/osrf/vrx-docker
+git clone https://github.com/osrf/vrx-docker
 ```
 
 This should create a new `vrx-docker` directory alongside the original `vrx` repository directory.

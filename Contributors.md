@@ -4,4 +4,4 @@ Having contributions from the community is extremely important to continue to gr
  * @JonathanWheare has helped maintain support for Kinetic/Gazebo7, added an acoustic pinger model and improved the way the simulation handles lidar and the water surface.
  * @srmainwaring found a way to synchronize the visual and physical ocean surface models for his wave simulator and graciously shared it with VRX through the [wave_sim_vrx](https://github.com/srmainwaring/wave_sim_vrx) project.
 
-More details on the contributions (and the gory details of how they are implemented) can be browsed through the [Pull requests](https://bitbucket.org/osrf/vrx/pull-requests/) project history.
+More details on the contributions (and the gory details of how they are implemented) can be browsed through the [Pull requests](https://github.com/osrf/vrx/pull-requests/) project history. See [here](https://osrf-migration.github.io/vrx-gh-pages/#!/osrf/vrx/pull-requests/page/1) the history of pull requests from the old BitBucket repository.

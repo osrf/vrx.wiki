@@ -5,7 +5,7 @@ Creating custom worlds will allow you to expand on the VRX simulation basics to 
 ## Examples
 
 * [Adding Course Elements](https://github.com/osrf/vrx/wiki/tutorials-Adding%20course%20elements)
-* [Randomized Obstacle Course](https://bitbucket.org/osrf/vrx/pull-requests/54/obstacle-course/diff)
+* [Randomized Obstacle Course](https://osrf-migration.github.io/vrx-gh-pages/#!/osrf/vrx/pull-requests/54/page/1)
 * [Create Custom Docks](https://github.com/osrf/vrx/wiki/tutorials-CreateDocks)
 
 
@@ -160,7 +160,7 @@ Above we learned how to build a world by assembling model instances.  This is ve
 
 
 ### Example: Generating random obstacle field model
-We may also want a way to quickly generate randomized worlds so that we can practice with lots of different scenarios for a particular task.  For RobotX 2018 the UF team created a Python program to generate a randomized obstacle field model.  Notes on this contribution to VRX are in [PR#54](https://bitbucket.org/osrf/vrx/pull-requests/54/obstacle-course/diff).
+We may also want a way to quickly generate randomized worlds so that we can practice with lots of different scenarios for a particular task.  For RobotX 2018 the UF team created a Python program to generate a randomized obstacle field model.  Notes on this contribution to VRX are in [PR#54](https://osrf-migration.github.io/vrx-gh-pages/#!/osrf/vrx/pull-requests/54/page/1).
 
 The program makes use of a number of command line arguments to output an SDF model file to standard out.  Review the usage notes for the program with
 ```

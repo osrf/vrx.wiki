@@ -1,16 +1,16 @@
 # Overview #
 
-In this tutorial we will demonstrate how to interface with the Gazebo thrust model plugin to move the WAM-V.  For this example we will be using the [propulsion configuration](https://bitbucket.org/osrf/vrx/wiki/tutorials/PropulsionConfiguration) of two, aft, fixed thrusters.  With this configuration, to move the WAM-V we need to have a ROS node that publishes messages on the topics `left_thrust_cmd` and  `right_thrust_cmd` to exercise the left and right thrusters respectively.  The examples below provide possible ways for generating these messages for manual (teleoperated) control.
+In this tutorial we will demonstrate how to interface with the Gazebo thrust model plugin to move the WAM-V.  For this example we will be using the [propulsion configuration](https://github.com/osrf/vrx/wiki/tutorials-PropulsionConfiguration) of two, aft, fixed thrusters.  With this configuration, to move the WAM-V we need to have a ROS node that publishes messages on the topics `left_thrust_cmd` and  `right_thrust_cmd` to exercise the left and right thrusters respectively.  The examples below provide possible ways for generating these messages for manual (teleoperated) control.
 
 # Examples #
 
-In the following examples, we'll illustrate how to publish messages to the thrusters simulated by the plugin.  We first start the simulation, as we did in the [Sand Island Basic Tutorial](https://bitbucket.org/osrf/vrx/wiki/tutorials/Sand_Island_Basic), with the command:
+In the following examples, we'll illustrate how to publish messages to the thrusters simulated by the plugin.  We first start the simulation, as we did in the [Sand Island Basic Tutorial](https://github.com/osrf/vrx/wiki/tutorials-Sand_Island_Basic), with the command:
 
 ```
     $ roslaunch vrx_gazebo sandisland.launch
 ```
 
-Open a new terminal and source the appropriate `setup.bash` as we describe in the [installation tutorial](https://bitbucket.org/osrf/vrx/wiki/tutorials/SystemSetupInstall). Now, choose one of the following teleoperation options to control the WAM-V. 
+Open a new terminal and source the appropriate `setup.bash` as we describe in the [installation tutorial](https://github.com/osrf/vrx/wiki/tutorials-SystemSetupInstall). Now, choose one of the following teleoperation options to control the WAM-V. 
 
 ## Teleoperation ##
 ### Teleop option 1: rostopic pub ###
@@ -21,7 +21,7 @@ We can use the `rostopic pub` utility to publish individual messages
 rostopic pub --once /right_thrust_cmd std_msgs/Float32 "data: 1.0"
 ```
 
-This will publish one message and cause the WAM-V to rotate about the z-axis.  The command will timeout after a pre-determined amount of time (the default is 1.0 s, but can be changed in the [wamv_gazebo_thruster_config.xacro](https://bitbucket.org/osrf/vrx/src/default/wamv_gazebo/urdf/thruster_layouts/wamv_gazebo_thruster_config.xacro) SDF file).
+This will publish one message and cause the WAM-V to rotate about the z-axis.  The command will timeout after a pre-determined amount of time (the default is 1.0 s, but can be changed in the [wamv_gazebo_thruster_config.xacro](https://github.com/osrf/vrx/blob/master/wamv_gazebo/urdf/thruster_layouts/wamv_gazebo_thruster_config.xacro) SDF file).
 
 
 ### Teleop option 2: Keyboard ###

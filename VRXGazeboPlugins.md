@@ -2,8 +2,9 @@
 
 ## Overview ##
 
-See this document for a description of the models used in the Gazebo model plugins.
-https://github.com/bsb808/robotx_docs/blob/master/theoryofoperation/theory_of_operation.pdf
+See these two document for a description of the models used in the Gazebo model plugins.
+* https://github.com/bsb808/robotx_docs/blob/master/theoryofoperation/theory_of_operation.pdf
+* https://github.com/osrf/vrx/blob/master/vrx_gazebo/docs/wave_generation.pdf
 
 Source is at https://github.com/osrf/vrx/blob/master/vrx_gazebo/docs/
 

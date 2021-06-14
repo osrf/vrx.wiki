@@ -1,4 +1,7 @@
-# Documentation for Gazebo Virtual RobotX (VRX) challenge 
+# Documentation for Virtual RobotX (VRX) Competition 2022
+* Virtual RobotX (VRX) Competition 2022: Introduction
+
+# Documentation for Gazebo Virtual RobotX (VRX) Competition 2019 
 
 1. Competition: Information on the 2019 VRX challenge
     * RoboNation [VRX Main Page](https://robotx.org/index.php/about/about-virtual-robotx): Includes overview of the VRX project, registration information, dates, etc.

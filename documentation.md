@@ -2,10 +2,6 @@
 * RoboNation [VRX Main Page](https://robotx.org/programs/vrx-competition-2022/): Includes overview of the VRX project, registration information, dates, etc.
 * [Virtual RobotX (VRX) Competition 2022: Introduction](files/VRX22Introduction.pdf)
 
-## VRX Competition 2019
-* [VRX Competition and Task Descriptions, Version 1.4, 09 November 2019](files/VRX2019_Task_Descriptions_v1.4.pdf): Defines the three phases of the competition, scoring, tasks and the API for each task.
-* [VRX Technical Guide, Version 1.2, 26 August 2019](files/VRX2019_Technical%20Guide_V1.2.pdf): Defines VRX configuration (WAM-V, sensors and propulsion), environmental envelope (waves, wind, and visual conditions), task interface, how the competition will be implemented and how competitors will submit solutions.
-
 ## VRX Platform Information
 1. [System Requirements](https://github.com/osrf/vrx/wiki/system_requirements)
 2. [Gazebo Plugins](https://github.com/osrf/vrx/wiki/VRXGazeboPlugins)
@@ -24,3 +20,7 @@ If you use the VRX simulation in your work, please cite our summary publication,
   Month                    = {October}
 }
 ```
+
+## Past Competition Documents
+* [VRX Competition and Task Descriptions, Version 1.4, 09 November 2019](files/VRX2019_Task_Descriptions_v1.4.pdf): Defines the three phases of the competition, scoring, tasks and the API for each task.
+* [VRX Technical Guide, Version 1.2, 26 August 2019](files/VRX2019_Technical%20Guide_V1.2.pdf): Defines VRX configuration (WAM-V, sensors and propulsion), environmental envelope (waves, wind, and visual conditions), task interface, how the competition will be implemented and how competitors will submit solutions.

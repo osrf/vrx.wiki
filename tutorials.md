@@ -1,6 +1,8 @@
 # Tutorials for the Virtual RobotX Challenge (VRX)
 
-We recommend following the tutorials in numerical order as each one builds off the last. At the end of these tutorials you will be familiar with Gazebo, ROS, and how to use VRX. **NOTE:** These tutorials were developed to introduce users to the VRX platform and assist with the VRX Competition in 2019. Updated tutorials for VRX 2022 are under development and scheduled for release in July 2021.
+We recommend following the tutorials in numerical order as each one builds off the last. At the end of these tutorials you will be familiar with Gazebo, ROS, and how to use VRX. 
+
+**NOTE:** These tutorials were developed to introduce users to the VRX platform and assist with the VRX Competition in 2019. Updated tutorials for VRX 2022 are under development and scheduled for release in July 2021.
 
 1. System Setup: Guides for configuring your personal PC and installing software for VRX.  Make sure to review the [System Requirements](https://github.com/osrf/vrx/wiki/system_requirements) before you begin.
 

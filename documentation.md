@@ -1,6 +1,6 @@
 ## VRX Competition 2022
 * RoboNation [VRX Main Page](https://robotx.org/index.php/about/about-virtual-robotx): Includes overview of the VRX project, registration information, dates, etc.
-* Virtual RobotX (VRX) Competition 2022: Introduction
+* [Virtual RobotX (VRX) Competition 2022: Introduction](files/VRX22Introduction.pdf)
 
 ## VRX Competition 2019
 * [VRX Competition and Task Descriptions, Version 1.4, 09 November 2019](files/VRX2019_Task_Descriptions_v1.4.pdf): Defines the three phases of the competition, scoring, tasks and the API for each task.

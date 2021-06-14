@@ -4,6 +4,6 @@
 
 [Tutorials](https://github.com/osrf/vrx/wiki/tutorials)
 
-[VRX Challenge 2019](https://github.com/osrf/vrx/wiki)
+[VRX Challenge 2019](https://github.com/osrf/vrx/wiki/VRX-Competition-2019)
 
 [RobotX Interactive Forum](https://github.com/osrf/vrx/wiki)

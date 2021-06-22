@@ -2,8 +2,6 @@
 
 This is the entry point for teams participating in the VRX.  For programmatic information (registration, rules, technical guide, etc.) see the [RobotX VRX](https://robonationforum.vbulletin.net/forum/robotx/virtual-robotx-aa) forum.
 
-**Note: Updates about the VRX Competition 2022 are coming soon!**
-
 ## [Documentation](https://github.com/osrf/vrx/wiki/documentation)
 VRX documents, system requirements and theory of operation for Gazebo plugins. 
 

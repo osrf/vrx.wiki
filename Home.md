@@ -45,4 +45,4 @@ How to download your log files after an event.
  * [VRX Software Changelog](https://github.com/osrf/vrx/blob/master/Changelog.md) for brief history of VRX development.
  * [Docker Development](https://github.com/osrf/vrx/wiki/documentation-Docker%20Development)
     * Instructions for Docker image developers.
- * [Past Events](past_events) for archived Wiki pages related to previous events involving the VRX platform.
+ * [Past Events](event_list) for archived Wiki pages related to previous events involving the VRX platform.

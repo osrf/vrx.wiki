@@ -25,12 +25,12 @@ A set of tutorials to help you get started with VRX.
 
  * [**Results 2019**](https://github.com/osrf/vrx/wiki/VRX%202019%20Results).  Results for the VRX Challenge phases as they arrive.
 
- * **September 23, 23:59 PST**, [Phase 1 - Hello World](https://github.com/osrf/vrx/wiki/events-19-phase1_helloworld): Details of the first milestone for VRX.
+ * **September 23, 23:59 PST**, [Phase 1 - Hello World](https://github.com/osrf/vrx/wiki/vrx_2019-phase1_helloworld): Details of the first milestone for VRX.
 
- * **October 21, 23:59 PST**, [Phase 2 - Dress Rehearsal](https://github.com/osrf/vrx/wiki/events-19-dress_rehearsal): Details of the rehearsal tasks for VRX.
-    * [Phase 2 Retrospective and Lessons Learned](https://github.com/osrf/vrx/wiki/events-19-phase2_retrospective)
+ * **October 21, 23:59 PST**, [Phase 2 - Dress Rehearsal](https://github.com/osrf/vrx/wiki/vrx_2019-dress_rehearsal): Details of the rehearsal tasks for VRX.
+    * [Phase 2 Retrospective and Lessons Learned](https://github.com/osrf/vrx/wiki/vrx_2019-phase2_retrospective)
 
- * **November 22, 23:59 PST**, [Phase 3 - VRX Challenge](https://github.com/osrf/vrx/wiki/events-19-vrx_challenge): Details of how the VRX Finals will run.
+ * **November 22, 23:59 PST**, [Phase 3 - VRX Challenge](https://github.com/osrf/vrx/wiki/vrx_2019-vrx_challenge): Details of how the VRX Finals will run.
 
  * [Submission process](https://github.com/osrf/vrx/wiki/submission_process)
 How to submit your solution for an event.
@@ -45,7 +45,7 @@ How to download your log files after an event.
 * [RobotX Interactive Preparation](https://github.com/osrf/vrx/wiki/RobotX_Interactive_Preparation): Information to get ready for tutorials and hackathon.
 * Tutorial 1: [Building Custom RobotX Worlds](https://github.com/osrf/vrx/wiki/tutorials-rxi-custom_worlds)
 * Tutorial 2: [Simulating Multiple USVs](https://github.com/osrf/vrx/wiki/tutorials-rxi-multivehicle)
-* [Hackathon - WAMV Command](https://github.com/osrf/vrx/wiki/tutorials-rxi-hackaton_2019)
+* [Hackathon - WAMV Command](https://github.com/osrf/vrx/wiki/tutorials-rxi-hackathon_2019)
 
 ## Additional Resources
 

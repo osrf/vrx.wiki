@@ -17,7 +17,7 @@ Videos should be limited to no more than 5 minutes in length.
 
 ## Submission process
 
-In the spirit of prototyping, we ask that teams submit the link to their video using the same process you will use to submit your solutions in future phases of the challenge. Please see the [submission process wiki](https://github.com/osrf/vrx/wiki/submission_process) for detailed instructions.
+In the spirit of prototyping, we ask that teams submit the link to their video using the same process you will use to submit your solutions in future phases of the competition. Please see the [submission process wiki](https://github.com/osrf/vrx/wiki/submission_process) for detailed instructions.
 
 We expect to receive a single file from each competitor:
  
@@ -28,11 +28,11 @@ We expect to receive a single file from each competitor:
 
 | Date                          | Description                            |
 |-------------------------------|----------------------------------------|
-| 2019, September 23, 23:59 PST | Deadline for submitting your video     |
-| 2019, September 24, 23:59 PST | Deadline for submitting a correction   |
-| 2019, October    4            | Results published                      |
+| 2021, December, date/time TBA | Deadline for submitting your video     |
+| 2021, December, date/time TBA | Deadline for submitting a correction   |
+| 2021, December, date/time TBA | Results published                      |
 
-Note: We'll allocate an extra day in the schedule (September 24) for fixing any problems related with the content of `video_link.txt` (e.g.: A typo writing the URL of the video). Teams are not allowed to modify the video after the deadline on September 23.
+Note: We'll allocate an extra day in the schedule for fixing any problems related with the content of `video_link.txt` (e.g.: A typo writing the URL of the video). Teams are not allowed to modify the video after the deadline for submitting a correction.
 
 
 ## Prizes

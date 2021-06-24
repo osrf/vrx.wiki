@@ -4,7 +4,7 @@ This Wiki provides technical documentation and tutorials for participants in the
 * For competition-related questions and discussion, see the [VRX Competition 2022 forum](https://robonationforum.vbulletin.net/forum/robotx/-2022-virtual-robotx-competition).
 * For general information about the VRX Platform, see the [VRX platform overview](https://github.com/osrf/vrx/wiki/platform_overview).
 
-## [How to Participate](https://github.com/osrf/vrx/wiki/vrx_2022-overview.md)
+## [How to Participate](https://github.com/osrf/vrx/wiki/vrx_2022-overview)
 An overview of the three phases of the competition, including how to prepare for and submit solutions to each phase.
 ## [Tutorials](https://github.com/osrf/vrx/wiki/tutorials)
 A set of tutorials to help you get started with VRX.

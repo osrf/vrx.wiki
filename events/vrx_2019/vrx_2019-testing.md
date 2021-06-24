@@ -8,8 +8,8 @@ We assume the following:
 * Docker is [installed on your system](https://docs.docker.com/install/linux/docker-ce/ubuntu/).
 * You have developed a solution to one or more VRX tasks.
 * You have [created a Docker image containing your solution](https://github.com/osrf/vrx/wiki/tutorials-Creating%20a%20Dockerhub%20image%20for%20submission) and uploaded it to Docker hub.
-* You have created the [required files](https://github.com/osrf/vrx/wiki/events-19-vrx_challenge) for a submission.
-* You have [forked and cloned the vrx-events repository](https://github.com/osrf/vrx/wiki-submission_process) to your home directory and added your files.
+* You have created the [required files](https://github.com/osrf/vrx/wiki/vrx_2019-phase3_competition) for a submission.
+* You have [forked and cloned the vrx-events repository](https://github.com/osrf/vrx/wiki/submission_process) to your home directory and added your files.
 * You are running on a system with an Nvidia graphics card. If this is not the case, you can still test your submission by leaving out the `-n` option wherever it appears below. Note, however, that without an Nvidia card, the simulation is likely to run slower than real-time. 
 
 # Prepare a local testing environment
@@ -36,7 +36,7 @@ TEAM=<your_team_name>
 ```
 Replace <your_team_name> with the team name you used when adding your submission files to the `vrx-events` directory.
 
-4 . Copy your submission files (yaml config files and docker hub image name) from your local fork of the vrx-events repository to the `vrx-docker/team_config` folder.  For example, if you are testing the submission files for the [Phase 3 VRX Challenge](https://github.com/osrf/vrx/wiki/events-19-vrx_challenge) in the [vrx-events](https://github.com/osrf/vrx-events/) repository.
+4 . Copy your submission files (yaml config files and docker hub image name) from your local fork of the vrx-events repository to the `vrx-docker/team_config` folder.  For example, if you are testing the submission files for the [Phase 3 VRX Challenge](https://github.com/osrf/vrx/wiki/vrx_2019-phase3_competition) in the [vrx-events](https://github.com/osrf/vrx-events/) repository.
 
 ```bash
 cp -R "~/vrx-events/2019/phase3_vrx_challenge/$TEAM" team_config/

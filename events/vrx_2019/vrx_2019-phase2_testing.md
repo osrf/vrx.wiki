@@ -1,14 +1,13 @@
 # Phase 2 Task Testing 2019 #
 
-The objective of this tutorial is to provide step-by-step guidance for local testing in preparation for [Phase 2 - Dress Rehearsal](https://github.com/osrf/vrx/wiki/events-19-dress_rehearsal).  As described in the [VRX Competition Documents](https://github.com/osrf/vrx/wiki/documentation), each of the VRX **tasks** will be evaluated over multiple **trials**, where each trial presents the task in a different configuration (e.g., a different waypoint location) and with different environmental conditions (wind, waves, lighting, etc.)  The specifications of the environmental envelope (the range of possible environmental parameters) is included in VRX Technical Guide and the specifications of each task are in the VRX Competition and Task Descriptions - both documents are available on the [VRX Competition Documents wiki](https://github.com/osrf/vrx/wiki/documentation)
+The objective of this tutorial is to provide step-by-step guidance for local testing in preparation for [Phase 2 - Dress Rehearsal](https://github.com/osrf/vrx/wiki/vrx_2019-phase2_dress_rehearsal).  As described in the [VRX Competition Documents](https://github.com/osrf/vrx/wiki/documentation), each of the VRX **tasks** will be evaluated over multiple **trials**, where each trial presents the task in a different configuration (e.g., a different waypoint location) and with different environmental conditions (wind, waves, lighting, etc.)  The specifications of the environmental envelope (the range of possible environmental parameters) is included in VRX Technical Guide and the specifications of each task are in the VRX Competition and Task Descriptions - both documents are available on the [VRX Competition Documents wiki](https://github.com/osrf/vrx/wiki/documentation)
 
-The [VRX Tasks: Examples](https://github.com/osrf/vrx/wiki/tutorials-vrx_tasks_2019) wiki provides general instructions and example of a single trial for each task, which is a great place to start.  However, if your solution is going to do well in the competition, it should be able to perform over a wide range of task and environment conditions.  The purpose of this tutorial is to show you... 
+The [VRX Tasks: Examples](https://github.com/osrf/vrx/wiki/vrx_2019-task_tutorials) wiki provides general instructions and example of a single trial for each task, which is a great place to start.  However, if your solution is going to do well in the competition, it should be able to perform over a wide range of task and environment conditions.  The purpose of this tutorial is to show you... 
 
  1. How to locally test each task with multiple trials
  1. How to evaluate and verify your performance
 
-For this tutorial, all of your testing will be done locally, on the host machine or a local docker container.  For the actual competition, these solutions will be evaluated automatically.  If you are interested in testing that aspect of the evaluation, you can setup your own evaluation setup, equivalent to the one used in the competition, using the tools describe in the [vrx-docker repository](https://github.com/osrf/vrx-docker/).
-
+For this tutorial, all of your testing will be done locally, on the host machine or a local docker container.  For the actual competition, these solutions will be evaluated automatically.  If you are interested in testing that aspect of the evaluation, you can setup your own evaluation setup, equivalent to the one used in the competition, using the tools described in the [vrx-docker repository](https://github.com/osrf/vrx-docker/).
 
 ## Example Trials ##
 
@@ -261,7 +260,7 @@ Hard difficulty environment.  The correct bay is red_triangle.
 
 ### Development and Debugging Recommendations ###
 
-The [VRX Tasks: Examples](https://github.com/osrf/vrx/wiki/tutorials-vrx_tasks_2019#markdown-header-5-and-6-dock-and-scan-and-dock) wiki provides general notes on the API and [Docking Details](https://github.com/osrf/vrx/wiki/tutorials-docking_details) wiki describes the how successful docking is determined and how the docking state is provided to stdout.
+The [VRX Tasks: Examples](https://github.com/osrf/vrx/wiki/vrx_2019-task_tutorials#markdown-header-5-and-6-dock-and-scan-and-dock) wiki provides general notes on the API and [Docking Details](https://github.com/osrf/vrx/wiki/tutorials-docking_details) wiki describes the how successful docking is determined and how the docking state is provided to stdout.
 
 ## Task 6: Scan-and-Dock ##
 

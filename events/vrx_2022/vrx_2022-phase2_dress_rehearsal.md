@@ -1,9 +1,9 @@
 # Phase 2 - Dress Rehearsal
 
 
-For the 2019 Phase 2 - Dress Rehearsal, teams will submit their system so that it can be run against previously-unseen scenarios.
+For the 2022 Phase 2 - Dress Rehearsal, teams will submit their system so that it can be run against previously-unseen scenarios.
 Teams have already been exposed to all of the tasks that will be present in the Dress Rehearsal scenarios.
-A single system must be designed to solve any of the VRX 2019 tasks.
+A single system must be designed to solve any of the VRX 2022 tasks.
 
 ## What to expect
 
@@ -13,36 +13,50 @@ A single system must be designed to solve any of the VRX 2019 tasks.
 
 To ensure that your system can adapt to previously-unseen scenarios, teams should test their system at least against all released sample tasks.
 
-To help you prepare, we've provided [Phase 2 Task Testing](https://github.com//osrf/vrx/wiki/Phase2_Task_Testing_2019) which includes eighteen example worlds for local testing to prepare for VRX 2019, Phase 2.  These example worlds are representative of the task configurations and environmental conditions specified in the task documentation.
+To help you prepare, we wil provide updated Phase 2 testing examples for VRX 2022. These will be released by September 2021. In the meantime, you may find it helpful to look at the [Phase 2 Task Testing](https://github.com//osrf/vrx/wiki/Phase2_Task_Testing_2019) from 2019, which includes example worlds for some of the tasks previously used in VRX 2019.  These example worlds are representative of the task configurations and environmental conditions specified in the task documentation.
 
-For the evaluation of your Phase 2 submissions, the solutions will be run through each of these example worlds, along with some new configurations that are not released prior to the Phase 2 deadline.  The objective of this approach is to allow teams to practice with some of the actual scenarios they will see in the Phase 2 competition, so that they can compare their local performance with the results from the phase.  We also introduce new, previously-unseen scenarios, to exercise the solutions ability to deal with new configurations and conditions.
+For the evaluation of your Phase 2 submissions, the solutions will be run through each of these example worlds, along with some new configurations that are not released prior to the Phase 2 deadline.  The objective of this approach is to allow teams to practice with some of the actual scenarios they will see in the Phase 2 competition, so that they can compare their local performance with the results from the phase.  We also introduce new, previously-unseen scenarios, to exercise the solutions' ability to deal with new configurations and conditions.
+
+### Docker Optional Arguments
+
+Some features of docker require extra command line arguments. If your team would like to specify an extra command line argument when executing your submitted docker image, please let the VRX Technical Team know as soon as possible by creating a new issue in the issue tracker. We will deal with these requests on a case by case basis.  We will make every effort to be as flexible as we can with the team solutions while providing a fair competition for all.  
+
+We do not expect many teams to want or need the flexibility to add additional command line arguments, but in cases were it can allow teams to innovate without giving them a competitive advantage, we want to work to make that happen.
 
 ## Submission process
 
 We expect to receive three files from each competitor prior to this event: 
 
-* `dockerhub_image.txt`: Contains the name of the image to be pulled from DockerHub. **If you're using a private DockerHub repository, please grant access to the `virtualrobotx` DockerHub user, which will be used by the organization to access your solution.** Follow [this tutorial](https://github.com/osrf/vrx/wiki/tutorials-Creating%20a%20Dockerhub%20image%20for%20submission) for instructions about how to create your own Docker image.
+* `dockerhub_image.txt`: Contains the name of the image to be pulled from DockerHub. 
 * `thruster_config.yaml`: Defines the WAM-V thruster configuration.
 * `sensor_config.yaml`: Defines the WAM-V sensor configuration.
 
-See the [submission process section](https://github.com//osrf/vrx/wiki-submission_process) in the wiki for instructions about how to submit these files.
+### Submission testing
+
+We highly recommend that each team test their solution and the docker image by following the [Testing Your Submission](https://github.com/osrf/vrx/wiki/Testing%20your%20submission) wiki. This will allow teams to reproduce the evaluation and assessment system prior to submission. 
+
+### Submission process notes
+* **If you're using a private DockerHub repository, please grant access to the `virtualrobotx` DockerHub user, which will be used by the organization to access your solution.** 
+* Follow [this tutorial](https://github.com/osrf/vrx/wiki/tutorials-Creating%20a%20Dockerhub%20image%20for%20submission) for instructions about how to create your own Docker image.
+* Check out [this tutorial](https://github.com/osrf/vrx/wiki/Testing%20your%20submission) to learn how to verify your submission.
+* See the [submission process section](https://github.com/osrf/vrx/wiki/submission_process) in the wiki for instructions about how to submit these files.
 
 Once you submit the pull request, the VRX technical team will do two things before merging (accepting) the submission:
 
-1. Check that the WAM-V thruster and sensor configuration complies with the configuration constraints described in the [VRX Technical Guide](https://github.com//osrf/vrx/wiki/documentation)
-2. Check that the DockerHub image is accessible by the `virtualrobotx` DockerHub user.
+1. Check that the WAM-V thruster and sensor configuration complies with the configuration constraints described in the VRX Technical Guide
+2. Check that the DockerHub image is accessible by the virtualrobotx DockerHub user.
 
-Once those two requirements are met, the pull request will be merged and evaluation of the solutions will begin.  
+Once those two requirements are met, the pull request will be merged and your submission is considered ready.
 
 ## Important dates
 
 | Date                          | Description                            |
 |-------------------------------|----------------------------------------|
-| 2019, October   21, 23:59 PST | Deadline for submitting your solution  |
-| 2019, October   22, 23:59 PST | Deadline for submitting a correction   |
-| 2019, October   28            | Results published                      |
+| 2022, March, date/time TBA    | Deadline for submitting your solution  |
+| 2022, March, date/time TBA    | Deadline for submitting a correction   |
+| 2022, March, date/time TBA    | Results published                      |
 
-Note: We'll allocate an extra day in the schedule (October 22) for fixing any problems related with the content of the submission files (e.g.: A noncompliant sensor or thruster configuration, a typo pointing to the DockerHub image, a problem with DockerHub permissions not letting Open Robotics to download your solution image). Teams are not allowed to modify the DockerHub image after the deadline on October 21.
+Note: We'll allocate an extra day in the schedule (date TBA) for fixing any problems related with the content of the submission files (e.g.: A noncompliant sensor or thruster configuration, a typo pointing to the DockerHub image, a problem with DockerHub permissions not letting Open Robotics to download your solution image). Teams are not allowed to modify the DockerHub image after the deadline for submitting a solution.
 
 
 ## Scoring and Results

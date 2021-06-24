@@ -1,27 +1,27 @@
 # Phase 3 - VRX Challenge #
-The process and content of the Phase 3 will be very similar to the [Phase 2: Dress Rehearsal](https://github.com/osrf/vrx/wiki/events-19-dress_rehearsal).
+The process and content of the Phase 3 will be very similar to the [Phase 2: Dress Rehearsal](https://github.com/osrf/vrx/wiki/vrx_2022-phase2_dress_rehearsal).
 
 ## Lessons Learned ##
 
-Please review our [Phase 2 Retrospective and Lessons Learned](https://github.com/osrf/vrx/wiki/events-19-phase2_retrospective) and the [Phase 2 Results](https://github.com/osrf/vrx/wiki/VRX%202019%20Results) for notes and feedback from the Phase 2 Dress Rehearsal.
+Please review our Phase 2 Retrospective and Lessons Learned and the Phase 2 Results for notes and feedback from the Phase 2 Dress Rehearsal. (These will be posted after Phase 2 has been completed).
 
 ## What to expect ##
 
 For the purposes of continued development, teams can expect that the submission process will be the same as Phase 2.  We will only introduce changes to incorporate lessons learned from Phase 2.  
 
-The VRX Tasks will be be the same as provided in the [VRX task description document](https://github.com/osrf/vrx/wiki/documentation).  Just as done in Phase 2, team performance for these tasks will be assessed by running the team software on multiple trials of each task, where each trial instantiates a specific task scenario consistent with the general task description.
+The VRX Tasks will be be the same as provided in the VRX task description document (to be released in September 2021).  Just as in Phase 2, team performance for these tasks will be assessed by running the team software on multiple trials of each task, where each trial instantiates a specific task scenario consistent with the general task description.
 
 ## Preparing your system ##
 
 To ensure that your system can adapt to previously-unseen scenarios, teams should test their system at least against all released sample tasks.
 
-To help you prepare, we've provided [Phase 2 Task Testing](https://github.com/osrf/vrx/wiki/Phase2_Task_Testing_2019) which includes thirty-six example worlds for local testing to prepare for VRX 2019, Phase 2 and Phase 3. These example worlds are representative of the task configurations and environmental conditions specified in the task documentation.
+To help you prepare, we will provide updated testing examples for VRX 2022. These will be released in September 2021. In the meantime, you may find it helpful to look at [Phase 2 Task Testing](https://github.com/osrf/vrx/wiki/Phase2_Task_Testing_2019) from VRX 2019, which includes example worlds for some of the tasks previously used in VRX 2019. These example worlds are representative of the task configurations and environmental conditions specified in the task documentation.
 
 For the evaluation of your Phase 3 submissions, the solutions will be run through new configurations that are not released prior to the Phase 3 deadline, to exercise the solutions ability to deal with new configurations and conditions.
 
 ### Docker Optional Arguments
 
-Some features of docker require extra command line arguments. If your team would like to specify an extra command line argument when executing your submitted docker image, please let the VRX Technical Team know as soon as possible by creating a new issue in the issue tracker. We will deal with these requests on a case by case basis. For now we are only aware of one team that requires the extra `nvidia_runtime=true argument` for their solution - see [this PR](https://github.com/osrf/vrx-events/pull-requests/36/2019-rehearsal-team_nirom/diff). We will make every effort to be as flexible as we can with the team solutions while providing a fair competition for all.  
+Some features of docker require extra command line arguments. If your team would like to specify an extra command line argument when executing your submitted docker image, please let the VRX Technical Team know as soon as possible by creating a new issue in the issue tracker. We will deal with these requests on a case by case basis.  We will make every effort to be as flexible as we can with the team solutions while providing a fair competition for all.  
 
 We do not expect many teams to want or need the flexibility to add additional command line arguments, but in cases were it can allow teams to innovate without giving them a competitive advantage, we want to work to make that happen.
 
@@ -55,12 +55,12 @@ Once those two requirements are met, the pull request will be merged and your su
 
 | Date                          | Description                            |
 |-------------------------------|----------------------------------------|
-| 2019, November 22, 23:59 PST  | Deadline for submitting your solution  |
-| 2019, November 23, 23:59 PST  | Deadline for submitting a correction   |
-| 2019, December 6              | Results published                      |
+| 2022, April, date/time TBA    | Deadline for submitting your solution  |
+| 2022, April, date/time TBA    | Deadline for submitting a correction   |
+| 2022, April, date/time TBA    | Results published                      |
 
-Note: We'll allocate time in the schedule (until November 25) for fixing any problems related with the content of the submission files (e.g.: A noncompliant sensor or thruster configuration, a typo pointing to the DockerHub image, a problem with DockerHub permissions not letting Open Robotics to download your solution image). Teams are not allowed to modify the DockerHub image after the deadline on November 22.
+Note: We'll allocate time in the schedule (date TBA) for fixing any problems related with the content of the submission files (e.g.: A noncompliant sensor or thruster configuration, a typo pointing to the DockerHub image, a problem with DockerHub permissions not letting Open Robotics to download your solution image). Teams are not allowed to modify the DockerHub image after the deadline for submitting solutions.
 
 ## Late Submissions ##
 
-As a rule, late submissions will not be accepted. All teams must submit the required elements by November 22. The technical team does reserve the right to accept late submissions if the submission was delayed due to unforeseen problems with the submission process. Acceptance of any submissions after the November 22 deadline will be at the discretion of the VRX Technical Team.
+As a rule, late submissions will not be accepted. All teams must submit the required elements by the solution deadline. The technical team does reserve the right to accept late submissions if the submission was delayed due to unforeseen problems with the submission process. Acceptance of any submissions after the solution deadline will be at the discretion of the VRX Technical Team.

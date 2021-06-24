@@ -4,7 +4,7 @@
 
 ## VRX Platform Information
 1. [System Requirements](https://github.com/osrf/vrx/wiki/system_requirements)
-2. [Gazebo Plugins](https://github.com/osrf/vrx/wiki/VRXGazeboPlugins)
+2. [Gazebo Plugins](https://github.com/osrf/vrx/wiki/vrx_theory)
     * Description of environmental and model plugins used in VRX
 
 ## How to cite VRX

@@ -1,0 +1,31 @@
+# How to Participate in VRX 2022
+The VRX Competition 2022 will be run using the VRX virtualization platform, and will take place in three phases. This page outlines what teams must do to compete. 
+
+## Get Ready
+* Read about the competition tasks, rules, scoring and deadlines.
+* Follow the tutorials to learn how to install and use the VRX platform.
+
+## Create your solutions
+Competitors must develop and submit solutions to each of the three phases of the competition. Follow the links below for details about each phase:
+### [Phase 1: Hello World](https://github.com/osrf/vrx/wiki/vrx_2022-phase1_hello_world)
+The first VRX milestone. Teams submit a video demonstrating they are able to run the simulation environment.
+
+### [Phase 2: Dress Rehearsal](https://github.com/osrf/vrx/wiki/vrx_2022-phase2_dress_rehearsal) 
+A test run of the competition. Teams submit preliminary solutions and get to see how they currently rank against all other competitors. 
+
+### [Phase 3: VRX Competition 2022](https://github.com/osrf/vrx/wiki/vrx_2022-phase3_competition)
+The main event. Teams submit their finished solutions and receive scores and final rankings.
+
+## Test your solution
+* Before you submit, validate your solution to make sure it passes simple sanity checks.
+* As you develop your solution, we strongly recommend you score yourself.
+
+## Submit your solution
+* [Submission process](https://github.com/osrf/vrx/wiki/submission_process)
+How to submit your solution for a phase.
+
+## See how you did 
+ * We will post results and lessons learned from each phase when they become available.
+ * [Download logs](https://github.com/osrf/vrx/wiki/download_logs)
+How to download your log files after a phase has been completed.
+

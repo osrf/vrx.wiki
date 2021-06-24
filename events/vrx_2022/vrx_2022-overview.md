@@ -4,7 +4,7 @@ The VRX Competition 2022 will be run using the VRX virtualization platform, and 
 ## Get Ready
 * Visit the [VRX Competition 2022 website](https://robotx.org/vrx-2022) to read about the competition tasks, rules, scoring and deadlines.
 * Note that fee-waivers are available to any team who wishes to apply.
-* Follow the tutorials to learn how to install and use the VRX platform.
+* Follow the [VRX tutorials](https://github.com/osrf/vrx/wiki/tutorials) to learn how to install and use the VRX platform.
 
 ## Create your solutions
 Competitors must develop and submit solutions to each of the three phases of the competition. Follow the links below for details about each phase:
@@ -18,8 +18,8 @@ A test run of the competition. Teams submit preliminary solutions and get to see
 The main event. Teams submit their finished solutions and receive scores and final rankings.
 
 ## Test your solution
-* Before you submit, validate your solution to make sure it passes simple sanity checks.
-* As you develop your solution, we strongly recommend you score yourself.
+* Before you submit, [validate your solution](https://github.com/osrf/vrx/wiki/vrx_2022-validation) to make sure it passes simple sanity checks.
+* As you develop your solution, we strongly recommend you evaluate it by running a local copy of the VRX server to see your scores for various tasks.
 
 ## Submit your solution
 * [Submission process](https://github.com/osrf/vrx/wiki/submission_process)

@@ -13,7 +13,7 @@ A single system must be designed to solve any of the VRX 2022 tasks.
 
 To ensure that your system can adapt to previously-unseen scenarios, teams should test their system at least against all released sample tasks.
 
-To help you prepare, we wil provide updated Phase 2 testing examples for VRX 2022. These will be released by September 2021. In the meantime, you may find it helpful to look at the [Phase 2 Task Testing](https://github.com//osrf/vrx/wiki/Phase2_Task_Testing_2019) from 2019, which includes example worlds for some of the tasks previously used in VRX 2019.  These example worlds are representative of the task configurations and environmental conditions specified in the task documentation.
+To help you prepare, we wil provide updated Phase 2 testing examples for VRX 2022. These will be released by September 2021. In the meantime, you may find it helpful to look at the [Phase 2 Task Testing](https://github.com//osrf/vrx/wiki/vrx_2019-phase2_testing) from 2019, which includes example worlds for some of the tasks previously used in VRX 2019.  These example worlds are representative of the task configurations and environmental conditions specified in the task documentation.
 
 For the evaluation of your Phase 2 submissions, the solutions will be run through each of these example worlds, along with some new configurations that are not released prior to the Phase 2 deadline.  The objective of this approach is to allow teams to practice with some of the actual scenarios they will see in the Phase 2 competition, so that they can compare their local performance with the results from the phase.  We also introduce new, previously-unseen scenarios, to exercise the solutions' ability to deal with new configurations and conditions.
 
@@ -33,12 +33,12 @@ We expect to receive three files from each competitor prior to this event:
 
 ### Submission testing
 
-We highly recommend that each team test their solution and the docker image by following the [Testing Your Submission](https://github.com/osrf/vrx/wiki/Testing%20your%20submission) wiki. This will allow teams to reproduce the evaluation and assessment system prior to submission. 
+We highly recommend that each team test their solution and the docker image by following the [Testing Your Submission](https://github.com/osrf/vrx/wiki/vrx_2019-testing) wiki. This will allow teams to reproduce the evaluation and assessment system prior to submission. 
 
 ### Submission process notes
 * **If you're using a private DockerHub repository, please grant access to the `virtualrobotx` DockerHub user, which will be used by the organization to access your solution.** 
 * Follow [this tutorial](https://github.com/osrf/vrx/wiki/tutorials-Creating%20a%20Dockerhub%20image%20for%20submission) for instructions about how to create your own Docker image.
-* Check out [this tutorial](https://github.com/osrf/vrx/wiki/Testing%20your%20submission) to learn how to verify your submission.
+* Check out [this tutorial](https://github.com/osrf/vrx/wiki/vrx_2019-testing) to learn how to verify your submission.
 * See the [submission process section](https://github.com/osrf/vrx/wiki/submission_process) in the wiki for instructions about how to submit these files.
 
 Once you submit the pull request, the VRX technical team will do two things before merging (accepting) the submission:

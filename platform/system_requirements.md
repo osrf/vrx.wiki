@@ -18,9 +18,11 @@ The [system setup tutorials](https://github.com/osrf/vrx/wiki/tutorials) provide
 
 The VRX software support is provided for the following software environment:
 
-- Ubuntu Desktop 18.04 Bionic (64-bit)
-- Gazebo 9.11.0+ (<9.11.0 is not sufficient)
-- ROS Melodic
+- Ubuntu Desktop 20.04 Bionic (64-bit)
+- Gazebo 11.6.0+
+- ROS Noetic
+
+Previous releases of VRX (up to 1.3.0) were tested on Ubuntu 18.04 / Gazebo 9.11.0+ / ROS Melodic. Although this environment is no longer officially supported, it remains community supported. Whenever possible, we will attempt to preserve backwards compatibility with these previous system requirements.
 
 ### Peripherals ###
 

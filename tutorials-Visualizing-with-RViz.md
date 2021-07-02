@@ -1,3 +1,4 @@
+#### *This tutorial is being updated to ROS Noetic/Gazebo11*
 # Overview
 [RViz](http://wiki.ros.org/rviz) is a standard ROS tool for visualizing messages. This tutorial explains how to run RViz to display the WAM-V and sensors that you are simulating with Gazebo.
 

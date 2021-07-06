@@ -12,6 +12,3 @@ These instructions walk you through building and running a Docker image that con
 
 ## [Build the VRX Platform](https://github.com/osrf/vrx/wiki/vrx_build_test_tutorial)
 This tutorial walks you through building the VRX software itself.
-
-## [VRX Docker Tips](https://github.com/osrf/vrx/wiki/tutorials-workingWithDocker)
-If you plan to use the container you built as your primary environment for running or developing code for VRX, you may want to work through this tutorial.

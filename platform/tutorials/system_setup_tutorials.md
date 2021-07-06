@@ -1,20 +1,20 @@
 # System Setup
 This guide explains how to build and run the VRX environment. Make sure to review the [System Requirements](https://github.com/osrf/vrx/wiki/system_requirements) before you begin.    
 
-## Set up Your Development Environment
+## Step 1: Set up Your Development Environment
 To build the VRX software, you need a development environment with the necessary dependencies installed (these include ROS, Gazebo and some utilities). There are two ways to do this:
 
-### Option 1: [Configure Your Host Machine](https://github.com/osrf/vrx/wiki/host_install_tutorial)
+### Option A: [Configure Your Host Machine](https://github.com/osrf/vrx/wiki/host_install_tutorial)
 Set up your host machine as your development environment. 
 * This involves installing all dependencies directly on the host itself.
 * This is the simplest option provided you are willing to set up your machine to use the specific version of Ubuntu/ROS/Gazebo listed in the [System Requirements](https://github.com/osrf/vrx/wiki/system_requirements).
 
-### Option 2: [Use a Docker Image](https://github.com/osrf/vrx/wiki/docker_install_tutorial)
+### Option B: [Use a Docker Image](https://github.com/osrf/vrx/wiki/docker_install_tutorial)
 Set up a Docker container with the necessary dependencies. 
 * This involves install Docker, then installing dependencies into a Docker image.
 * The image functions like a lightweight virtual machine that allows you to build and run VRX. 
 * This option is a little more complex conceptually, but has the advantage of leaving the configuration of your host machine (mostly) undisturbed. 
 * Use this option if you are using the same host for multiple development projects that make use of different software environments (for example, different ROS versions), or just prefer not to install packages on your host system.
 
-## [Build the VRX Platform](https://github.com/osrf/vrx/wiki/vrx_build_test_tutorial)
-This tutorial walks you through building and running the VRX software itself.
+## Step 2: [Build the VRX Platform](https://github.com/osrf/vrx/wiki/vrx_build_test_tutorial)
+After completing either Option A or B above, follow this tutorial to build and run the VRX software itself.

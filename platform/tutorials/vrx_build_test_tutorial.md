@@ -1,7 +1,5 @@
-# Build instructions
+# Build the VRX Platform
 This tutorial assumes you have already followed either the [Host-based Install Tutorial](https://github.com/osrf/vrx/wiki/host_install_tutorial) or the [Docker Install Tutorial](https://github.com/osrf/vrx/wiki/docker_install_tutorial).
-
-## Build the VRX Platform
 
 * Source the ROS `setup.bash` file:
 
@@ -16,7 +14,7 @@ $ cd ~/vrx_ws
 $ catkin_make
 ```
 
-## Test:
+## How to Test:
 
 * Source the VRX `setup.bash` file*:
 
@@ -34,4 +32,3 @@ $ roslaunch vrx_gazebo sandisland.launch
 * If you encounter errors, try the [Troubleshooting](https://github.com/osrf/vrx/wiki/Troubleshooting) Setup and Install page.
 
 *Remember to run this command every time you open a new terminal.
-

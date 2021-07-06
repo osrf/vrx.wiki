@@ -10,5 +10,5 @@ Instead of installing ROS and other dependencies directly on your host machine, 
 ## [Build and Run the VRX Image](https://github.com/osrf/vrx/wiki/docker_build_run_tutorial)
 These instructions walk you through building and running a Docker image that contains all the dependencies needed to build and use the VRX platform.
 
-## [Build the VRX Platform](https://github.com/osrf/vrx/wiki/vrx_build_test_tutorial)
+## Next: [Build the VRX Platform](https://github.com/osrf/vrx/wiki/vrx_build_test_tutorial)
 This tutorial walks you through building the VRX software itself.

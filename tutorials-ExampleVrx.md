@@ -1,3 +1,5 @@
+#### *This tutorial is being updated to ROS Noetic/Gazebo11*
+
 # VRX Example #
 
 This example illustrates a specific configuration similar to what some of the RobotX teams used in 2018.  It includes:

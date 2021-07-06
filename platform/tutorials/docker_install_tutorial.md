@@ -1,21 +1,17 @@
-# Run VRX Using Docker Containers#
+# Run VRX Using a Docker Container
+Instead of installing ROS and other dependencies directly on your host machine, you can use a Docker Container to create the environment you need to build and run the VRX platform. 
 
-You will need to install Docker:
+## Install Dependencies
+* Follow the [Docker installation instructions](https://docs.docker.com/engine/install/ubuntu/) to install Docker.
+* Complete the [Linux Postinstall steps](https://docs.docker.com/engine/install/linux-postinstall/) to allow you to manage Docker as a non-root user.
+* Follow Nvidia's instructions to install the [Nvidia Container Toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html#setting-up-nvidia-container-toolkit) for Ubuntu.
+* Install [Rocker](https://github.com/osrf/rocker) using one of the methods given in the official [installation instructions](https://github.com/osrf/rocker#installation) (either using `apt` with the Debian package or using `pip` install).
 
-* [Install Docker](https://github.com/osrf/vrx/wiki/tutorials-installDocker)
-    * [**Optional**: Install Nvidia Docker](https://github.com/osrf/vrx/wiki/tutorials-installNvidiaDocker) The simulation will run faster using a GPU.  If you computer has an NVIDIA GPU, and you'd like to make the GPU available to the container running the simulation, follow these directions.
+## [Build and Run the VRX Image](https://github.com/osrf/vrx/wiki/docker_build_run_tutorial)
+These instructions walk you through building and running a Docker image that contains all the dependencies needed to build and use the VRX platform.
 
-There are two options for running a VRX Docker Image:
+## [Build the VRX Platform](https://github.com/osrf/vrx/wiki/vrx_build_test_tutorial)
+This tutorial walks you through building the VRX software itself.
 
-## Option 1: Run our Pre-Built Docker Image ##
-
-This is the quickest way to get up and running with Docker. Use this option if you want a stable setup with minimal steps to get running, but without the latest changes to the source code. (Best if you are a user and don't plan to contribute to the project.)
-
- * [Download and Run](https://github.com/osrf/vrx/wiki/tutorials-runDockerHubImage) current VRX Docker image from Docker Hub
-
-## Option 2: Build Your Own VRX Image ##
-
-You can also build your own local Docker image from the latest VRX repository code. Use this option if you want your own Docker container with the most recent source code. (Best if you want to contribute to the VRX project.)
-
-
- * [Build and Run](https://github.com/osrf/vrx/wiki/tutorials-buildRunLocalImage) a local image using the latest source code.
+## [VRX Docker Tips](https://github.com/osrf/vrx/wiki/tutorials-workingWithDocker)
+If you plan to use the container you built as your primary environment for running or developing code for VRX, you may want to work through this tutorial.

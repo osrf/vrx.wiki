@@ -2,7 +2,7 @@ This tutorial will walk you through the setup required to make a computer ready 
 
 These instructions contain information for preparing your system environment.
 
-# Install all prerequisites in your host system #
+# Install all prerequisites in your host system
 
 * First, we recommend upgrading the packages installed on your system:
 
@@ -41,34 +41,3 @@ $ cd ~/vrx_ws/src
 ```bash
 $ git clone https://github.com/osrf/vrx
 ```
-
-## Build instructions ##
-
-* Source the ROS `setup.bash` file:
-
-```bash
-$ source /opt/ros/noetic/setup.bash
-```
-
-* Build all the software:
-
-```bash
-$ cd ~/vrx_ws
-$ catkin_make
-```
-
-## To test:
-
-* Source the VRX `setup.bash` file*:
-
-```bash
-$ source  ~/vrx_ws/devel/setup.bash
-```
-
-* Launch the VRX simulation with a simple world:
-
-```bash
-$ roslaunch vrx_gazebo sandisland.launch
-```
-
-*Remember to run this command every time you open a new terminal.

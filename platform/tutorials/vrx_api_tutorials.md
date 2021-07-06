@@ -4,3 +4,5 @@ Methods for making the WAM-V move using teleoperation (keyboard or gamepad) or p
 
 ## [Acoustic pingers](https://github.com/osrf/vrx/wiki/tutorials-acoustic_pingers)
 Instructions for interfacing with the sonar sensor.
+
+### Next: [Customizing VRX](https://github.com/osrf/vrx/wiki/customizing_vrx_tutorials)

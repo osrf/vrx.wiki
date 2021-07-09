@@ -1,6 +1,6 @@
 # Example Environments
 
-### [Sand Island Basic](https://github.com/osrf/vrx/wiki/tutorials-Sand_Island_Basic)
+### [Sand Island Basic](https://github.com/osrf/vrx/wiki/sand_island_tutorial)
 A simple base world, similar to the RobotX venue, with a WAM-V model.
 
 ### [VRX](https://github.com/osrf/vrx/wiki/tutorials-ExampleVrx)

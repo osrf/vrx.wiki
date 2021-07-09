@@ -70,6 +70,7 @@ of launching your environment and subscribing to any available task-specific mes
     * The current mean of the minimum errors: 
         * `rostopic echo /vrx/wayfinding/mean_error`
 1. For implementation details, see "4.1.2. Task 2: Wayfinding" in the [Competition and Task Descriptions](files/VRX%202019%20Task%20Descriptions_v1.1.pdf), or refer to the [wayfinding scoring plugin](https://github.com/osrf/vrx/blob/master/vrx_gazebo/include/vrx_gazebo/wayfinding_scoring_plugin.hh).
+1. Review the [Waypoint visualization tutorial](https://github.com/osrf/vrx/wiki/vrx_2019-waypoint_vix_tutorial) to configure waypoint visualization markers inside Gazebo for station keeping or wayfinding tasks.
 
 ### 3. Perception ###
 

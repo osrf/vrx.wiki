@@ -23,6 +23,3 @@ How to change model parameters (hydrodynamics, thrust, etc.) or environmental pa
 
 ## [Creating a Custom Dock](https://github.com/osrf/vrx/wiki/tutorials-CreateDocks)
 Create a new dock with your own shape and dimensions.
-
-## [Waypoint visualization](https://github.com/osrf/vrx/wiki/tutorials-WaypointVisualization)
-Configure waypoint visualization markers inside Gazebo for station keeping or wayfinding tasks.

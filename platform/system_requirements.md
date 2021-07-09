@@ -18,7 +18,7 @@ The [system setup tutorials](https://github.com/osrf/vrx/wiki/tutorials) provide
 
 The VRX software support is provided for the following software environment:
 
-- Ubuntu Desktop 20.04 Bionic (64-bit)
+- Ubuntu Desktop 20.04 Focal (64-bit)
 - Gazebo 11.6.0+
 - ROS Noetic
 

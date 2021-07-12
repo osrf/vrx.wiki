@@ -36,21 +36,21 @@ Paste and save the content:
 ```
 #!bash
 
-    <?xml version="1.0"?>
-    <model>
-      <name>my_dock_base</name>
-      <version>1.0</version>
-      <sdf version="1.6">model.sdf</sdf>
+<?xml version="1.0"?>
+<model>
+  <name>my_dock_base</name>
+  <version>1.0</version>
+  <sdf version="1.6">model.sdf</sdf>
 
-      <author>
-        <name>Carlos Agüero</name>
-        <email>caguero@openrobotics.org</email>
-      </author>
+  <author>
+    <name>Carlos Agüero</name>
+    <email>caguero@openrobotics.org</email>
+  </author>
 
-      <description>
-        My custom dock base.
-      </description>
-    </model>
+  <description>
+    My custom dock base.
+  </description>
+</model>
 ```
 
 * Next, create the `model.sdf.erb` file inside the `my_dock_base` directory and edit it with your favorite editor:
@@ -58,12 +58,10 @@ Paste and save the content:
 ```
 #!bash
 
-    <?xml version="1.0" ?>
-    <sdf version="1.6">
+<?xml version="1.0" ?>
+<sdf version="1.6">
 
-      <!-- Important: This file is generated. DO NOT EDIT! -->
-
-      <model name="robotx_dock_2016_base">
+  <model name="robotx_dock_2016_base">
     <%
     layout = [
     'X  X',
@@ -79,25 +77,25 @@ Paste and save the content:
     %>
     <%= ERB.new(File.read('dock_generator.erb'),
                       nil, '-', 'dock').result(binding) %>
-      </model>
-    </sdf>
+  </model>
+</sdf>
 ```
 
 The `layout` variable controls the layout of the dock. Feel free to modify this variable to your own needs. Every `X` will be transformed into a 4x4 grid dock block. Try not to use a large number of blocks, as these will be converted into visuals that might impact the performance of the simulation.
 
-* Open the `vrx_gazebo/CMakeLists.txt` file and add your model:
+* Open the `vrx_gazebo/CMakeLists.txt` file and add your model under the section for Dock base files:
 
 ```
 #!bash
 
-    # Dock base files that need to be processed with erb
-    set (dock_base_erb_files
-      models/dock_2016_base/model.sdf.erb
-      models/dock_2018_base/model.sdf.erb
+# Dock base files that need to be processed with erb
+set (dock_base_erb_files
+  models/dock_2016_base/model.sdf.erb
+  models/dock_2018_base/model.sdf.erb
 
-      # THIS IS THE ONLY LINE THAT NEEDS TO BE ADDED.
-      models/my_dock_base/model.sdf.erb
-    )
+  # THIS IS THE ONLY LINE THAT NEEDS TO BE ADDED.
+  models/my_dock_base/model.sdf.erb
+)
 ```
 
 * Generate your new dock:

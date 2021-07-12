@@ -13,7 +13,7 @@ The `vrx_gazebo` ROS package contains multiple models related to docks:
 * dock_2018_base: A dock similar to the one used during the 2018 RobotX competition with an `H` shape (two bays).
 * dock_2018: The complete 2018 floating dock with the two placards and symbols.
 
-# How to create new docks
+# How to create a new dock
 
 The docks are created using [Embedded Ruby templates](https://en.wikipedia.org/wiki/ERuby). This way, we can easily automate the creation of custom docks. Follow the next steps to create your own dock.
 
@@ -33,7 +33,7 @@ gedit model.config
 
 Paste and save the following content:
 
-```
+```{xml}
 <?xml version="1.0"?>
 <model>
   <name>my_dock_base</name>
@@ -53,7 +53,7 @@ Paste and save the following content:
 
 Next, create the `model.sdf.erb` file inside the `my_dock_base` directory and edit it with your favorite editor:
 
-```
+```{xml}
 <?xml version="1.0" ?>
 <sdf version="1.6">
 
@@ -78,13 +78,11 @@ Next, create the `model.sdf.erb` file inside the `my_dock_base` directory and ed
 </sdf>
 ```
 
-The `layout` variable controls the layout of the dock. Feel free to modify this variable to your own needs. Every `X` will be transformed into a 4x4 grid dock block. Try not to use a large number of blocks, as these will be converted into visuals that might impact the performance of the simulation.
+**Note:** The `layout` variable controls the layout of the dock. Feel free to modify this variable to your own needs. Every `X` will be transformed into a 4x4 grid dock block. Try not to use a large number of blocks, as these will be converted into visuals that might impact the performance of the simulation.
 
-* Open the `vrx_gazebo/CMakeLists.txt` file and add your model under the section for Dock base files:
+Now that you have added a new dock model, open the `vrx_gazebo/CMakeLists.txt` file and add your model under the section for Dock base files:
 
 ```
-#!bash
-
 # Dock base files that need to be processed with erb
 set (dock_base_erb_files
   models/dock_2016_base/model.sdf.erb
@@ -95,21 +93,26 @@ set (dock_base_erb_files
 )
 ```
 
-* Generate your new dock:
+Finally, generate your new dock:
 
 ```
-#!bash
-
-    $ cd ~/vrx_ws/
-    $ catkin_make
+cd ~/vrx_ws/
+catkin_make
 ```
 
-* Launch your simulation:
+# Use the new dock in Gazebo
+
+Launch your simulation:
 
 ```
-     roslaunch vrx_gazebo vrx.launch
+roslaunch vrx_gazebo vrx.launch
 ```
 
-* Insert your new dock: `Insert->my_dock_base`:
+To insert your new dock:
+* Select the "Insert" tab in the left sidebar menu.
+* Scroll down to the models in your `vrx_gazebo/models` path
+* Use the mouse to elect `my_dock_base`
+* Move the mouse over the main window to drag the new dock model into the environment.
+* Left click to place the model.
 
 ![my_dock.png](images/109597433-my_dock.png)

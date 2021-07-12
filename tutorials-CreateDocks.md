@@ -2,15 +2,15 @@
 
 In this tutorial we will demonstrate how to create new docks with your own dimensions and shapes.
 
-The `vrx_gazebo` ROS package contains multiple models related with docks:
+The `vrx_gazebo` ROS package contains multiple models related to docks:
 
-* dock_block: The basic floating building block. Basically, a dock is created by combining these blocks together.
+* dock_block: The basic floating building block. More complex docks are created by combining these blocks together.
 * dock_block_2x2: A 2x2 grid of dock blocks.
 * dock_block_3x3: A 3x3 grid of dock blocks.
 * dock_block_4x4: A 4x4 grid of dock blocks.
-* dock_2016_base: A similar dock used during the 2016 RobotX competition with an `m` shape (three bays).
+* dock_2016_base: A dock similar to the one used during the 2016 RobotX competition with an `m` shape (three bays).
 * dock_2016: The complete 2016 floating dock with the three placards and symbols.
-* dock_2018_base: A similar dock used during the 2018 RobotX competition with an `H` shape (two bays).
+* dock_2018_base: A dock similar to the one used during the 2018 RobotX competition with an `H` shape (two bays).
 * dock_2018: The complete 2018 floating dock with the two placards and symbols.
 
 # How to create new docks

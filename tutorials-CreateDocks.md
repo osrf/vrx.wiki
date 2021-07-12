@@ -17,7 +17,7 @@ The `vrx_gazebo` ROS package contains multiple models related to docks:
 
 The docks are created using [Embedded Ruby templates](https://en.wikipedia.org/wiki/ERuby). This way, we can easily automate the creation of custom docks. Follow the next steps to create your own dock.
 
-* Create a new directory for your dock (e.g.: `my_dock_base`):
+First, create a new directory for your dock (e.g.: `my_dock_base`):
 
 ```
 #!bash
@@ -25,17 +25,15 @@ The docks are created using [Embedded Ruby templates](https://en.wikipedia.org/w
 mkdir -p ~/vrx_ws/src/vrx/vrx_gazebo/models/my_dock_base && cd ~/vrx_ws/src/vrx/vrx_gazebo/models/my_dock_base
 ```
 
-* Create and edit the `model.config` file inside the `my_dock_base` directory:
+Next, create and edit the `model.config` file inside the `my_dock_base` directory:
 
 ```
 gedit model.config
 ```
 
-Paste and save the content:
+Paste and save the following content:
 
 ```
-#!bash
-
 <?xml version="1.0"?>
 <model>
   <name>my_dock_base</name>
@@ -53,15 +51,14 @@ Paste and save the content:
 </model>
 ```
 
-* Next, create the `model.sdf.erb` file inside the `my_dock_base` directory and edit it with your favorite editor:
+Next, create the `model.sdf.erb` file inside the `my_dock_base` directory and edit it with your favorite editor:
 
 ```
-#!bash
-
 <?xml version="1.0" ?>
 <sdf version="1.6">
 
   <model name="robotx_dock_2016_base">
+    <selfCollide>false</selfCollide>
     <%
     layout = [
     'X  X',
@@ -110,9 +107,9 @@ set (dock_base_erb_files
 * Launch your simulation:
 
 ```
-     roslaunch vrx_gazebo sandisland.launch
+     roslaunch vrx_gazebo vrx.launch
 ```
 
-* Insert your new dock by clicking on `Insert->my_dock_base`:
+* Insert your new dock: `Insert->my_dock_base`:
 
 ![my_dock.png](images/109597433-my_dock.png)

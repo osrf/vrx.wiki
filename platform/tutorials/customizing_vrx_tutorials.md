@@ -12,7 +12,7 @@ Examples of existing thruster configurations.
 ### [Manually Adding Sensors to the WAM-V Base](https://github.com/osrf/vrx/wiki/tutorials-AddingSensors)
 Example of manually customizing the base USV by adding sensors (GPS, camera, etc.).
 
-## [Thruster Articulation](https://github.com/osrf/vrx/wiki/tutorials-thruster_articulation)
+## [Thruster Articulation](https://github.com/osrf/vrx/wiki/thruster_articulation_tutorial)
 How to control the thrust angle.
 
 ## [Visualizing with RViz](https://github.com/osrf/vrx/wiki/tutorials-Visualizing%20with%20RViz)

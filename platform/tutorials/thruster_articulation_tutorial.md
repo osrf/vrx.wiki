@@ -53,37 +53,23 @@ The WAM-V should now spin in a counter-clockwise direction.
 
 The thruster angle is controlled by a pre-tuned PID controller at the rotating joint. It does not move the angle immediately to the position being subscribed to, but uses a PID controller to send force commands to the joint to reach the desired angle quickly and accurately. The PID constants can be tuned for different desired use.
 
+## Teleop control of thruster articulation
+* Limited control of the thruster angles is also supported using `usv_keydrive.launch` or `usv_joydrive.launch`. Read [Driving](https://github.com/osrf/vrx/wiki/tutorials-Driving) for more information.
 
 ## Configure or disable thruster articulation
-This capability is configured in the `wamv_gazebo_thruster_config.xacro` file.
+Thruster articulation settings are stored in the `wamv_gazebo_thruster_config.xacro` file.
 
-As of June 17, 2019, this means that you can set `<enableAngle>true</enableAngle>` in `wamv_gazebo_thruster_config.xacro` to control the angle of the thrusters during simulation. This allows users to publish angle commands (in radians) to the `angleTopic` (defined in `wamv_gazebo_thruster_config.xacro`) to control the thruster angle dynamically, rather than having the thruster stay at a fixed angle with respect to the boat.
-
-Open the `wamv_gazebo_thruster_config.xacro` file:
-
-
+To edit this file, run
 ```
 roscd wamv_gazebo/urdf/thruster_layouts
 gedit wamv_gazebo_thruster_config.xacro
 ```
 
-5. The parameters relevant to thruster_articulation are: 
+The parameters relevant to thruster_articulation are: 
 
-    * `<angleTopic>`: The topic name that the thruster will subscribe to (only subscribes if `<enableAngle>` is true)
-    * `<enableAngle>`: If true, the thruster will subscribe to `<angleTopic>` and change its angle accordingly. If false, the thruster will not subcribe to `<angleTopic>` and will remain fixed in its angle with respect to the boat
-    * `<maxAngle>`: The absolute value of the maximum thruster angle [radians] If a larger absolute value is published, it will be clipped to be in either the range [-maxAngle, maxAngle] or [-pi, pi] (whichever is smaller)
-
-
-* As of June 30, 2019, the thruster angles can be controlled by `usv_keydrive.launch` or `usv_joydrive.launch`. Read [Driving](https://github.com/osrf/vrx/wiki/tutorials-Driving) for more information.
+    * `<enableAngle>`: If true, thruster articulation will be enabled. 
+    * `<angleTopic>`: The topic name that the thruster will subscribe to if `<enableAngle>` is true. If `<enableAngle>` is false, the thruster will not subcribe to `<angleTopic>` and will remain fixed in its angle with respect to the vehicle. 
+    * `<maxAngle>`: The absolute value of the maximum thruster angle (in radians). If a value with a larger absolute value is published, it will be clipped to be in either the range [-maxAngle, maxAngle] or [-pi, pi], whichever is smaller.
 
 
-OLD Pictures
 
-![RQT_Publisher.png](images/3233543218-RQT_Publisher.png)
-
-![RQT_PUB_1.png](images/2140541476-RQT_PUB_1.png)
-
-![90 Degree Thrusters.png](images/1573770290-90%20Degree%20Thrusters.png)
-
-
-![Neg 90 Degree Thrusters.png](images/1788754463-Neg%2090%20Degree%20Thrusters.png)

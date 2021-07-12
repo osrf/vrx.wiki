@@ -12,8 +12,7 @@ roslaunch vrx_gazebo vrx.launch
 ```
 This will launch and environment containing a WAM-V with the `T` thruster configuration. Using the Gazebo interface, position the camera even with the surface of the water so all three thrusters are visible:
 
-SCREENSHOT HERE
-
+![WAM-V T Thruster Default Configuration](images/wamv_t_thruster_default.png)
 Next, in a separate terminal, run 
 
 ```
@@ -28,7 +27,7 @@ rosrun rqt_publisher rqt_publisher
 ```
 This will open a new window similar to the one shown below. Click on the _topic_ dropdown menu and scroll to the bottom to choose each of the six thruster angle/command topics you just listed, then press the green plus sign on the right to add them. Expand each by clicking on the arrow to show the current value in the "expression" field:
 
-SCREENSHOT HERE
+rqt_pub_thruster_topics.png
 
 ### Publish thrust angles and commands
 To see the effect of publishing various values to the thruster topics, double click the expression value for a topic and enter the new desired value. Then click the checkmark next to the topic to start publishing.
@@ -36,7 +35,7 @@ To see the effect of publishing various values to the thruster topics, double cl
 #### Example: Changing angle and thrust
 * Change `left_thrust_angle` and `right_thrust_angle` to 1.57 to see the left and right thrusters rotate by 90 degrees (pi/2 radians) in the counter-clockwise (positive) direction, as shown below. 
 
-SCREENSHOT HERE
+rqt_pub_clockwise_spin.png
 
 * Now set the right and left `thrust_cmd` topics to 2 to cause the WAM-V to spint clockwise.
 
@@ -46,7 +45,7 @@ SCREENSHOT HERE
 * We have set `<maxAngle>${pi/2}</maxAngle>`, so `-10` will be clipped to `${-pi/2}` or `-1.57`.
 * This will cause the left and right thrusters to rotate -90 degrees (-pi/2 radians) in the clockwise (negative) direction, as shown below. 
 
-SCREENSHOT HERE
+rqt_pub_angle_clip.png
 
 The WAM-V should now spin in a counter-clockwise direction.
 

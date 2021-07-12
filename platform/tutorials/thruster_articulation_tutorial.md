@@ -4,7 +4,7 @@
 
 The VRX simulator supports the ability to rotate thrusters to change the direction of their thrust. This capability is enabled by default.
 
-## Control thruster articulation with `rqt_publisher`
+## Controlling thruster articulation with `rqt_publisher`
 The `rqt_publisher` tool provides a convenient graphical interface for experimenting with thruster articulation parameters. To set it up, first launch the example world:
 
 ```

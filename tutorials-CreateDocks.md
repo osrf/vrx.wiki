@@ -15,14 +15,14 @@ The `vrx_gazebo` ROS package contains multiple models related to docks:
 
 # How to create new docks
 
-The docks are created using [erb templates](https://en.wikipedia.org/wiki/ERuby). This way, we can easily automate the creation of custom docks. Follow the next steps to create your own dock.
+The docks are created using [Embedded Ruby templates](https://en.wikipedia.org/wiki/ERuby). This way, we can easily automate the creation of custom docks. Follow the next steps to create your own dock.
 
 * Create a new directory for your dock (e.g.: `my_dock_base`):
 
 ```
 #!bash
 
-   $ mkdir -p ~/vrx_ws/src/vrx_gazebo/models/my_dock_base && cd ~/vrx_ws/src/vrx_gazebo/models/my_dock_base
+mkdir -p ~/vrx_ws/src/vrx/vrx_gazebo/models/my_dock_base && cd ~/vrx_ws/src/vrx/vrx_gazebo/models/my_dock_base
 ```
 
 * Create and edit the `model.config` file inside the `my_dock_base` directory:

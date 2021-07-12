@@ -21,5 +21,5 @@ See the WAM-V and sensors in RViz.
 ## [Changing Simulation Parameters](https://github.com/osrf/vrx/wiki/tutorials-ChangingPluginParameters)
 How to change model parameters (hydrodynamics, thrust, etc.) or environmental parameters (wind, waves, etc.) to customize your scenario.
 
-## [Creating a Custom Dock](https://github.com/osrf/vrx/wiki/tutorials-CreateDocks)
+## [Creating a Custom Dock](https://github.com/osrf/vrx/wiki/create_docks_tutorial)
 Create a new dock with your own shape and dimensions.

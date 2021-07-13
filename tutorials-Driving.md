@@ -48,9 +48,13 @@ roslaunch vrx_gazebo usv_joydrive.launch
 
 For the default configuration, the left stick up/down axis (axis 1) is mapped to the left thruster and the right stick up/down axis (axis 3) is mapped to the right thruster.  Therefore, pushing both sticks forward should cause the WAM-V to drive forward.
 
+**Notes for Logitech F310**:
+If you are using the default configuration:
+* Make sure the [Mode light](http://support.logitech.com/en_my/article/21691?product=a0qi00000069ueWAAQ) is unlit.
+* The switch on the bottom of the controller must be set to "D", not "X".
+
 As of June 30 2019, we have added thruster articulation control functionality to `usv_joydrive.launch`. If thruster articulation is on (look at the [Thruster Articulation](https://github.com/osrf/vrx/wiki/tutorials-thruster_articulation) page for information about setting this up), you are also able to control the thruster angles relative to the WAM-V.
 
-If you are using the Logitech F310 with the default configuration, make sure the [Mode light](http://support.logitech.com/en_my/article/21691?product=a0qi00000069ueWAAQ) is unlit.
 
 If you are using a different input device compatible with the joy package, you can edit the [diffdrive.yaml](https://github.com/osrf/vrx/blob/master/vrx_gazebo/config/diffdrive.yaml) configuration file so that the pertinent axis of your device are used.
 

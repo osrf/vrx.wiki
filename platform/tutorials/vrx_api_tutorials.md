@@ -1,5 +1,5 @@
 # Using the VRX API
-## [Driving](https://github.com/osrf/vrx/wiki/tutorials-Driving)
+## [Driving](https://github.com/osrf/vrx/wiki/driving_overview_tutorial)
 Methods for making the WAM-V move using teleoperation (keyboard or gamepad) or programmatically.
 
 ## [Acoustic pingers](https://github.com/osrf/vrx/wiki/tutorials-acoustic_pingers)

@@ -72,7 +72,7 @@ Let's add a few buoys into the world to make some obstacles to avoid. Put these 
 ### Running vrx_gazebo with a custom world
 Now that you have created a new world file, you can launch the simulation again with this world:
 
-First, generate the compiled XML from the xacro file using this or [another method](https://github.com/osrf/vrx/wiki/tutorials-Working%20with%20xacro%20files):
+First, generate the compiled XML from the xacro file using:
 ```
 rosrun xacro xacro example_course.world.xacro > my_world.world
 ```

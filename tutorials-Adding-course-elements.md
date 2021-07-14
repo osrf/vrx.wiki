@@ -51,7 +51,7 @@ The first line imports the *sydneyregatta* macro defined in vrx_gazebo. The seco
 
 The remainder of the file is simply adding different environmental elements, such as waves and wind.
 
-Let's add a few buoys into the world to make some obstacles to avoid. Put these lines befroe **</world>** tag:
+Let's add a few buoys into the world to make some obstacles to avoid. Put these lines before **</world>** tag:
 ```
     <include>
       <!-- Small buoy found in vrx_gazebo -->

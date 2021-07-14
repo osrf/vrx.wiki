@@ -18,7 +18,7 @@ How to control the thrust angle.
 ## [Visualizing with RViz](https://github.com/osrf/vrx/wiki/tutorials-Visualizing%20with%20RViz)
 See the WAM-V and sensors in RViz.
 
-## [Changing Simulation Parameters](https://github.com/osrf/vrx/wiki/tutorials-ChangingPluginParameters)
+## [Changing Simulation Parameters](https://github.com/osrf/vrx/wiki/changing_plugin_params_tutorial)
 How to change model parameters (hydrodynamics, thrust, etc.) or environmental parameters (wind, waves, etc.) to customize your scenario.
 
 ## [Creating a Custom Dock](https://github.com/osrf/vrx/wiki/create_docks_tutorial)

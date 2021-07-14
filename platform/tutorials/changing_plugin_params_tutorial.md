@@ -5,8 +5,9 @@
 * The model parameters (USV drag coefficient, wind speed, etc.) can be changed through the use of SDF configuration files.
 * Changing these parameters allows users to test their solutions under a variety of conditions.
 
-This tutorial describes the organization of the base parameter files in this repository, and gives an example of how to change a parameter.  
+This tutorial describes the organization of the base parameter files in this repository, and gives examples explaining how to change wind and wave parameters.  
 
+## Location and description of parameters 
 | Description | File Location | Notes |
 |-------------|---------------|------ |
 | Hydrodynamic parameters (drag, added mass, etc.) | wamv_gazebo/urdf/dynamics/wamv_gazebo_dynamics_plugin.xacro | Current parameters based on FAU Publication https://doi.org/10.1016/j.oceaneng.2016.09.037 |
@@ -15,12 +16,20 @@ This tutorial describes the organization of the base parameter files in this rep
 | Wind velocity and windage coefficients | vrx_gazebo/worlds/sandisland.world.xacro and vrx_gazebo/worlds/xacros/usv_wind_plugin.xacro | Windage coefficients from same FAU report https://doi.org/10.1016/j.oceaneng.2016.09.037 |
 | Fog and Ambient visual conditions | vrx_gazebo/worlds/sandisland.xacro | See current version of the [VRX Technical Guide](https://github.com/osrf/vrx/wiki/documentation) for the envelope of values which used in the VRX challenge. |
 
+## Example: Changing the Wind
+In this example we'll walk through running a simulation with different wind conditions.  
 
-# Example: Changing the Wind #
-As an illustrative example, we'll go through testing our simulation with different wind conditions.  
+### Default wind parameters
+The default wind parameters (speed, variability, direction, etc.) are defined in the [vrx_gazebo/worlds/xacros/usv_wind_plugin.xacro](https://github.com/osrf/vrx/blob/master/vrx_gazebo/worlds/xacros/usv_wind_plugin.xacro) file.
+* This file defines an XML macro that is used to add the usv_wind_plugin to a Gazebo world.
+* Changing parameters in this file will change the default wind conditions for the simulation.
 
- * The default wind parameters (speed, variability, direction, etc.) are defined in the [vrx_gazebo/worlds/xacros/usv_wind_plugin.xacro](https://github.com/osrf/vrx/blob/master/vrx_gazebo/worlds/xacros/usv_wind_plugin.xacro) file.  The file defines an XML macro that is then used when defining Gazebo worlds to specify use of the usv_wind_plugin.  Changing parameters in this file will change the default wind conditions for the simulation.
- * The models affected by the wind and how they are affected is defined in the specific world file.  For example, the [vrx_gazebo/worlds/sandisland.world.xacro](https://github.com/osrf/vrx/blob/master/vrx_gazebo/worlds/sandisland.world.xacro) file calls the usv_wind_gazebo macro defined in the usv_wind_plugin.xacro file and specifies that the wind forces should be applied to the `wamv` model with specific wind coefficients. If you view the sandisland.world.xacro file you will see lines like this...
+### Wind Objects
+The Gazebo world file defines which models are affected by the wind and how they are affected.
+* Each affected object is listed as a `wind_obj` under the `wind_objs` element.
+* The wind coefficients for each object are included in its `wind_obj` description.
+
+For example, below is an exerpt from the [vrx_gazebo/worlds/sandisland.world.xacro](https://github.com/osrf/vrx/blob/master/vrx_gazebo/worlds/sandisland.world.xacro) file: 
 
 ```
 <xacro:include filename="$(find vrx_gazebo)/worlds/xacros/gazebo_wind_plugin.xacro"/>
@@ -34,18 +43,27 @@ As an illustrative example, we'll go through testing our simulation with differe
   </wind_objs>
 </xacro:usv_wind_gazebo>
 ```
+These lines call the `usv_wind_gazebo` macro and specify that the wind forces should be applied to the `wamv` model with the wind coefficients given.
+
 Any number of wind_obj's may be added under wind_objs. Only one link per model is supported.
+
+### Changing wind parameters
 
 To change the wind plugin parameters we can do a combination of the following:
 
  * Change the default wind parameters [vrx_gazebo/worlds/xacros/usv_wind_plugin.xacro](https://github.com/osrf/vrx/blob/master/vrx_gazebo/worlds/xacros/usv_wind_plugin.xacro)
  * Override the default parameters when calling the macro in the [vrx_gazebo/worlds/sandisland.world.xacro](https://github.com/osrf/vrx/blob/master/vrx_gazebo/worlds/sandisland.world.xacro) file.
  * Change the models affected by wind or their coefficients in [vrx_gazebo/worlds/sandisland.world.xacro](https://github.com/osrf/vrx/blob/master/vrx_gazebo/worlds/sandisland.world.xacro).
- * Note: Make sure to run `catkin_make` after any changes to process the XML macros.
 
-For development purposes, the instantaneous wind speed is published as a ROS message.  After starting the simulation (`roslaunch vrx_gazebo sandisland.launch`) the wind velocity can be published using rqt_topic (`rqt_plot /vrx/debug/wind/speed/data').  Below are some examples to illustrate how the wind parameters affect the time history:
+**Note**: Make sure to run `catkin_make` after any changes to process the XML macros.
 
-## 
+### Visualizing the impact of wind parameters
+For development purposes, the instantaneous wind speed is published as a ROS message. After launching the simulation, we can visualize wind speed using `rqt_topic` as follows:
+```
+rqt_plot /vrx/debug/wind/speed/data
+```
+Below are some examples to illustrate how the wind parameters affect the time history:
+
 | Wind Parameters | Time History |
 |-----------------|--------------|
 | mean_vel = 8; var_gain = 0; var_time = 1 | ![Screenshot from 2019-07-02 13-25-52.png](images/4044523634-Screenshot%20from%202019-07-02%2013-25-52.png) |
@@ -53,9 +71,9 @@ For development purposes, the instantaneous wind speed is published as a ROS mes
 | mean_vel = 0; var_gain = 8; var_time = 10 | ![Screenshot from 2019-07-02 13-32-09.png](images/2800119210-Screenshot%20from%202019-07-02%2013-32-09.png) |
 | mean_vel = 8; var_gain = 8; var_time = 1 | ![Screenshot from 2019-07-02 13-34-08.png](images/1533815556-Screenshot%20from%202019-07-02%2013-34-08.png) |
 
-NOTE: For another example, see vrx_gazebo/worlds/wind_test.world.xacro
+For another example, see vrx_gazebo/worlds/wind_test.world.xacro
 
-# Example: Changing the Wave Field #
+## Example: Changing the Wave Field
 
 As an illustrative example, we'll go through testing the simulation with different wave scenarios.  The wave field characteristics are defined in the `wave_gazebo/world_models/ocean_waves/model.xacro` file.  When we open the file we see a section that looks like this...
 

@@ -215,11 +215,11 @@ Look at the WAM-V in the Sydney Regatta Centre. It should have your new thruster
 
 As of July 15, 2021 there are 3 main compliance rules
 
-* All sensors must be contained within one of the sensor bounding boxes (details [here](https://github.com/osrf/vrx/blob/master/vrx_gazebo/src/vrx_gazebo_python/generator_scripts/wamv_config/sensor_compliance/bounding_boxes.yaml)). The image below shows the position of the bounding boxes as of July 15, 2021.
+* All sensors must be contained within one of the sensor bounding boxes (details [here](https://github.com/osrf/vrx/blob/master/vrx_gazebo/config/wamv_config/sensor_compliance/bounding_boxes.yaml)). The image below shows the position of the bounding boxes as of July 15, 2021.
 
 ![Sensor_Bounding_Boxes.png](images/944675456-Sensor_Bounding_Boxes.png)
 
-*  All thrusters must be contained within one of the thruster bounding boxes (details [here](https://github.com/osrf/vrx/blob/master/vrx_gazebo/src/vrx_gazebo_python/generator_scripts/wamv_config/thruster_compliance/bounding_boxes.yaml)). The image below shows the position of the bounding boxes as of July 15, 2021.
+*  All thrusters must be contained within one of the thruster bounding boxes (details [here](https://github.com/osrf/vrx/blob/master/vrx_gazebo/config/wamv_config/thruster_compliance/bounding_boxes.yaml)). The image below shows the position of the bounding boxes as of July 15, 2021.
 
 ![Thruster_Bounding_Boxes.png](images/3942344441-Thruster_Bounding_Boxes.png)
 

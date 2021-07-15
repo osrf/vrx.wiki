@@ -207,7 +207,7 @@ Next, launch the example world with your WAM-V:
 $ roslaunch vrx_gazebo sydneyregatta.launch urdf:=$HOME/my_wamv/my_wamv_3.urdf
 ```
 
-Look at the WAM-V in sand island. It should have your new thruster and sensor configurations. If everything went correctly and you used the example thruster and sensor configuration yaml files below, you should see the desired sensors and thrusters. Please note the multiple cameras.
+Look at the WAM-V in the Sydney Regatta Centre. It should have your new thruster and sensor configurations. If everything went correctly and you used the example thruster and sensor configuration yaml files below, you should see the desired sensors and thrusters. Please note the multiple cameras.
 
 ![Five Cameras.png](images/4030317114-Five%20Cameras.png)
 

@@ -1,16 +1,16 @@
-The effect of thrusters on the WAM-V is simulated by the [usv_gazebo_thrust_plugin](https://github.com/osrf/vrx/blob/master/usv_gazebo_plugins/src/usv_gazebo_thrust_plugin.cc) Gazebo model plugin.  The plugin is configured using "thruster" tags within the SDF description.  For this example, we are using the default configuration - the fixed aft thrusters.  The propulsion configuration takes place in the [wamv_aft_thrusters.xacro](https://github.com/osrf/vrx/blob/master/wamv_gazebo/urdf/thruster_layouts/wamv_aft_thrusters.xacro) definition file which makes use of the general purpose xacro macro defined in [wamv_gazebo_thruster_config.xacro](https://github.com/osrf/vrx/blob/master/wamv_gazebo/urdf/thruster_layouts/wamv_gazebo_thruster_config.xacro).  Within each thruster definition the "cmdTopic" tag specifies the ROS topic to which the plugin is subscribed.  Messages of type [std_msgs/Float32](http://docs.ros.org/kinetic/api/std_msgs/html/msg/Float32.html) are used to describe each thruster input. Each command is a normalized value between -1.0 to 1.0, where 1.0 is maximum forward force and -1.0 is maximum reverse force.  The mapping between this normalized thruster command and the actual force applied to the model is discussed in [Theory of Operation](https://github.com/bsb808/robotx_docs/blob/master/theoryofoperation/theory_of_operation.pdf) document.
+The effect of thrusters on the WAM-V is simulated by the [usv_gazebo_thrust_plugin](https://github.com/osrf/vrx/blob/master/usv_gazebo_plugins/src/usv_gazebo_thrust_plugin.cc) Gazebo model plugin.  The plugin is configured using "thruster" tags within the SDF description.  For this example, we are using the default configuration - the differential thrust with two thrusters.  The propulsion configuration takes place in the [wamv_aft_thrusters.xacro](https://github.com/osrf/vrx/blob/master/wamv_gazebo/urdf/thruster_layouts/wamv_aft_thrusters.xacro) definition file which makes use of the general purpose xacro macro defined in [wamv_gazebo_thruster_config.xacro](https://github.com/osrf/vrx/blob/master/wamv_gazebo/urdf/thruster_layouts/wamv_gazebo_thruster_config.xacro).  Within each thruster definition the "cmdTopic" tag specifies the ROS topic to which the plugin is subscribed.  Messages of type [std_msgs/Float32](http://docs.ros.org/kinetic/api/std_msgs/html/msg/Float32.html) are used to describe each thruster input. Each command is a normalized value between -1.0 to 1.0, where 1.0 is maximum forward force and -1.0 is maximum reverse force.  The mapping between this normalized thruster command and the actual force applied to the model is discussed in [Theory of Operation](https://github.com/bsb808/robotx_docs/blob/master/theoryofoperation/theory_of_operation.pdf) document.
 
 # Example Configurations
 
-The image below illustrates a few possible thruster configurations.
+The image below illustrates a few possible thruster configurations. Note that all the thrusters support variable stern.
 
 ![Propulsion Options.png](images/2101300599-Propulsion%20Options.png)
 
 The topics below illustrate how to run three of the four configurations.
 
-## "H": Differential Thrust with Two, Fixed Stern Thrusters #
+## "H": Differential Thrust with Two Thrusters #
 
-The default configuration is the "H" configuration with two, fixed stern thrusters.
+The default configuration is the "H" configuration with two thrusters.
 
 If you run the example simulation without any command line options
 
@@ -42,7 +42,7 @@ To generate a WAM-V propulsion/thruster configuration that looks like the image 
 
 
 
-# "X": Holonomic Thruster Configuration with Four Fixed Thrusters
+# "X": Holonomic Thruster Configuration with Four Thrusters
 
 Using the same process describe above, we can add a new set of URDF descriptions (visual and plugin) to define the holonomic configuration.  As an example, we can call this new setup by specifying the "X" thrust configuration...
 

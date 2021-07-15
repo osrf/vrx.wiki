@@ -27,7 +27,7 @@ $ cd example_vrx_package/
 $ roscp wamv_gazebo wamv_gazebo.urdf.xacro my_wamv.urdf.xacro
 ```
 
-Notice that the file you copied is a **.xacro** file. If you aren't familiar with xacro files, you should read [this](https://github.com/osrf/vrx/wiki/tutorials-Working%20with%20xacro%20files) tutorial first.
+Notice that the file you copied is a **.xacro** file. If you aren't familiar with xacro files, you should read [this](http://wiki.ros.org/xacro) tutorial first.
 
 The [original xacro file](https://github.com/osrf/vrx/blob/master/wamv_gazebo/urdf/wamv_gazebo.urdf.xacro) defines the base WAM-V, the propulsion configuration, and then adds some example sensors using xacro tags.
 

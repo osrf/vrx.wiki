@@ -2,7 +2,7 @@ The effect of thrusters on the WAM-V is simulated by the [usv_gazebo_thrust_plug
 
 # Example Configurations
 
-The image below illustrates a few possible thruster configurations.
+The image below illustrates a few possible thruster configurations. Note that all the thrusters support variable stern.
 
 ![Propulsion Options.png](images/2101300599-Propulsion%20Options.png)
 

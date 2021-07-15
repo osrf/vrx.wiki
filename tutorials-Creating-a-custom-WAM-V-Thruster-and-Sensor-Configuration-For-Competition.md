@@ -223,7 +223,7 @@ As of July 15, 2021 there are 3 main compliance rules
 
 ![Thruster_Bounding_Boxes.png](images/3942344441-Thruster_Bounding_Boxes.png)
 
-* The number of each sensor and thruster in the configuration must be within the limit defined [here for sensors](https://github.com/osrf/vrx/blob/master/vrx_gazebo/src/vrx_gazebo_python/generator_scripts/wamv_config/sensor_compliance/numeric.yaml) and [here for thrusters](https://github.com/osrf/vrx/blob/master/vrx_gazebo/src/vrx_gazebo_python/generator_scripts/wamv_config/thruster_compliance/numeric.yaml). 
+* The number of each sensor and thruster in the configuration must be within the limit defined [here for sensors](https://github.com/osrf/vrx/blob/master/vrx_gazebo/config/wamv_config/sensor_compliance/numeric.yaml) and [here for thrusters](https://github.com/osrf/vrx/blob/master/vrx_gazebo/config/wamv_config/thruster_compliance/numeric.yaml). 
 
 * For thrusters, there can only be one thruster in each bounding box. This is to prevent teams from stacking thrusters together in one location, which is physically infeasible.
 
@@ -246,11 +246,11 @@ Next, it calls a xacro command to generate the urdf at `wamv_target` using [this
 
 * To setup a WAM-V with no thruster and no sensors, you can create empty files `empty_thruster_config.yaml` and `empty_sensor_config.yaml` and then pass them in as parameters to `generate_wamv.launch`
 
-* When `sandisland.launch` or any other simulation launch file is called, if the `urdf` parameter is given, it will use that file for the WAM-V configuration. If the `urdf` parameter is not given, then it will use the default configuration given in the launch file.
+* When `sydneyregatta.launch` or any other simulation launch file is called, if the `urdf` parameter is given, it will use that file for the WAM-V configuration. If the `urdf` parameter is not given, then it will use the default configuration given in the launch file.
 
 ## Supported Thrusters and Sensors
 
-Supported thrusters and sensors can be seen in [allowed thrusters](https://github.com/osrf/vrx/blob/master/vrx_gazebo/src/vrx_gazebo_python/generator_scripts/wamv_config/thruster_compliance/numeric.yaml) and [allowed sensors](https://github.com/osrf/vrx/blob/master/vrx_gazebo/src/vrx_gazebo_python/generator_scripts/wamv_config/sensor_compliance/numeric.yaml) (currently as of July 15, 2021 we have only one thruster type).
+Supported thrusters and sensors can be seen in [allowed thrusters](https://github.com/osrf/vrx/blob/master/vrx_gazebo/config/wamv_config/thruster_compliance/numeric.yaml) and [allowed sensors](https://github.com/osrf/vrx/blob/master/vrx_gazebo/config/wamv_config/sensor_compliance/numeric.yaml) (currently as of July 15, 2021 we have only one thruster type).
 
 ## Thrusters and Sensors Default and Required Parameters
 

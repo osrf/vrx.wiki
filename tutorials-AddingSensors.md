@@ -59,7 +59,7 @@ $ rosrun xacro xacro my_wamv.urdf.xacro > my_wamv.urdf
 ```
 Next, run the simulation with a custom urdf argument:
 ```
-$ roslaunch vrx_gazebo sandisland.launch urdf:=`pwd`/my_wamv.urdf
+$ roslaunch vrx_gazebo sydneyregatta.launch urdf:=`pwd`/my_wamv.urdf
 ```
 You can open rviz/rqt to see your new sensors (for help on how to do this, see the [RVIZ tutorial](https://github.com/osrf/vrx/wiki/tutorials-Visualizing%20with%20RVIZ)):
 

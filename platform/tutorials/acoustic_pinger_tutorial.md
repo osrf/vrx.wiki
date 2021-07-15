@@ -1,15 +1,17 @@
-# Overview #
+# Acoustic Beacon
 
-Some of the RobotX Challenge tasks contain an underwater acoustic beacon. As an example, in the "entrance and exit gates" task, teams should detect the active beacon and transit through the gate in which the active beacon is located.
+Some of the RobotX Challenge tasks make use of an underwater acoustic beacon. As an example, the RobotX "Entrance and Exit Gates" task, requires teams to detect an active beacon and transit through the gate in which the beacon is located.
 
-# Read the acoustic beacon
+## Reading acoustic beacon messages
 
-The VRX WAM-V is equipped with a sensor that detects the underwater acoustic beacon. As usual, a ROS topic is periodically published with the data provided by the sensor in the topic `/wamv/sensors/pingers/pinger/range_bearing`. Let's see an example:
+The VRX WAM-V is equipped with a sensor that detects the underwater acoustic beacon. The sensor periodically publishes data to the ROS topic `/wamv/sensors/pingers/pinger/range_bearing` using the RangeBearing [message definition](https://github.com/osrf/vrx/blob/master/usv_msgs/msg/RangeBearing.msg).
 
-* Launch the VRX simulation:
+You can use `rostopic echo` command to read the output of this sensor as follows:
+
+* Launch the VRX 2019 simulation environment:
 
 ```
-roslaunch vrx_gazebo vrx.launch
+roslaunch vrx_gazebo vrx_2019.launch
 ```
 
 * Show the data published by the acoustic sensor:
@@ -18,7 +20,7 @@ roslaunch vrx_gazebo vrx.launch
 rostopic echo /wamv/sensors/pingers/pinger/range_bearing
 ```
 
-You should see an output similar to this one:
+You should see a stream of messages similar to this one:
 
 ```
 header: 
@@ -33,11 +35,37 @@ elevation: -0.0155547577888
 ---
 ```
 
-And here's the [message definition](https://github.com/osrf/vrx/blob/master/usv_msgs/msg/RangeBearing.msg).
+**Notes**:
+* The sensor gives you a value in spherical coordinates: a distance (range) and two angles (bearing and elevation).
+* The value that you'll get from the sensor includes some noise.
 
-Note that the sensor gives you a value in spherical coordinates: a distance (range) and two angles (bearing and elevation). The value that you'll get from the sensor includes some noise.
+## Visualize sensor measurements in RViz
+For convenience, we have included a `pinger.launch` file that places the acoustic beacon under one of the entrance gates. This launch file also publishes RViz markers in the location where the beacon is detected. To use this file, open a new terminal and run:
 
-# Change the pinger location and visualize sensor measurements in RViz
+```
+roslaunch vrx_gazebo pinger.launch
+```
+
+Now, let's start RViz. Open two new terminals and run:
+
+```
+roslaunch wamv_gazebo localization_example.launch
+```
+in the first, then
+```
+roslaunch wamv_gazebo rviz_vrx.launch
+```
+in the second. This will open the RViz interface. In Rviz, click the `Add` button, select the `By topic` tab, and select `/wamv/sensors/pingers/pinger/marker/signal/Marker`, and then, hit OK.
+
+Now, select the WAM-V, hit `t` (translate), and drag and drop the WAM-V next to the entrance gate.
+
+![gazebo_pinger.png](images/4120592019-gazebo_pinger.png)
+
+You should visualize in RViz a blue arrow showing the location of the beacon according to your acoustic sensor.
+
+![rviz_pinger.png](images/2069800313-rviz_pinger.png)
+
+## Change the pinger location
 
 The topic `/wamv/sensors/pingers/pinger/set_pinger_position` allows you to change the beacon location. You need to publish a Vector3 message. [Here](http://docs.ros.org/melodic/api/geometry_msgs/html/msg/Vector3.html)'s the message definition.
 
@@ -47,25 +75,4 @@ For example, to change the pinger location to the origin, you would run:
 rostopic pub -r 10 /wamv/sensors/pingers/pinger/set_pinger_position geometry_msgs/Vector3 -- 0 0 0
 ```
 
-For simplicity, we have included a launch file that places the acoustic beacon under one of the entrance gate. Additionally, this launch file publishes RViz markers in the location where the beacon is detected. Let's start by launching `pinger.launch`. Type in a new terminal:
 
-```
-roslaunch vrx_gazebo pinger.launch
-```
-
-Now, let's start RViz. Type in a new terminal:
-
-```
-roslaunch wamv_gazebo localization_example.launch &
-roslaunch wamv_gazebo rviz_vrx.launch
-```
-
-Click the `Add` button, select the `By topic` tab, and select `/wamv/sensors/pingers/pinger/marker/signal/Marker`, and then, hit OK.
-
-Now, select the WAM-V, hit `t` (translate), and drag and drop the WAM-V next to the entrance gate.
-
-![gazebo_pinger.png](images/4120592019-gazebo_pinger.png)
-
-You should visualize in RViz a blue arrow showing the location of the beacon according to your acoustic sensor.
-
-![rviz_pinger.png](images/2069800313-rviz_pinger.png)

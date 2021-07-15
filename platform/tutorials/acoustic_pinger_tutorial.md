@@ -46,22 +46,24 @@ For convenience, we have included a `pinger.launch` file that places the acousti
 roslaunch vrx_gazebo pinger.launch
 ```
 
-Now, let's start RViz. Open two new terminals and run:
+Now, let's start RViz. Open two new terminals. In the first, run:
 
 ```
-roslaunch wamv_gazebo localization_example.launch
+roslaunch wamv_gazebo localization_example.launch 
 ```
-in the first, then
+(Note that this command may produce a lot of warnings due to a [recent change in ROS](https://github.com/ros/geometry2/issues/467). For purposes of this tutorial they can be disregarded.) 
+
+In the second terminal, run
 ```
 roslaunch wamv_gazebo rviz_vrx.launch
 ```
-in the second. This will open the RViz interface. In Rviz, click the `Add` button, select the `By topic` tab, and select `/wamv/sensors/pingers/pinger/marker/signal/Marker`, and then, hit OK.
+to start RViz. In Rviz window, click the `Add` button, select the `By topic` tab, and select `/wamv/sensors/pingers/pinger/marker/signal/Marker`, and then, hit OK.
 
 Now, select the WAM-V, hit `t` (translate), and drag and drop the WAM-V next to the entrance gate.
 
 ![gazebo_pinger.png](images/4120592019-gazebo_pinger.png)
 
-You should visualize in RViz a blue arrow showing the location of the beacon according to your acoustic sensor.
+You should see a blue arrow in your Rviz display showing the location of the beacon according to your acoustic sensor.
 
 ![rviz_pinger.png](images/2069800313-rviz_pinger.png)
 
@@ -74,5 +76,5 @@ For example, to change the pinger location to the origin, you would run:
 ```
 rostopic pub -r 10 /wamv/sensors/pingers/pinger/set_pinger_position geometry_msgs/Vector3 -- 0 0 0
 ```
-
+Try this command while watching your Rviz window to see the blue arrow redirect toward the new location. Killing the command will cause the sensor location to revert to the position published by the `set_pinger_position.py` node (launched by `pinger.launch`).
 

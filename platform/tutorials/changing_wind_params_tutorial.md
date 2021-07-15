@@ -3,7 +3,7 @@ In this example we'll walk through running a simulation with different wind cond
 
 ## Default wind parameters
 The default wind parameters (speed, variability, direction, etc.) are defined in the [vrx_gazebo/worlds/xacros/usv_wind_plugin.xacro](https://github.com/osrf/vrx/blob/master/vrx_gazebo/worlds/xacros/usv_wind_plugin.xacro) file.
-* This file defines an XML macro that is used to add the usv_wind_plugin to a Gazebo world.
+* This file defines the `usv_wind_gazebo` macro that is used to add the `usv_wind_plugin` to a Gazebo world.
 * Changing parameters in this file will change the default wind conditions for the simulation.
 
 ## Wind Objects
@@ -54,4 +54,6 @@ Below are some examples to illustrate how the wind parameters affect the time hi
 
 For another example, see vrx_gazebo/worlds/wind_test.world.xacro
 
-
+## See Also: 
+### [Changing the Wave Field](https://github.com/osrf/vrx/wiki/changing_wave_params_tutorial)
+### [Changing Fog and Ambient Lighting](https://github.com/osrf/vrx/wiki/changing_visual_params_tutorial)

@@ -20,3 +20,7 @@ For more challenging visual conditions, change the [fog](http://sdformat.org/spe
 ```
 
 See current version of the [VRX Technical Guide](https://github.com/osrf/vrx/wiki/documentation) for the envelope of values which used in the VRX challenge.
+
+## See also:
+### [Changing the Wind](https://github.com/osrf/vrx/wiki/changing_wind_params_tutorial)
+### [Changing the Wave Field](https://github.com/osrf/vrx/wiki/changing_wave_params_tutorial)

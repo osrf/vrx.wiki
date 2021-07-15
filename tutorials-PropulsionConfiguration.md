@@ -6,16 +6,16 @@ The image below illustrates a few possible thruster configurations.
 
 ![Propulsion Options.png](images/2101300599-Propulsion%20Options.png)
 
-The topics below illustrate how to run three of the four configurations.  The "Differential Thrust. Variable Angle" configuration is not currently supported.
+The topics below illustrate how to run three of the four configurations.
 
 ## "H": Differential Thrust with Two, Fixed Stern Thrusters #
 
-The default configuration is the "H" configuration with two, fixed stern thrusters. See the [Driving](https://github.com/osrf/vrx/wiki/tutorials-Driving) tutorial.
+The default configuration is the "H" configuration with two, fixed stern thrusters.
 
 If you run the example simulation without any command line options
 
 ```
-roslaunch vrx_gazebo sandisland.launch
+roslaunch vrx_gazebo sydneyregatta.launch
 ```
 
 The thruster configuration should like similar to the image below.
@@ -33,7 +33,7 @@ To add a single lateral thruster requires the following changes:
 This example is already available in the repository and can be specified using the `thrust_config` command line option of the launch file ...
 
 ```
-roslaunch vrx_gazebo sandisland.launch thrust_config:=T
+roslaunch vrx_gazebo sydneyregatta.launch thrust_config:=T
 ```
 
 To generate a WAM-V propulsion/thruster configuration that looks like the image below.
@@ -48,7 +48,7 @@ Using the same process describe above, we can add a new set of URDF descriptions
 
 
 ```
-roslaunch vrx_gazebo sandisland.launch thrust_config:=X
+roslaunch vrx_gazebo sydneyregatta.launch thrust_config:=X
 ```
 
 ![wamv_full_x.png](images/1776480031-wamv_full_x.png)

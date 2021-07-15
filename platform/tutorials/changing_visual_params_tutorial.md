@@ -1,6 +1,14 @@
 # Changing Fog and Ambient Lighting
+To produce more challenging visual conditions, we can change parameters for the [fog](http://sdformat.org/spec?ver=1.6&elem=scene#scene_fog) and [color of ambient light](http://sdformat.org/spec?ver=1.6&elem=scene#scene_ambient).
+* These are standard parameters associated with a scene element.
+* They can be specified simply by editing the appropriate `xacro` file for the world.
 
-For more challenging visual conditions, change the [fog](http://sdformat.org/spec?ver=1.6&elem=scene#scene_fog] and [color of the ambient](http://sdformat.org/spec?ver=1.6&elem=scene#scene_ambient).  One way to do this is to edit the `vrx_gazebo/worlds/sandisland.xacro` file and add (or change) the fog and ambient tags within the <scene> definition.  For example, to add fog you might have the scene block look like this..
+## Sand Island World Example
+To alter the fog and ambient lighting in Sand Island world:
+* Open the`vrx_gazebo/worlds/sandisland.xacro` file in an editor.
+* Add (or change) the fog and ambient tags within the <scene> definition.
+
+For example, the scene block below adds fog to the environment:
 ```
     <scene>
       <sky>

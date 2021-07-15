@@ -15,7 +15,7 @@ The default configuration is the "H" configuration with two, fixed stern thruste
 If you run the example simulation without any command line options
 
 ```
-roslaunch vrx_gazebo sandisland.launch
+roslaunch vrx_gazebo sydneyregatta.launch
 ```
 
 The thruster configuration should like similar to the image below.

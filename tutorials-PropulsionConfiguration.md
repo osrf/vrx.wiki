@@ -6,7 +6,7 @@ The image below illustrates a few possible thruster configurations.
 
 ![Propulsion Options.png](images/2101300599-Propulsion%20Options.png)
 
-The topics below illustrate how to run three of the four configurations.  The "Differential Thrust. Variable Angle" configuration is not currently supported.
+The topics below illustrate how to run three of the four configurations.
 
 ## "H": Differential Thrust with Two, Fixed Stern Thrusters #
 

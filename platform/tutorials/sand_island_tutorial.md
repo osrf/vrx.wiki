@@ -1,8 +1,8 @@
 # Overview
 
-This tutorial is the "hello world" of running the Gazebo WAM-V model with the associated plugins.  The model is the base setup: the Sand Island world with a simple environment (wind+waves) and a vehicle-only model and thrust plugin.
+This tutorial is the "hello world" of running the Gazebo WAM-V model with the associated plugins.  The model is the base setup: the Sand Island world with a simple environment (waves) and a vehicle-only model and thrust plugin.
 
-A description of the model implementation (hydrodynamics, waves, wind and propulsion simulation) is available at https://github.com/bsb808/robotx_docs/blob/master/theoryofoperation/theory_of_operation.pdf
+A description of the model implementation (hydrodynamics, waves, and propulsion simulation) is available at https://github.com/bsb808/robotx_docs/blob/master/theoryofoperation/theory_of_operation.pdf
 
 Follow-on tutorials describe how to customize this base for particular vehicle and sensor configurations.
 
@@ -31,7 +31,7 @@ You should see a new Gazebo window similar to this one:
 
 ![Screenshot from 2019-07-19 10-47-27.png](images/653091278-Screenshot%20from%202019-07-19%2010-47-27.png)
 
-You may notice that the USV starts drifting along the x-axis.  That is due to the wind (covered in a [later tutorial](https://github.com/osrf/vrx/wiki/tutorials-ChangingPluginParameters)).
+<!-- You may notice that the USV starts drifting along the x-axis.  That is due to the wind (covered in a [later tutorial](https://github.com/osrf/vrx/wiki/tutorials-ChangingPluginParameters)). -->
 
 If you zoom in you will see the WAM-V model like this (use the scroll wheel for controlling the zoom, and click and hold it to adjust the angle):
 

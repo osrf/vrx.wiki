@@ -8,7 +8,9 @@ This Wiki provides technical documentation and tutorials for participants in the
 An overview of the three phases of the competition, including how to prepare for and submit solutions to each phase.
 ## [Tutorials](https://github.com/osrf/vrx/wiki/tutorials)
 A set of tutorials to help you get started with VRX.
- 
+## [Documentation](https://github.com/osrf/vrx/wiki/documentation)
+VRX documents, system requirements and theory of operation for Gazebo plugins. 
+
 ## Additional Resources
  * [The VRX issue tracker](https://github.com/osrf/vrx/issues) for submitting and following bugs, feature requests and enhancements
  * [VRX Software Changelog](https://github.com/osrf/vrx/blob/master/Changelog.md) for brief history of VRX development.
@@ -17,10 +19,6 @@ A set of tutorials to help you get started with VRX.
  * [Maritime RobotX Website (General information)](https://www.robotx.org/)
  * [Past Events](event_list) for archived Wiki pages related to previous events involving the VRX platform.
 
-
-
-## [Documentation](https://github.com/osrf/vrx/wiki/documentation)
-VRX documents, system requirements and theory of operation for Gazebo plugins. 
 ## How to Cite
 
 If you use the VRX simulation in your work, please cite our summary publication, "Toward Maritime Robotic Simulation in Gazebo".

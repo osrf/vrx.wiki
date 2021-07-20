@@ -2,7 +2,7 @@
 
 We recommend following the tutorials in numerical order as each one builds off the last. At the end of these tutorials you will be familiar with Gazebo, ROS, and how to use VRX. 
 
-## Using the VRX Platform
+## General: Use of the VRX Simulation 
 
 ### [System Setup](https://github.com/osrf/vrx/wiki/system_setup_tutorials)
 Guides for configuring your personal PC and installing software for VRX.  
@@ -19,5 +19,5 @@ Tutorials for modifying the VRX environment or the WAM-V platform.
 ### [Troubleshooting](https://github.com/osrf/vrx/wiki/Troubleshooting)
 Diagnosing and fixing common problems with VRX.
 
-## Tutorials for VRX Competition 2022
+## Specific: Tutorials for VRX Competition 2022
 Coming soon.

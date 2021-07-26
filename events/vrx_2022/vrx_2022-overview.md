@@ -1,10 +1,10 @@
 # How to Participate in VRX 2022
-The VRX Competition 2022 will be run using the VRX virtualization platform, and will take place in three phases. This page provides a technical walkthrough of the steps required to participate in the competition. 
+The VRX Competition 2022 will be run using the VRX simulation platform, and will take place in three phases. This page provides a technical walkthrough of the steps required to participate in the competition. 
 
 ## Get Ready
 * Visit the [VRX Competition 2022 website](https://robotx.org/vrx-2022) to read about the competition tasks, rules, scoring and deadlines.
 * Note that fee-waivers are available to any team who wishes to apply.
-* Follow the [VRX tutorials](https://github.com/osrf/vrx/wiki/tutorials) to learn how to install and use the VRX platform.
+* Follow the [VRX tutorials](https://github.com/osrf/vrx/wiki/tutorials) to learn how to install and use the VRX simulation platform.
 
 ## Create your solutions
 Competitors must develop and submit solutions to each of the three phases of the competition. Follow the links below for details about each phase:

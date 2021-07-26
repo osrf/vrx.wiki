@@ -35,10 +35,10 @@ Use the recommended run command to start a container from the image you just bui
 If all has gone well, the final command will drop you into a bash prompt running inside the container. Your user information will match the user on the host that executed the command, and you should have access to your home directory.
 
 ## Open Additional Terminals
-When working with the VRX platform, it is often useful to open multiple bash terminals. The `join.bash` script provides an easy way to do this for users running the VRX Docker container. Simply run 
+When working with the VRX simulation platform, it is often useful to open multiple bash terminals. The `join.bash` script provides an easy way to do this for users running the VRX Docker container. Simply run 
 ```bash
 ./join.bash vrx_noetic_runtime
 ```
 to open a new bash session inside the container. Note that the name of the container is set in the run.bash script. If in doubt, you can list currently running containers using the `docker container ls` command. 
 
-## Next: [Build the VRX Platform](https://github.com/osrf/vrx/wiki/vrx_build_test_tutorial)
+## Next: [Build the VRX Simulation Platform](https://github.com/osrf/vrx/wiki/vrx_build_test_tutorial)

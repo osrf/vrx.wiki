@@ -2,7 +2,7 @@
 * RoboNation [VRX Main Page](https://robotx.org/programs/vrx-competition-2022/): Includes overview of the VRX project, registration information, dates, etc.
 * [Virtual RobotX (VRX) Competition 2022: Introduction](https://robonation.org/app/uploads/sites/2/2021/06/Introduction-Document-Virtual-RobotX-2022.pdf)
 
-## VRX Platform Information
+## VRX Simulation Platform Information
 1. [System Requirements](https://github.com/osrf/vrx/wiki/system_requirements)
 2. [Gazebo Plugins](https://github.com/osrf/vrx/wiki/vrx_theory)
     * Description of environmental and model plugins used in VRX

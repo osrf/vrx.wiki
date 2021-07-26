@@ -2,7 +2,7 @@
 This Wiki provides technical documentation and tutorials for participants in the VRX Competition 2022.
 * For programmatic information (schedule, registration, rules, technical guide, etc.) see the [VRX website](https://www.robotx.org/vrx-2022).
 * For competition-related questions and discussion, see the [VRX Competition 2022 forum](https://robonationforum.vbulletin.net/forum/robotx/-2022-virtual-robotx-competition).
-* For general information about the VRX Platform, see the [VRX platform overview](https://github.com/osrf/vrx/wiki/platform_overview).
+* For general information about the VRX Simulation Platform, see the [VRX simulation platform overview](https://github.com/osrf/vrx/wiki/platform_overview).
 
 ## [How to Participate](https://github.com/osrf/vrx/wiki/vrx_2022-overview)
 An overview of the three phases of the competition, including how to prepare for and submit solutions to each phase.
@@ -17,7 +17,7 @@ VRX documents, system requirements and theory of operation for Gazebo plugins.
  * [Docker Development](https://github.com/osrf/vrx/wiki/documentation-Docker%20Development)
     * Instructions for Docker image developers.
  * [Maritime RobotX Website (General information)](https://www.robotx.org/)
- * [Past Events](event_list) for archived Wiki pages related to previous events involving the VRX platform.
+ * [Past Events](event_list) for archived Wiki pages related to previous events involving the VRX simulation platform.
 
 ## How to Cite
 

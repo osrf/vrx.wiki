@@ -1,5 +1,4 @@
 # Task 5: Acoustic Beacon Localization, Channel Navigation and Obstacle Avoidance 
-Coming soon
 
 **Summary** : This is a combination of the first three basic tasks. In the first portion, the vehicle traverses a channel marked by pairs of colored buoys, to arrive at a gate. The vehicle then passes through the gate to enter the second portion. In the second portion, the vehicle searches for an underwater acoustic pinger marking the location of a black box. The vehicle navigates to the pinger and holds station as close as possible to the pinger.
 

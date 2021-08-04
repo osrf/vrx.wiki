@@ -20,4 +20,4 @@ When working with the VRX simulation platform, it is often useful to open multip
 ```
 to open a new bash session inside the container. Note that the name of the container is set in the run.bash script. If in doubt, you can list currently running containers using the `docker container ls` command. 
 
-## Next: [Build the VRX Simulation Platform](https://github.com/osrf/vrx/wiki/vrx_build_test_tutorial)
+## Next: [Create your Workspace and Get the Code](https://github.com/osrf/vrx/wiki/vrx_create_workspace)

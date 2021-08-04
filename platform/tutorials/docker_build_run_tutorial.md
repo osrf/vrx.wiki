@@ -1,38 +1,17 @@
 # Build the VRX Image
 
-## Get the Code:
-Set up your workspace in the home directory of your host:
-```bash
-mkdir -p ~/vrx_ws/src
-cd ~/vrx_ws/src
+Once you've installed the dependencies, you can build your Docker development environment with the following commands:
 ```
+git clone https://github.com/Field-Robotics-Lab/dockwater.git
+cd dockwater
+./build.bash noetic
+./run.bash noetic:latest
+```
+If the above is successful, you should end up with a command prompt opened into the Docker container. Your user information will be the same and your home directory will be mounted and accessible within the container.
 
-Clone the vrx source repository:
-```bash
-git clone https://github.com/osrf/vrx
-```
-
-## Build the VRX 2022 Docker image
-Run:
-```
-cd vrx/docker
-./build.bash vrx_noetic
-```
-The first time you run the build script it will download, install and compile a number of packages. This may take 10's of minutes to an hour depending on internet connection speed. If all goes well, the last lines of the output will look something like:
-
-```bash
-Built vrx_noetic:2021_07_06_1116 and tagged as vrx_noetic:latest
-To run:
-./run.bash vrx_noetic:latest
-```
-
-## Run the container 
-Use the recommended run command to start a container from the image you just built:
-
-```
-./run.bash vrx_noetic:latest
-```
-If all has gone well, the final command will drop you into a bash prompt running inside the container. Your user information will match the user on the host that executed the command, and you should have access to your home directory.
+### Notes
+* The `build.bash` and `run.bash` scripts may take a few minutes the first time they run.
+* Code for the Docker development images is hosted in the [dockwater repository](https://github.com/Field-Robotics-Lab/dockwater). See the [repository wiki](https://github.com/Field-Robotics-Lab/dockwater/wiki) for more information about this project and supported use cases.
 
 ## Open Additional Terminals
 When working with the VRX simulation platform, it is often useful to open multiple bash terminals. The `join.bash` script provides an easy way to do this for users running the VRX Docker container. Simply run 

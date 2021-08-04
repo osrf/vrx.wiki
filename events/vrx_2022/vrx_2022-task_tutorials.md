@@ -35,10 +35,11 @@ rostopic echo /vrx/task/info
 
 ### Driving instructions
 
-In preparation for developing an automated solution, we recommend using a gamepad or keyboard to drive the USV through the course (see [Driving tutorial](https://github.com/osrf/vrx/wiki/driving_overview_tutorial)):
-
+In preparation for developing an automated solution, we recommend using a gamepad or keyboard to drive the USV through the course. To get started quickly, try: 
   * Gamepad: `roslaunch vrx_gazebo usv_joydrive.launch`
   * Keyboard: `roslaunch vrx_gazebo usv_keydrive.launch`
+
+For more guidance and information, check out the [Driving tutorial](https://github.com/osrf/vrx/wiki/driving_overview_tutorial)).
 
 
 ## Individual Tasks ##

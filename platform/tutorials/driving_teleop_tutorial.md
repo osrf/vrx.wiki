@@ -48,10 +48,13 @@ roslaunch vrx_gazebo usv_joydrive.launch
 ```
 The gamepad drives the left and right thrusters directly - similar to a [differential drive wheeled robot](http://planning.cs.uiuc.edu/node659.html).
 
-* the left stick up/down axis (axis 1) is mapped to the left thruster and 
-* the right stick up/down axis (axis 3) is mapped to the right thruster.  
-
+* the left stick up/down axis (axis 1) is mapped to the left thruster forward/reverse,
+* the right stick up/down axis (axis 3) is mapped to the right thruster forward/reverse
+* the right stick left/right axis (axis 2) is mapped to rotating the thrusters clockwise/counter-clockwise
+  
 Therefore, pushing both sticks forward should cause the WAM-V to drive forward.
+
+
 
 ### Notes for Logitech F310:
 If you are using the default configuration:

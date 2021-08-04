@@ -11,7 +11,7 @@ Set up your host machine as your development environment.
 
 ### Option B: [Use a Docker Image](https://github.com/osrf/vrx/wiki/docker_install_tutorial)
 Set up a Docker container with the necessary dependencies. 
-* This involves install Docker, then installing dependencies into a Docker image.
+* This involves installing Docker, then installing dependencies into a Docker image.
 * The image functions like a lightweight virtual machine that allows you to build and run VRX. 
 * This option is a little more complex conceptually, but has the advantage of leaving the configuration of your host machine (mostly) undisturbed. 
 * Use this option if you are using the same host for multiple development projects that make use of different software environments (for example, different ROS versions), or just prefer not to install packages on your host system.

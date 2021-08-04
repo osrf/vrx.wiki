@@ -1,0 +1,59 @@
+# VRX Tasks: Examples #
+
+[TOC]
+
+For each of the individual tasks in the 2022 VRX competition we provide examples of simulation worlds and Gazebo plugins to evaluate and score task performance.  General instructions pertaining to all tasks as well as instructions for running individual examples are given below.
+
+### Note
+Detailed descriptions of each task, its application interface (API) and scoring will be included in the following documentation (coming soon):
+* Description of Tasks
+* Technical Guide
+
+## General Instructions: ##
+
+### Initial State ###
+After launch, all examples given below should begin with the wamv floating on the water near the
+shore, as shown:
+
+![start600.png](images/599749426-start600.png)
+
+Additional course elements will vary from task to task.
+
+### Monitoring Task Status ###
+
+The [vrx_gazebo/Task](https://github.com/osrf/vrx/blob/master/vrx_gazebo/msg/Task.msg) status message includes:
+
+* task state {Initial, Ready, Running, Finished}
+* current score
+* timing information
+
+Task status is published to `/vrx/task/info`.  We recommend that you monitor the task status during simulation. One way to do this, for example, is to run:
+
+```
+rostopic echo /vrx/task/info
+```
+
+### Driving instructions
+
+In preparation for developing an automated solution, we recommend using a gamepad or keyboard to drive the USV through the course (see [Driving tutorial](https://github.com/osrf/vrx/wiki/driving_overview_tutorial)):
+
+  * Gamepad: `roslaunch vrx_gazebo usv_joydrive.launch`
+  * Keyboard: `roslaunch vrx_gazebo usv_keydrive.launch`
+
+
+## Individual Tasks ##
+The following quick start instructions walk you through the initial process
+of launching your environment and subscribing to any available task-specific messages.
+
+### 1. [Station-Keeping](https://github.com/osrf/vrx/wiki/vrx_2022-station_keeping_task)
+
+### 2. [Wayfinding](https://github.com/osrf/vrx/wiki/vrx_2022-wayfinding_task)
+
+### 3. [Perception](https://github.com/osrf/vrx/wiki/vrx_2022-perception_task)
+
+### 4. [Wildlife Encounter and Avoid](https://github.com/osrf/vrx/wiki/vrx_2022-wildlife_task)
+
+### 5. [Acoustic Beacon Localization, Channel Navigation and Obstacle Avoidance](https://github.com/osrf/vrx/wiki/vrx_2022-gymkhana_task)
+
+### 6. [Scan and Dock and Deliver](https://github.com/osrf/vrx/wiki/vrx_2022-scan_dock_deliver_task)
+

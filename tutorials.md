@@ -19,5 +19,5 @@ Tutorials for modifying the VRX environment or the WAM-V platform.
 ### [Troubleshooting](https://github.com/osrf/vrx/wiki/Troubleshooting)
 Diagnosing and fixing common problems with VRX.
 
-## Specific: Tutorials for VRX Competition 2022
-Coming soon.
+## Specific: [Tutorials for VRX Competition 2022](vrx_2022-task_tutorials)
+

@@ -8,3 +8,4 @@ Follow the instructions in the linked page from the dockwater Wiki to prepare yo
 These instructions walk you through building and running a Docker image that contains all the dependencies needed to build and use the VRX simulation platform.
 
 ## Next: [Create your Workspace and Get the Code](https://github.com/osrf/vrx/wiki/vrx_create_workspace)
+After completing the two steps above, move on to creating your workspace.

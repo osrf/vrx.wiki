@@ -37,7 +37,7 @@ rostopic echo /wamv/sensors/pingers/pinger/range_bearing
 * Use the `range_bearing` information from the acoustic pinger to locate the black box.
 * Drive the vehicle as close as possible to the black box and remain at this location until the task times out.
 
-### Notes / Hints
+### Notes / Hints:
 * Even though the `gymkhana_channel` and `gymkhana_blackbox` portions each has its own `task/info` topics, the final timeout and score go by the top-level topic.
 * The navigation channel portion has no specific topics. However, Gazebo messages such as `[Msg] New gate crossed!` and `[Msg] Course completed!` will be printed to the terminal, if you launch the task with argument `extra_gazebo_args:=--verbose`
 

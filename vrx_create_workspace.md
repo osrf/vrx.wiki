@@ -8,3 +8,5 @@ Clone the vrx source repository:
 ```bash
 git clone https://github.com/osrf/vrx
 ```
+
+## Next: [Build the VRX Simulation Platform](https://github.com/osrf/vrx/wiki/vrx_build_test_tutorial)

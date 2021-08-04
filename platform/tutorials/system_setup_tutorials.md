@@ -16,5 +16,7 @@ Set up a Docker container with the necessary dependencies.
 * This option is a little more complex conceptually, but has the advantage of leaving the configuration of your host machine (mostly) undisturbed. 
 * Use this option if you are using the same host for multiple development projects that make use of different software environments (for example, different ROS versions), or just prefer not to install packages on your host system.
 
-## Step 2: [Build the VRX Simulation Platform](https://github.com/osrf/vrx/wiki/vrx_build_test_tutorial)
+## Step 2: [Create your Workspace and Get the Code](https://github.com/osrf/vrx/wiki/vrx_create_workspace)
+
+## Step 3: [Build the VRX Simulation Platform](https://github.com/osrf/vrx/wiki/vrx_build_test_tutorial)
 After completing either Option A or B above, follow this tutorial to build and run the VRX software itself.

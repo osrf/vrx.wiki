@@ -3,7 +3,7 @@
 ## Summary
 This task requires the system to combine several fundamental capabilities.  In the first part of the task, the vehicle must traverse a channel marked by pairs of colored buoys. After passing through the final gate in the channel, the vehicle enters the second part of the task, in which it must searchs for an underwater acoustic pinger marking the location of a black box. The vehicle should navigate to the pinger and hold station as close as possible to the pinger.
 
-## Example Task
+## Try Out the Example Task
 
 ### Step 1: Launch the example
 ```
@@ -32,7 +32,7 @@ To complete the second part of the task, you will also need to subscribe to the 
 rostopic echo /wamv/sensors/pingers/pinger/range_bearing
 ```
 
-### Complete the task
+### Step 3: Complete the task
 * Navigate the channel.
 * Use the `range_bearing` information from the acoustic pinger to locate the black box.
 * Drive the vehicle as close as possible to the black box and remain at this location until the task times out.

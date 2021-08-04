@@ -15,7 +15,7 @@ Detailed descriptions of each task, its application interface (API) and scoring 
 After launch, all examples given below should begin with the wamv floating on the water near the
 shore, as shown:
 
-![start600.png](images/599749426-start600.png)
+![Initial position of WAM-V for VRX 2022](images/vrx_2022_initial.png)
 
 Additional course elements will vary from task to task.
 

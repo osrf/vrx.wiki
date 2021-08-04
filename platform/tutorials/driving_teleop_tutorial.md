@@ -65,4 +65,5 @@ If you are using the default configuration:
 * We use the [joy](http://wiki.ros.org/joy) and [joy_teleop](http://wiki.ros.org/joy_teleop) packages, along with a custom [twist2thrust.py]( https://github.com/osrf/vrx/blob/master/vrx_gazebo/nodes/twist2thrust.py) node to convert Twist messages from the standard teleop to two Float32 messages for the thruster plugin.
 * If you are using a different input device compatible with the joy package, you can edit the [diffdrive.yaml](https://github.com/osrf/vrx/blob/master/vrx_gazebo/config/diffdrive.yaml) configuration file so that the pertinent axis of your device are used.
 
+[[/images/joydrive_graph.png|ALT TEXT]]
 

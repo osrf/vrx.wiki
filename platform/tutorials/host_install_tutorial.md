@@ -24,14 +24,4 @@ GAZ=gazebo11
 sudo apt install ${GAZ} lib${GAZ}-dev ros-${DIST}-gazebo-plugins ros-${DIST}-gazebo-ros ros-${DIST}-hector-gazebo-plugins ros-${DIST}-joy ros-${DIST}-joy-teleop ros-${DIST}-key-teleop ros-${DIST}-robot-localization ros-${DIST}-robot-state-publisher ros-${DIST}-joint-state-publisher ros-${DIST}-rviz ros-${DIST}-ros-base ros-${DIST}-teleop-tools ros-${DIST}-teleop-twist-keyboard ros-${DIST}-velodyne-simulator ros-${DIST}-xacro ros-${DIST}-rqt ros-${DIST}-rqt-common-plugins
 ```
 
-## Set up your workspace
-
-Now create a workspace for VRX and clone the VRX repository:
-
-```bash
-mkdir -p ~/vrx_ws/src
-cd ~/vrx_ws/src
-git clone https://github.com/osrf/vrx
-```
-
-## Next: [Build the VRX Simulation Platform](https://github.com/osrf/vrx/wiki/vrx_build_test_tutorial)
+## Next: [Create your Workspace and Get the Code](https://github.com/osrf/vrx/wiki/vrx_create_workspace)

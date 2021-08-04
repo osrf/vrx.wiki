@@ -12,11 +12,7 @@ This launches an environment with a WAM-V that uses the ["H" propulsion configur
 
 **Note**: some customization is required to support teleoperation of other thruster configurations.  
 
-Open a new terminal and source the appropriate `setup.bash`:
-```
-cd ~/vrx_ws/
-source devel/setup.bash
-```
+
 
 Next, follow the steps below to control the WAM-V using either keyboard or gamepad teleoperation.
 

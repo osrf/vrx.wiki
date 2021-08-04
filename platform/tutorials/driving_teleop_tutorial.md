@@ -27,9 +27,16 @@ Read the onscreen instructions for the relevant keyboard mappings for controllin
 
 ### Implementation Details
 * We use the [teleop_twist_keyboard](http://wiki.ros.org/teleop_twist_keyboard) package, along with a custom [twist2thrust.py]( https://github.com/osrf/vrx/blob/master/vrx_gazebo/nodes/twist2thrust.py) node to convert the Twist messages to two Float32 messages for the left and right thrusters.
-* The `i' / ',` keys command forward/reverse velocity (twist.linear.x) which is mapped to axial thrust (right+left) 
-* The 'j' / 'l' keys command counter-clockwise/clockwise rotational velocity (twist.linear.z) which is mapped to differential thrust (usvdrive.right-usvdrive.left).
-* Thruster articulation is enabled by default (see the [Thruster Articulation](https://github.com/osrf/vrx/wiki/tutorials-thruster_articulation) page for configuration details), but the keyboard teleoperation currently only supports rotating both thrusters in the same direction at the same time.
+* The `i` / `,` keys command forward/reverse velocity (twist.linear.x) which is mapped to axial thrust (right+left) 
+* The `j` / `l` keys command counter-clockwise/clockwise rotational velocity (twist.linear.z) which is mapped to differential thrust (usvdrive.right-usvdrive.left).
+* Thruster articulation is enabled by default (see the [Thruster Articulation](https://github.com/osrf/vrx/wiki/tutorials-thruster_articulation) page for configuration details)
+```
+Reading from the keyboard and Publishing Thrust Angles!
+---------------------------
+Change Thrust Angle clockwise: h
+Change Thrust Angle counter-clockwise: ;
+```
+
 * See the [Keydrive Details](https://github.com/osrf/vrx/wiki/tutorials-keydrive_details) page for the details of how keyboard teleop is setup for the example WAM-V configurations.
 
 ## Gamepad Teleoperation

@@ -1,6 +1,4 @@
-# VRX Tasks: Examples #
-
-[TOC]
+# VRX Tasks: Examples
 
 For each of the individual tasks in the 2022 VRX competition we provide examples of simulation worlds and Gazebo plugins to evaluate and score task performance.  General instructions pertaining to all tasks as well as instructions for running individual examples are given below.
 

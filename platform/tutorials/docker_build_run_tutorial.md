@@ -16,7 +16,7 @@ If the above is successful, you should end up with a command prompt opened into 
 ## Open Additional Terminals
 When working with the VRX simulation platform, it is often useful to open multiple bash terminals. The `join.bash` script provides an easy way to do this for users running the VRX Docker container. Simply run 
 ```bash
-./join.bash vrx_noetic_runtime
+./join.bash noetic_runtime
 ```
 to open a new bash session inside the container. Note that the name of the container is set in the run.bash script. If in doubt, you can list currently running containers using the `docker container ls` command. 
 

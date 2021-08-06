@@ -2,13 +2,13 @@
 This guide explains how to manually control (teleoperate) the WAM-V using either a keyboard or a gamepad.
 
 ## Start the simulation
-We first start the simulation, as we did in the [Sand Island Basic Tutorial](https://github.com/osrf/vrx/wiki/tutorials-Sand_Island_Basic), with the command:
+We first start the simulation with the command:
 
 ```
-roslaunch vrx_gazebo sandisland.launch
+roslaunch vrx_gazebo sydneyregatta.launch
 ```
 
-This launches an environment with a WAM-V that uses the ["H" propulsion configuration](https://github.com/osrf/vrx/wiki/tutorials-PropulsionConfiguration) of two fixed aft thrusters, controlled by the `left_thrust_cmd` and  `right_thrust_cmd` topics. 
+This launches an environment with a WAM-V two articulating aft thrusters, controlled by the `left_thrust_cmd` and  `right_thrust_cmd` topics. 
 
 **Note**: some customization is required to support teleoperation of other thruster configurations.  
 

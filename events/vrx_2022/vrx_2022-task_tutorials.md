@@ -52,7 +52,7 @@ of launching your environment and subscribing to any available task-specific mes
 
 ### Task 4: [Wildlife Encounter and Avoid](https://github.com/osrf/vrx/wiki/vrx_2022-wildlife_task)
 
-### Task 5: [Acoustic Beacon Localization, Channel Navigation and Obstacle Avoidance](https://github.com/osrf/vrx/wiki/vrx_2022-gymkhana_task)
+### Task 5: [Channel Navigation, Acoustic Beacon Localization and Obstacle Avoidance](https://github.com/osrf/vrx/wiki/vrx_2022-gymkhana_task)
 
 ### Task 6: [Scan and Dock and Deliver](https://github.com/osrf/vrx/wiki/vrx_2022-scan_dock_deliver_task)
 

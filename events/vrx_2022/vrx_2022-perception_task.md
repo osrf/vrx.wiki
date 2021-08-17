@@ -9,20 +9,19 @@ TODO: modify as needed to explain how to run through the task
 
 ### Step 1: Launch the example
 ```
-code to launch 
+roslaunch vrx_gazebo perception_task.launch
 ```
 
-### Step 2: Subscribe to relevant topics
-The following ROS topics contain information relevant to this task:
+### Step 2: Subscribe to relevant topics and view images
+
+View the camera feeds from the front of the WAM-V: 
 ```
-relevant topics
+rosrun rqt_gui rqt_gui --perspective-file ~/vrx_ws/src/vrx/vrx_gazebo/config/front_stereo_perspective
 ```
 For the timeout counter and your current score, subscribe to the `/vrx/task/info` topic:
 ```
 rostopic echo /vrx/task/info
 ```
-TODO: Other topics you need, etc.
-``
 
 ### Step 3: Complete the task
 TODO: Explain how to complete the task.

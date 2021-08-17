@@ -2,7 +2,7 @@
 DRAFT Template (please modify): In hopes of makes tutorials easier to write and giving them a standard format, I added this skeleton based on the Task 5 tutorial. Please fill in or change as needed. Thanks! 
 
 ## Summary
-TODO: Describe task here
+In this task, the vehicle remains in a fixed location and markers will appear in the field of view (see this video for a demonstration of the expected behavior). The objective is to use perceptive sensors to identify the markers and report their locations.
 
 ## How to Practice
 TODO: modify as needed to explain how to run through the task

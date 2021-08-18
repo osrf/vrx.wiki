@@ -14,7 +14,7 @@ roslaunch vrx_gazebo perception_task.launch
 
 - View the camera feeds from the front of the WAM-V: 
 ```
-rosrun rqt_gui rqt_gui --perspective-file ~/vrx_ws/src/vrx/vrx_gazebo/config/front_stereo.perspective
+rosrun rqt_image_view rqt_image_view image:=/wamv/sensors/cameras/middle_right_camera/image_raw
 ```
 - For the timeout counter and your current score, subscribe to the `/vrx/task/info` topic:
 ```

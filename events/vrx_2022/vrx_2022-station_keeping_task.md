@@ -1,31 +1,38 @@
 # Task 1: Station Keeping
-DRAFT Template (please modify): In hopes of makes tutorials easier to write and giving them a standard format, I added this skeleton based on the Task 5 tutorial. Please fill in or change as needed. Thanks! 
-
 ## Summary
-TODO: Describe task here
+Navigate to the goal pose and hold station. The best solutions will minimize the difference between the goal pose and the actual pose of the vehicle over the duration of the task.
 
-## How to Practice
-TODO: modify as needed to explain how to run through the task
-
+## How to Run
 ### Step 1: Launch the example
 ```
-code to launch 
+roslaunch vrx_gazebo station_keeping.launch 
 ```
 
 ### Step 2: Subscribe to relevant topics
-The following ROS topics contain information relevant to this task:
+* After starting the example, subscribe to the task-specific topics provided by the station-keeping scoring plugin.
+    * To view the station-keeping goal (given as a [geographic_msgs/GeoPoseStamped](http://docs.ros.org/en/api/geographic_msgs/html/msg/GeoPoseStamped.html) message):
 ```
-relevant topics
+rostopic echo /vrx/station_keeping/goal
 ```
-For the timeout counter and your current score, subscribe to the `/vrx/task/info` topic:
+* For the timeout counter and your current score, subscribe to the `/vrx/task/info` topic:
 ```
 rostopic echo /vrx/task/info
 ```
-TODO: Other topics you need, etc.
-``
-
 ### Step 3: Complete the task
-TODO: Explain how to complete the task.
+* In order to complete the task, you can manually drive the WAM-V to the goal and maintain that position with either a gamepad or keyboard:
+```
+roslaunch vrx_gazebo usv_joydrive.launch
+```
+```
+roslaunch vrx_gazebo usv_keydrive.launch
+```
+* Keep track of your position error by subscribing to the following topics:
+```
+rostopic echo /vrx/station_keeping/pose_error
+```
+```
+rostopic echo /vrx/station_keeping/rms_error
+```
 
-### Notes / Hints:
-TODO: Add Notes
+### Notes:
+* Further details on scoring can be found by exploring the `stationkeeping_scoring_plugin` found [here](https://github.com/osrf/vrx/blob/master/vrx_gazebo/include/vrx_gazebo/stationkeeping_scoring_plugin.hh).

@@ -1,4 +1,5 @@
 # Task 2: Wayfinding 
+![](images/wayfinding_2022.png)
 ## Summary
 Navigate through each of the published waypoints, such that vehicle achieves, as closely as possible, the positions and orientations specified.
 

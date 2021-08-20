@@ -1,31 +1,38 @@
 # Task 2: Wayfinding 
-DRAFT Template (please modify): In hopes of makes tutorials easier to write and giving them a standard format, I added this skeleton based on the Task 5 tutorial. Please fill in or change as needed. Thanks! 
-
 ## Summary
-TODO: Describe task here
+Navigate through each of the published waypoints, such that vehicle achieves, as closely as possible, the positions and orientations specified.
 
-## How to Practice
-TODO: modify as needed to explain how to run through the task
-
+## How to Run
 ### Step 1: Launch the example
 ```
-code to launch 
+roslaunch vrx_gazebo wayfinding.launch 
 ```
 
 ### Step 2: Subscribe to relevant topics
-The following ROS topics contain information relevant to this task:
+* After starting the example, subscribe to the task-specific topics provided by the wayfinding scoring plugin.
+    * The list of waypoints (given as a [geographic_msgs/GeoPath](http://docs.ros.org/en/api/geographic_msgs/html/msg/GeoPath.html) message):
 ```
-relevant topics
+rostopic echo /vrx/wayfinding/waypoints
 ```
-For the timeout counter and your current score, subscribe to the `/vrx/task/info` topic:
+* For the timeout counter and your current score, subscribe to the `/vrx/task/info` topic:
 ```
 rostopic echo /vrx/task/info
 ```
-TODO: Other topics you need, etc.
-``
-
 ### Step 3: Complete the task
-TODO: Explain how to complete the task.
-
-### Notes / Hints:
-TODO: Add Notes
+* In order to complete the task, you can manually drive and orient the WAM-V to each of the waypoint positions with either a gamepad or keyboard:
+```
+roslaunch vrx_gazebo usv_joydrive.launch
+```
+```
+roslaunch vrx_gazebo usv_keydrive.launch
+```
+* Keep track of your minimum errors for each waypoint so far,
+```
+rostopic echo /vrx/wayfinding/min_errors
+```
+* and the mean of the minimum errors:
+```
+rostopic echo /vrx/wayfinding/mean_error
+```
+### Notes
+* Further details on scoring can be found by exploring the `wayfinding_scoring_plugin` found [here](https://github.com/osrf/vrx/blob/master/vrx_gazebo/include/vrx_gazebo/wayfinding_scoring_plugin.hh)

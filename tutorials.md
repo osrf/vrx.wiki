@@ -11,7 +11,7 @@ Guides for configuring your personal PC and installing software for VRX.
 These tutorials illustrate bringing up example environments within Gazebo as a starting point for development.
 
 ### [VRX Interfaces](https://github.com/osrf/vrx/wiki/vrx_api_tutorials)
-Connecting to the VRX API
+How to connect to the VRX API for tasks like driving and interacting with sensors.
 
 ### [Customizing VRX](https://github.com/osrf/vrx/wiki/customizing_vrx_tutorials)
 Tutorials for modifying the VRX environment or the WAM-V platform.

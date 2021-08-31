@@ -13,7 +13,7 @@ Submissions will be made though the [vrx-events](https://github.com/osrf/vrx-eve
 
 2 . You can choose a custom name for the repository, but here we will leave the default value `vrx-events`.
 
-3 . After you finish the fork process, you should have a copy of `vrx-events` on ht<span>tps://</span>github.com/&lt;yourname&gt;/vrx-events.
+3 . After you finish the fork process, you should have a copy of `vrx-events` on `https://github.com/<yourname>/vrx-events`.
 
 **Note:** Throughout these tutorials, substitute &lt;yourname&gt; with your GitHub account username.
 

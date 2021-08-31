@@ -26,28 +26,21 @@ cd vrx-events
 
 ### Add your submission files
 
-* Navigate to the event where you plan to participate (e.g.: `2022/phase2_dress_rehearsal`)
+* Navigate to the event where you plan to participate (e.g.: `2022/phase2_dress_rehearsal`) and create a directory with your team name:
 
 ```
 cd <year>/<event>
-```
-
-**Note:** Substitute &lt;year&gt; and &lt;event&gt; with the year and event that you plan to participate.
-
-* Create a directory with your team name under the current event:
-
-```
 mkdir <teamname>
 cd <teamname>
 ```
 
-**Note:** Substitute &lt;teamname&gt; with your team name.
+**Note:** Substitute &lt;year&gt; and &lt;event&gt; with the year and event that you plan to participate, and &lt;teamname&gt; with your team name.
 
-* Copy all files required for the evaluation. Follow the instructions detailed in the event page for the complete list of files to be submitted.
+* Copy all files required for the event into your team folder. Follow the instructions detailed in the event page for the complete list of files to be submitted.
 
 ### Test your submission
 
-Before submitted your pull request we recommend that you test your submission to verify that it works as expected. Instructions for testing are available [here](https://github.com/osrf/vrx/wiki/Testing%20your%20submission).
+Before submitting your pull request we recommend that you test your submission to verify that it works as expected. Instructions for testing are available [here](https://github.com/osrf/vrx/wiki/Testing%20your%20submission).
 
 
 ### Submit your pull request
@@ -55,7 +48,7 @@ Before submitted your pull request we recommend that you test your submission to
 1 . In preparation for your pull request, create a branch, e.g.:
 
 ```
-git checkout -b 2019_rehearsal_team_osrf
+git checkout -b 2022_rehearsal_team_osrf
 ```
 
 2 . Add your files on the next commit, e.g.:

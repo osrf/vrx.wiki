@@ -19,25 +19,11 @@ Submissions will be made though the [vrx-events](https://github.com/osrf/vrx-eve
 
 ### Clone the `vrx-events` repository
 
-Great, now you have a copy of the VRX events repository, but it's not very convenient to interact with it through the browser. You want to have it in your computer. You will use the `mercurial` command line tool to pull that code from the internet to your computer as follows:
-
-1 . Make sure you have `git` installed:
-
-```
-sudo apt update
-sudo apt install git
-```
-
-2 . Now we use mercurial to "clone" our fork. What the clone command does is copy all the code across all branches from the internet to your computer:
+Now that you have forked the VRX events repository, download a local copy and move into the root of the repository:
 
 ```
 git clone https://github.com/<yourname>/vrx-events
-```
-
-3 . Now you should have a local copy of `vrx-events` under `~/vrx-events`. Let's move to that folder:
-
-```
-cd ~/vrx-events
+cd vrx-events
 ```
 
 ### Add your submission files

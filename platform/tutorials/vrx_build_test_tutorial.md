@@ -26,10 +26,10 @@ $ source  ~/vrx_ws/devel/setup.bash
 Launch the VRX simulation with a simple world:
 
 ```bash
-$ roslaunch vrx_gazebo sandisland.launch
+$ roslaunch vrx_gazebo vrx.launch
 ```
 
-* If everything is working properly, Gazebo should launch Sand Island world with a simple environment.
+* If everything is working properly, Gazebo should launch Sydney Regatta world with a simple environment.
 * If you encounter errors, try the [Troubleshooting](https://github.com/osrf/vrx/wiki/Troubleshooting) Setup and Install page.
 
 ### Next: [Try Out Some Example Environments](https://github.com/osrf/vrx/wiki/environments_tutorials)

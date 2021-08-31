@@ -26,24 +26,24 @@ cd vrx-events
 
 ### Add your submission files
 
-1 . Navigate to the event where you plan to participate (e.g.: `2022/phase2_dress_rehearsal`)
+* Navigate to the event where you plan to participate (e.g.: `2022/phase2_dress_rehearsal`)
 
 ```
 cd <year>/<event>
 ```
 
-**Note:** Substitute <year> and <event> with the year and event that you plan to participate.
+**Note:** Substitute &lt;year&gt; and &lt;event&gt; with the year and event that you plan to participate.
 
-2 . Create a directory with your team name under the current event:
+* Create a directory with your team name under the current event:
 
 ```
 mkdir <teamname>
 cd <teamname>
 ```
 
-**Note:** Substitute <teamname> with your team name.
+**Note:** Substitute &lt;teamname&gt; with your team name.
 
-3 . Copy all files required for the evaluation. Follow the instructions detailed in the event page for the complete list of files to be submitted.
+* Copy all files required for the evaluation. Follow the instructions detailed in the event page for the complete list of files to be submitted.
 
 ### Test your submission
 

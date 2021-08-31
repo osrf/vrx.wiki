@@ -25,9 +25,7 @@ cd vrx-events
 ```
 
 ### Add your submission files
-
-* Navigate to the event where you plan to participate (e.g.: `2022/phase2_dress_rehearsal`) and create a directory with your team name:
-
+Navigate to the event where you plan to participate (e.g.: `2022/phase2_dress_rehearsal`) and create a directory with your team name:
 ```
 cd <year>/<event>
 mkdir <teamname>
@@ -36,7 +34,7 @@ cd <teamname>
 
 **Note:** Substitute &lt;year&gt; and &lt;event&gt; with the year and event that you plan to participate, and &lt;teamname&gt; with your team name.
 
-* Copy all files required for the event into your team folder. Follow the instructions detailed in the event page for the complete list of files to be submitted.
+Copy all files required for the event into your team folder. Follow the instructions detailed in the event page for the complete list of files to be submitted.
 
 ### Test your submission
 

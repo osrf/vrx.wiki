@@ -38,9 +38,9 @@ Before submitting your pull request we recommend that you test your submission t
 ### 5. Submit your pull request
 
 1. In preparation for your pull request, create a branch in your repository that will keep track of the files you want to submit, e.g.:
-  ```
-  git checkout -b 2022_rehearsal_team_osrf
-  ```
+    ```
+    git checkout -b 2022_rehearsal_team_osrf
+    ```
 
 2. Use the add command to tell git you want to add the files you just copied to the new branch you created:
 ```

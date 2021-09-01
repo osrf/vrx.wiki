@@ -1,8 +1,8 @@
 # Submission process
 
-Submissions will be made though the [vrx-events](https://github.com/osrf/vrx-events) repository. All registered teams must:
+Submissions will be made though the [vrx-events](https://github.com/osrf/vrx-events) repository. All registered teams must perform the following steps to submit solutions to each phase:
 
-### Fork the `vrx-events` repository
+### 1. Fork the `vrx-events` repository
 
 * Click on [this link](https://github.com/osrf/vrx-events/fork).
 * You can choose a custom name for the repository, but here we will leave the default value `vrx-events`.
@@ -10,7 +10,7 @@ Submissions will be made though the [vrx-events](https://github.com/osrf/vrx-eve
 
 **Note:** Throughout these tutorials, substitute &lt;yourname&gt; with your GitHub account username.
 
-### Clone the `vrx-events` repository
+### 2. Clone the `vrx-events` repository
 
 Now that you have forked the VRX events repository, download a local copy and move into the root of the repository:
 
@@ -19,7 +19,7 @@ git clone https://github.com/<yourname>/vrx-events
 cd vrx-events
 ```
 
-### Add your submission files
+### 3. Add your submission files
 Navigate to the event where you plan to participate (e.g.: `2022/phase2_dress_rehearsal`) and create a directory with your team name:
 ```
 cd <year>/<event>
@@ -30,12 +30,12 @@ cd <teamname>
 * Copy all files required for the event into your team folder. 
 * Follow the instructions detailed in the event page for the complete list of files to be submitted.
 
-### Test your submission
+### 4. Test your submission
 
 Before submitting your pull request we recommend that you test your submission to verify that it works as expected. Instructions for testing are available [here](https://github.com/osrf/vrx/wiki/Testing%20your%20submission).
 
 
-### Submit your pull request
+### 5. Submit your pull request
 
 1 . In preparation for your pull request, create a branch, e.g.:
 

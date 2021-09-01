@@ -13,13 +13,9 @@ roslaunch vrx_gazebo gymkhana.launch
 ### Step 2: Subscribe to relevant topics
 The following ROS topics contain information relevant to this task:
 ```
-/vrx/gymkhana_blackbox/debug/contact
 /vrx/gymkhana_blackbox/goal
 /vrx/gymkhana_blackbox/pose_error
 /vrx/gymkhana_blackbox/mean_pose_error
-/vrx/gymkhana_blackbox/task/info
-/vrx/gymkhana_channel/debug/contact
-/vrx/gymkhana_channel/task/info
 /vrx/task/info
 /wamv/sensors/pingers/pinger/range_bearing
 ```

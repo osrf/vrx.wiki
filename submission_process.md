@@ -75,14 +75,14 @@ git push -u origin 2019_rehearsal_team_osrf
 
 5 . Open a pull request for `vrx-events` on this link:
 
-https://github.com/<yourname>/vrx-events/pulls/new
+`https://github.com/<yourname>/vrx-events/pulls/new`
 
-**Note:** Substitute <yourname> with your GitHub account username.
+**Note:** Substitute &lt;yourname&gt; with your GitHub account username.
 
 Make sure to select your branch on the left box and target your pull request against the `osrf/vrx-events` repository to the `master` branch.
 
 
-Be sure to include the year, name of the event and your team name in the title. E.g.: 2019/rehearsal/team_osrf
+Be sure to include the year, name of the event and your team name in the title. E.g.: 2022/rehearsal/team_osrf
 
 Click on the `Create pull request` button and wait for your pull request to be approved and merged.
 

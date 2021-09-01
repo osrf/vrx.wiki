@@ -16,7 +16,7 @@ The following ROS topics contain information relevant to this task:
 /vrx/gymkhana_blackbox/debug/contact
 /vrx/gymkhana_blackbox/goal
 /vrx/gymkhana_blackbox/pose_error
-/vrx/gymkhana_blackbox/rms_error
+/vrx/gymkhana_blackbox/mean_pose_error
 /vrx/gymkhana_blackbox/task/info
 /vrx/gymkhana_channel/debug/contact
 /vrx/gymkhana_channel/task/info
@@ -45,5 +45,5 @@ rostopic echo /wamv/sensors/pingers/pinger/range_bearing
 * Note that, for debugging purposes:
   * `/vrx/gymkhana_blackbox/goal` provides the absolute goal pose. 
   * `/vrx/gymkhana_blackbox/pose_error` provides the ground truth pose error
-  * `/vrx/gymkhana_blackbox/pose_error` provides the root mean square error. 
+  * `/vrx/gymkhana_blackbox/mean_pose_error` provides the mean pose error. 
 * _These topics are for debugging purposes only and will not be available to the system in the actual competition._

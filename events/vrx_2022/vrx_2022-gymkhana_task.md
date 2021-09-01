@@ -35,7 +35,7 @@ rostopic echo /wamv/sensors/pingers/pinger/range_bearing
 
 ### Notes / Hints:
 * Even though the `gymkhana_channel` and `gymkhana_blackbox` portions each has its own `task/info` topics, the final timeout and score go by the top-level topic.
-* The navigation channel portion has no specific topics. However, Gazebo messages such as `[Msg] New gate crossed!` and `[Msg] Course completed!` will be printed to the terminal, if you launch the task with argument `extra_gazebo_args:=--verbose`
+* The topics associated with the navigation channel are not relevant to the task and can be disregarded. However, Gazebo messages such as `[Msg] New gate crossed!` and `[Msg] Course completed!` will be printed to the terminal, if you launch the task with argument `extra_gazebo_args:=--verbose`
 
 **Important**: _Make sure to use only the acoustic pinger to determine the goal pose._
 * Note that, for debugging purposes:

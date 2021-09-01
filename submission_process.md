@@ -42,39 +42,32 @@ Before submitting your pull request we recommend that you test your submission t
     git checkout -b 2022_rehearsal_team_osrf
     ```
 
-2. Use the add command to tell git you want to add the files you just copied to the new branch you created:
-```
-git add *
-```
-(Note that the files will not actually be added until you commit your changes.)
+1. Use the add command to tell git you want to add the files you just copied to the new branch you created:
+    ```
+    git add *
+    ```
+    (Note that the files will not actually be added until you commit your changes.)
 
-3. Verify that you are added exactly the files you want (and no others):
-```
-git status
-```
-**Caution:** This command will give a list of the changes that git will make on the next commit. If it is not what you want (especially if you accidentally added too many files), don't proceed to the next step! You will need to troubleshoot and correct the problem before moving on. 
+1. Verify that you are added exactly the files you want (and no others):
+    ```
+    git status
+    ```
+    **Caution:** This command will give a list of the changes that git will make on the next commit. If it is not what you want (especially if you accidentally added too many files), don't proceed to the next step! You will need to troubleshoot and correct the problem before moving on. 
 
-4. Commit and push your changes to your fork:
+1. Commit changes to your local git repository:
+    ```
+    git commit -m "Team OSRF submission for 2022/rehearsal event."
+    ```
+    * The `-m "TEXT"` argument provides a commit message/comment. This is required.
 
-Commit your changes locally:
-```
-git commit -m "Team OSRF submission for 2022/rehearsal event."
-```
-* The `-m "TEXT"` argument provides a commit message/comment. This is required.
+1. Push the local changes to your remote (online) repository.
+    ```
+    git push -u origin 2022_rehearsal_team_osrf
+    ```
 
-Push the local changes to your remote (online) repository.
-```
-git push -u origin 2022_rehearsal_team_osrf
-```
-
-5. Open a pull request for `vrx-events` on this link:
-
-`https://github.com/<yourname>/vrx-events/pulls/new`
-
-Make sure to select your branch on the left box and target your pull request against the `osrf/vrx-events` repository to the `master` branch.
-
-Be sure to include the year, name of the event and your team name in the title. E.g.: 2022/rehearsal/team_osrf
-
-Click on the `Create pull request` button and wait for your pull request to be approved and merged.
+1. Open a pull request for `vrx-events` on this link: `https://github.com/<yourname>/vrx-events/pulls/new`
+    * Make sure to select your branch on the left box and target your pull request against the `osrf/vrx-events` repository to the `master` branch.
+    * Be sure to include the year, name of the event and your team name in the title. E.g.: 2022/rehearsal/team_osrf
+    * Click on the `Create pull request` button and wait for your pull request to be approved and merged.
 
 ![vrx-events_pr_example.png](images/297094918-vrx-events_pr_example.png)

@@ -77,8 +77,6 @@ git push -u origin 2019_rehearsal_team_osrf
 
 `https://github.com/<yourname>/vrx-events/pulls/new`
 
-**Note:** Substitute &lt;yourname&gt; with your GitHub account username.
-
 Make sure to select your branch on the left box and target your pull request against the `osrf/vrx-events` repository to the `master` branch.
 
 

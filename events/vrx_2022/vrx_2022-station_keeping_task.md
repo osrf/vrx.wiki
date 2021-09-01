@@ -32,7 +32,7 @@ roslaunch vrx_gazebo usv_keydrive.launch
 rostopic echo /vrx/station_keeping/pose_error
 ```
 ```
-rostopic echo /vrx/station_keeping/rms_error
+rostopic echo /vrx/station_keeping/mean_pose_error
 ```
 
 ### Notes:

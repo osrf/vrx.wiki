@@ -32,48 +32,49 @@ cd <teamname>
 
 ### 4. Test your submission
 
-Before submitting your pull request we recommend that you test your submission to verify that it works as expected. Instructions for testing are available [here](https://github.com/osrf/vrx/wiki/Testing%20your%20submission).
+Before submitting your pull request we recommend that you test your submission to verify that it works as expected. Instructions for testing are available [here](https://github.com/osrf/vrx/wiki/vrx-2022_testing).
 
 
 ### 5. Submit your pull request
 
-1 . In preparation for your pull request, create a branch, e.g.:
+1. In preparation for your pull request, create a branch in your repository that will keep track of the files you want to submit, e.g.:
 
 ```
 git checkout -b 2022_rehearsal_team_osrf
 ```
 
-2 . Add your files on the next commit, e.g.:
+2. Use the add command to tell git you want to add the files you just copied to the new branch you created:
 
 ```
 git add *
 ```
+(Note that the files will not actually be added until you commit your changes.)
 
-3 . Verify the changed files:
+3. Verify that you are added exactly the files you want (and no others):
 
 ```
 git status
 ```
+**Caution:** This command will give a list of the changes that git will make on the next commit. If it is not what you want (especially if you accidentally added too many files), don't proceed to the next step! You will need to troubleshoot and correct the problem before moving on. 
 
-4 . Commit and push your changes to your fork:
+4. Commit and push your changes to your fork:
 
 Commit your changes locally:
 ```
 git commit -m "Team OSRF submission for 2022/rehearsal event."
 ```
-* The `-m TEXT` argument provides a commit message/comment.
+* The `-m "TEXT"` argument provides a commit message/comment. This is required.
 
-The push the local changes to the remote (online) repository.
+Push the local changes to your remote (online) repository.
 ```
 git push -u origin 2022_rehearsal_team_osrf
 ```
 
-5 . Open a pull request for `vrx-events` on this link:
+5. Open a pull request for `vrx-events` on this link:
 
 `https://github.com/<yourname>/vrx-events/pulls/new`
 
 Make sure to select your branch on the left box and target your pull request against the `osrf/vrx-events` repository to the `master` branch.
-
 
 Be sure to include the year, name of the event and your team name in the title. E.g.: 2022/rehearsal/team_osrf
 

@@ -32,7 +32,7 @@ cd <teamname>
 
 ### 4. Test your submission
 
-Before submitting your pull request we recommend that you test your submission to verify that it works as expected. Instructions for testing are available [here](https://github.com/osrf/vrx/wiki/vrx-2022_testing).
+Before submitting your pull request we recommend that you test your submission to verify that it works as expected. Instructions for testing are available [here](https://github.com/osrf/vrx/wiki/vrx_2022-testing).
 
 
 ### 5. Submit your pull request

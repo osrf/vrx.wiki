@@ -64,13 +64,13 @@ git status
 
 Commit your changes locally:
 ```
-git commit -m "Team OSRF submission for 2019/rehearsal event."
+git commit -m "Team OSRF submission for 2022/rehearsal event."
 ```
 * The `-m TEXT` argument provides a commit message/comment.
 
 The push the local changes to the remote (online) repository.
 ```
-git push -u origin 2019_rehearsal_team_osrf
+git push -u origin 2022_rehearsal_team_osrf
 ```
 
 5 . Open a pull request for `vrx-events` on this link:

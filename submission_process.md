@@ -52,7 +52,7 @@ Before submitting your pull request we recommend that you test your submission t
     ```
     git status
     ```
-    **Caution:** This command will give a list of the changes that git will make on the next commit. If it is not what you want (especially if you accidentally added too many files), don't proceed to the next step! You will need to troubleshoot and correct the problem before moving on. 
+    **Caution:** This command will give a list of the changes that git will make on the next commit. If it is not what you want (especially if you accidentally added too many files), don't proceed to the next step! You will need to troubleshoot and correct the problem before moving on. If you are new to git, you may find [these tips helpful](https://www.codementor.io/@citizen428/git-tutorial-10-common-git-problems-and-how-to-fix-them-aajv0katd).
 
 1. Commit changes to your local git repository:
     ```

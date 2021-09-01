@@ -31,10 +31,9 @@ cd <year>/<event>
 mkdir <teamname>
 cd <teamname>
 ```
-
-**Note:** Substitute &lt;year&gt; and &lt;event&gt; with the year and event that you plan to participate, and &lt;teamname&gt; with your team name.
-
-Copy all files required for the event into your team folder. Follow the instructions detailed in the event page for the complete list of files to be submitted.
+* Substitute &lt;year&gt; and &lt;event&gt; with the year and event that you plan to participate, and &lt;teamname&gt; with your team name.
+* Copy all files required for the event into your team folder. 
+* Follow the instructions detailed in the event page for the complete list of files to be submitted.
 
 ### Test your submission
 

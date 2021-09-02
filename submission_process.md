@@ -1,4 +1,5 @@
 # Submission process
+**DRAFT: The process described below may be modified before phase 1 begins.**
 
 Submissions will be made though the [vrx-events](https://github.com/osrf/vrx-events) repository. All registered teams must perform the following steps to submit solutions to each phase:
 
@@ -48,7 +49,7 @@ Before submitting your pull request we recommend that you test your submission t
     ```
     (Note that the files will not actually be added until you commit your changes.)
 
-1. Verify that you are added exactly the files you want (and no others):
+1. Verify that you added exactly the files you want (and no others):
     ```
     git status
     ```

@@ -1,5 +1,7 @@
 # Task 4: Wildlife Encounter and Avoid 
 
+
+
 ## Summary
 This task requires to track an heterogeneous set of moving animals representing animal life and plan an appropriate action according to the animal type. The system should plan and traverse a path that circles clockwise around platypus markers, counterclockwise around turtle markers, and avoids (i.e. remains at a distance from) crocodile markers.
 

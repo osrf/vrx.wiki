@@ -1,5 +1,7 @@
 # Task 6: Scan and Dock and Deliver 
 
+![](images/scan_doc_deliver_2022.png)
+
 ## Summary
 
 Detect the dock and execute a controlled docking maneuver in the appropriate gate. The system should detect the color sequence emitted by the scan-the-code buoy, as this color sequence dictates the correct docking gate. Additional points will be awarded for vehicles that can successfully propel a projectile through one of the two holes in the placard at the head of

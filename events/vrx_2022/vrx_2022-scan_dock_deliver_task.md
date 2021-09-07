@@ -1,6 +1,6 @@
 # Task 6: Scan and Dock and Deliver 
 
-![](images/scan_doc_deliver_2022.png)
+![](images/scan_dock_deliver_2022.png)
 
 ## Summary
 

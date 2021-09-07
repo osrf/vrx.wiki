@@ -47,4 +47,21 @@ rostopic pub /wamv/shooters/ball_shooter/fire std_msgs/Empty "{}" --once
 
 ### Notes / Hints:
 
-
+* During the competition, only four shots will be allowed. For practice, you have unlimited shots.
+* Points are awarded for any successful docking maneuver, even in an incorrect gate.
+* If you launch the simulation with `roslaunch vrx_gazebo scan_dock_deliver.launch extra_gazebo_args:="--verbose"`, you'll be able to see debug messages during your docking maneuver:
+```
+[Msg] Entering external dock activation zone in [bay2]
+[Dbg] [scan_dock_scoring_plugin.cc:271] [bay2] OnExternalActivationEvent(): 1
+[Msg] Leaving external dock activation zone in [bay2]
+[Dbg] [scan_dock_scoring_plugin.cc:271] [bay2] OnExternalActivationEvent(): 0
+[Msg] Entering internal dock activation zone, transitioning to <docking> state in [bay2].
+[Dbg] [scan_dock_scoring_plugin.cc:251] [bay2] OnInternalActivationEvent(): 1
+[Msg] Successfully stayed in dock for 10 seconds, transitioning to <docked> state
+[Msg] Leaving internal dock activation zone in [bay2] after required time - transitioning to <exited> state.
+[Dbg] [scan_dock_scoring_plugin.cc:251] [bay2] OnInternalActivationEvent(): 0
+[Msg] Entering external dock activation zone in [bay2]
+[Dbg] [scan_dock_scoring_plugin.cc:271] [bay2] OnExternalActivationEvent(): 1
+[Msg] Successfully docked in [bay2]. Awarding 15 points.
+[Msg] Docked in correct dock [bay2]. Awarding 20 more points.
+```

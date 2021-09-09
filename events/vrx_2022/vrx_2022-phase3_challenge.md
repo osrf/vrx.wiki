@@ -41,7 +41,7 @@ We highly recommend that each team test their solution and the docker image by f
 
 * **If you're using a private DockerHub repository, please grant access to the `virtualrobotx` DockerHub user, which will be used by the organization to access your solution.** 
 * Follow [this tutorial](https://github.com/osrf/vrx/wiki/tutorials-Creating%20a%20Dockerhub%20image%20for%20submission) for instructions about how to create your own Docker image.
-* Check out [this tutorial](https://github.com/osrf/vrx/wiki/vrx_2019-testing) to learn how to verify your submission.
+* Check out [this tutorial](https://github.com/osrf/vrx/wiki/vrx_2022-testing) to learn how to verify your submission.
 * See the [submission process section](https://github.com/osrf/vrx/wiki/submission_process) in the wiki for instructions about how to submit these files.
 
 Once you submit the pull request, the VRX technical team will do two things before merging (accepting) the submission:

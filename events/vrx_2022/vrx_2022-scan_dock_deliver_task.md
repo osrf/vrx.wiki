@@ -31,7 +31,7 @@ rostopic echo /vrx/task/info
 For reporting the scan-the-code color sequence, request a service call to the `/vrx/scan_dock_deliver/color_sequence` service:
 
 ```
-rosservice call /vrx/scan_dock_deliver/color_sequence "color1: 'blue' color2: 'green' color3: 'red'" 
+rosservice call /vrx/scan_dock_deliver/color_sequence "blue" "green" "red"
 ```
 
 For shooting a ball, publish a message on the `/wamv/shooters/ball_shooter/fire` topic:

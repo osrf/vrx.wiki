@@ -13,7 +13,8 @@ This tutorial describes the organization of the base parameter files in this rep
 | Hydrodynamic parameters (drag, added mass, etc.) | wamv_gazebo/urdf/dynamics/wamv_gazebo_dynamics_plugin.xacro | Current parameters based on FAU Publication https://doi.org/10.1016/j.oceaneng.2016.09.037 |
 | Wave characteristics (peak period, gain, direction, etc.) | wave_gazebo/world_models/ocean_waves/model.xacro | See current version of the [VRX Technical Guide](https://github.com/osrf/vrx/wiki/documentation) for the envelope of values used in the VRX challenge. |
 | Propulsion characteristics (linear or nonlinear mapping and force limits) | wamv_gazebo/urdf/thruster_layouts/wamv_gazebo_thruster_config.xacro | Nonlinear mapping is based on experimental results from FAU https://doi.org/10.1016/j.oceaneng.2016.09.037 |
-| Wind velocity and windage coefficients | vrx_gazebo/worlds/sandisland.world.xacro and vrx_gazebo/worlds/xacros/usv_wind_plugin.xacro | Windage coefficients from same FAU report https://doi.org/10.1016/j.oceaneng.2016.09.037 |
+| Windage coefficients of WAM-V | vrx_gazebo/worlds/sydneyregatta.world.xacro OR vrx_gazebo/worlds/sandisland.world.xacro  | Windage coefficients from same FAU report https://doi.org/10.1016/j.oceaneng.2016.09.037 |
+| Wind velocity (mean speed, gust speed and direction)  |  vrx_gazebo/worlds/xacros/usv_wind_plugin.xacro | Windage coefficients from same FAU report https://doi.org/10.1016/j.oceaneng.2016.09.037 |
 | Fog and Ambient visual conditions | vrx_gazebo/worlds/sandisland.xacro | See current version of the [VRX Technical Guide](https://github.com/osrf/vrx/wiki/documentation) for the envelope of values which used in the VRX challenge. |
 
 ## Examples

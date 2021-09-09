@@ -7,7 +7,7 @@ A single system must be designed to solve any of the VRX 2022 tasks.
 
 ## What to expect
 
-[The VRX task description](https://github.com//osrf/vrx/wiki/documentation) document has all the details about the tasks and about the environmental envelope expected in the unseen competition scenarios.
+[The VRX Documentation](https://github.com//osrf/vrx/wiki/documentation) has all the details about the tasks and about the environmental envelope expected in the unseen competition scenarios.
 
 ## Preparing your system
 

@@ -49,7 +49,7 @@ rostopic pub /wamv/shooters/ball_shooter/fire std_msgs/Empty "{}" --once
 
 ### Notes / Hints:
 
-* Only four shots are allowed during this task. If you want to practice with unlimited shots remove the line `<num_shots>4</num_shots> in `wamv_gazebo/urdf/ball_shooter/ball_shooter.xacro` and recompile VRX.
+* Only four shots are allowed during this task. If you want to practice with unlimited shots remove the line `<num_shots>4</num_shots>` in `wamv_gazebo/urdf/ball_shooter/ball_shooter.xacro` and recompile VRX.
 * Points are awarded for any successful docking maneuver, even in an incorrect gate.
 * If you launch the simulation with `roslaunch vrx_gazebo scan_dock_deliver.launch extra_gazebo_args:="--verbose"`, you'll be able to see debug messages during your docking maneuver:
 ```

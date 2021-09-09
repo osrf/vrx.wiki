@@ -66,3 +66,4 @@ roslaunch vrx_gazebo demo_thrusterconfigs.launch
 
 Which should spawn three WAM-V models with the corresponding propulsion configurations shown in the image below.
 
+![propulsion_demo.png](images/propulsion_demo.png)

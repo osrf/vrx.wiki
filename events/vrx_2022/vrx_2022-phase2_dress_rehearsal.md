@@ -33,7 +33,7 @@ We expect to receive three files from each competitor prior to this event:
 
 ### Submission testing
 
-We highly recommend that each team test their solution and the docker image by following the [Testing Your Submission](https://github.com/osrf/vrx/wiki/vrx_2019-testing) wiki. This will allow teams to reproduce the evaluation and assessment system prior to submission. 
+We highly recommend that each team test their solution and the docker image by following the [Testing Your Submission](https://github.com/osrf/vrx/wiki/vrx_2022-testing) wiki. This will allow teams to reproduce the evaluation and assessment system prior to submission. 
 
 ### Submission process notes
 * **If you're using a private DockerHub repository, please grant access to the `virtualrobotx` DockerHub user, which will be used by the organization to access your solution.** 

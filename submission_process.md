@@ -16,7 +16,7 @@ Submissions will be made though the [vrx-events](https://github.com/osrf/vrx-eve
 Now that you have forked the VRX events repository, download a local copy and move into the root of the repository:
 
 ```
-git clone https://github.com/<yourname>/vrx-events
+git clone git@github.com:<yourname>/vrx-events.git
 cd vrx-events
 ```
 

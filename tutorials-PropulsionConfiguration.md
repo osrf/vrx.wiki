@@ -55,3 +55,15 @@ roslaunch vrx_gazebo sydneyregatta.launch thrust_config:=X
 
 
 ![wamv_full_x2.png](images/2544748307-wamv_full_x2.png)
+
+## Demonstration
+
+For the purposes of illustration, we can spawn all three possible propulsion variants in a single world with the following:
+
+```
+roslaunch vrx_gazebo demo_thrusterconfigs.launch 
+```
+
+Which should spawn three WAM-V models with the corresponding propulsion configurations shown in the image below.
+
+![propulsion_demo.png](images/propulsion_demo.png)

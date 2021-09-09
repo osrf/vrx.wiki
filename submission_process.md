@@ -71,4 +71,4 @@ Before submitting your pull request we recommend that you test your submission t
     * Be sure to include the year, name of the event and your team name in the title. E.g.: 2022/rehearsal/team_osrf
     * Click on the `Create pull request` button and wait for your pull request to be approved and merged.
 
-![vrx-events_pr_example.png](images/297094918-vrx-events_pr_example.png)
+![vrx-events_pr_example.png](images/vrx-events_pr_example_2022.png)

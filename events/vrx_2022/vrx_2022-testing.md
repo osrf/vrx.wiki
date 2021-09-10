@@ -5,8 +5,8 @@ This tutorial will allow you to verify that your submission is working as expect
 The steps below assume you have Docker installed and configured to work with your Nvidia graphics card.
 * If you have not yet set up Docker on your system, complete steps 1 and 2 of [this tutorial](https://github.com/Field-Robotics-Lab/dockwater/wiki/Install-Dependencies) before proceeding. Note that step 3 (installing Rocker) is not currently needed.
 * If you do not have an Nvidia card, you can still validate your submission by leaving out the `-n` option wherever it appears below. Note, however, that without an Nvidia card, the simulation is likely to run slower than real-time. 
-In addition, currently you must _also_ have followed the [host-based install instructions](https://github.com/osrf/vrx/wiki/host_install_tutorial) to install VRX on your host system.
-* Note: we are working to eliminate this dependency.
+* In addition, currently you must _also_ have followed the [host-based install instructions](https://github.com/osrf/vrx/wiki/host_install_tutorial) to install VRX on your host system.
+    * Note: we are working to eliminate this dependency.
 
 ## Prerequisites
 To complete this tutorial, you will need to have already prepared a solution to one or more VRX tasks. This means:

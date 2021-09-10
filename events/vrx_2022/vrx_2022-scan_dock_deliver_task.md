@@ -14,31 +14,30 @@ the correct docking bay.
 roslaunch vrx_gazebo scan_dock_deliver.launch
 ```
 
-### Step 2: Subscribe to relevant topics
-The following ROS topics contain information relevant to this task:
-
+### Step 2: Access relevant topics and services
+The following ROS topics and services are used in this task:
+#### Topics
 ```
 /vrx/task/info
-/vrx/scan_dock_deliver/color_sequence
 /wamv/shooters/ball_shooter/fire
 ```
-
-For the timeout counter and your current score, subscribe to the `/vrx/task/info` topic:
+#### Services
 ```
-rostopic echo /vrx/task/info
+/vrx/scan_dock_deliver/color_sequence
 ```
-
-For reporting the scan-the-code color sequence, request a service call to the `/vrx/scan_dock_deliver/color_sequence` service:
-
-```
-rosservice call /vrx/scan_dock_deliver/color_sequence "blue" "green" "red"
-```
-
-For shooting a ball, publish a message on the `/wamv/shooters/ball_shooter/fire` topic:
-
-```
-rostopic pub /wamv/shooters/ball_shooter/fire std_msgs/Empty "{}" --once
-``` 
+#### Using these topics and services
+1. To see the timeout counter and your current score, subscribe to the `/vrx/task/info` topic:
+    ```
+    rostopic echo /vrx/task/info
+    ```
+1. To shoot a projectile from the ball shooter, publish a `std_msgs/Empty` message to the `/wamv/shooters/ball_shooter/fire` topic:
+    ```
+    rostopic pub /wamv/shooters/ball_shooter/fire std_msgs/Empty "{}" --once
+    ``` 
+1. To report the scan-the-code color sequence, request a service call to the `/vrx/scan_dock_deliver/color_sequence` service:
+    ```
+    rosservice call /vrx/scan_dock_deliver/color_sequence "blue" "green" "red"
+    ```
 
 ### Step 3: Complete the task
 * Get close to the scan-the-code buoy and report the correct color sequence.

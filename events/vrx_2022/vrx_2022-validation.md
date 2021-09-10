@@ -27,7 +27,7 @@ We assume you have already installed VRX and prepared a submission that you want
     ```
     Replace `<your_team_name>` with the team name you will use for your submission.
 
-1. Create a new folder called '<your_team_name>' in the 'vrx-docker/team_config' folder.
+1. Create a new folder called `<your_team_name>` in the 'vrx-docker/team_config' folder.
     ```
     mkdir team_config/$TEAM
     ```

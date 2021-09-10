@@ -25,9 +25,9 @@ We assume you have already installed VRX and prepared a submission that you want
     cd vrx-docker
     TEAM=<your_team_name>
     ```
-    Replace `<your_team_name>` with the team name you will use for your submission. 
+    Replace `<your_team_name>` with the team name you will use for your submission. Create a new folder called '<your_team_name>' in the 'vrx-docker/team_config' folder.
 
-4. Copy your submission files (yaml config files and docker hub image name) to the `vrx-docker/team_config` folder.
+4. Copy your submission files (yaml config files and docker hub image name) to the `vrx-docker/team_config/<your_team_name>` folder.
 
 ## Step 2: Verify your dockerhub_image.txt file.
 To test that your dockerhub_image.txt file contains the name of a reachable docker image (and version), run:

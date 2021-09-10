@@ -1,106 +1,87 @@
-# Summary
+# Testing your solution
 This tutorial will allow you to verify that your submission is working as expected.
 
-# Prerequisites
-We assume the following:
+## Dependencies 
+The steps below assume you have Docker installed and configured to work with your Nvidia graphics card.
+* If you have not yet set up Docker on your system, complete steps 1 and 2 of [this tutorial](https://github.com/Field-Robotics-Lab/dockwater/wiki/Install-Dependencies) before proceeding. Note that step 3 (installing Rocker) is not currently needed.
+* If you do not have an Nvidia card, you can still validate your submission by leaving out the `-n` option wherever it appears below. Note, however, that without an Nvidia card, the simulation is likely to run slower than real-time. 
+In addition, currently you must _also_ have followed the [host-based install instructions](https://github.com/osrf/vrx/wiki/host_install_tutorial) to install VRX on your host system.
+* Note: we are working to eliminate this dependency.
 
-* You have a local installation of the vrx environment built from source according to the [host-based installation instructions (option 2)](https://github.com/osrf/vrx/wiki/tutorials-SystemSetupInstall).
-* Docker is [installed on your system](https://docs.docker.com/install/linux/docker-ce/ubuntu/).
-* You have developed a solution to one or more VRX tasks.
-* You have [created a Docker image containing your solution](https://github.com/osrf/vrx/wiki/tutorials-Creating%20a%20Dockerhub%20image%20for%20submission) and uploaded it to Docker hub.
-* You have created the [required files](https://github.com/osrf/vrx/wiki/events-19-vrx_challenge) for a submission.
-* You have [forked and cloned the vrx-events repository](https://github.com/osrf/vrx/wiki-submission_process) to your home directory and added your files.
-* You are running on a system with an Nvidia graphics card. If this is not the case, you can still test your submission by leaving out the `-n` option wherever it appears below. Note, however, that without an Nvidia card, the simulation is likely to run slower than real-time. 
+## Prerequisites
+To complete this tutorial, you will need to have already prepared a solution to one or more VRX tasks. This means:
+* You have [created a Docker image containing your solution](https://github.com/osrf/vrx/wiki/tutorials-Creating%20a%20Dockerhub%20image%20for%20submission) to one or more tasks and uploaded it to Docker hub.
+* You have created the required files for a [phase 2](https://github.com/osrf/vrx/wiki/vrx_2022-phase2_dress_rehearsal) or [phase 3](https://github.com/osrf/vrx/wiki/vrx_2022-phase3_challenge) submission.
 
-# Prepare a local testing environment
+## Step 1: Prepare a local testing environment
+This step installs the necessary testing tools on your system. You should only need to do this once.
 
-1 . Change into the `vrx_ws/src` directory you created when installing `vrx`.
+1. Change into the `vrx_ws/src` directory you created when installing `vrx`.
+    ```bash
+    cd ~/vrx_ws/src
+    ```
 
-```bash
-cd ~/vrx_ws/src
-```
+1. Clone the `vrx-docker` repository.
+    ```bash
+    git clone https://github.com/osrf/vrx-docker
+    ```
+    This should create a new `vrx-docker` directory alongside the original `vrx` repository directory.
 
-2 . Clone the `vrx-docker` repository.
+1. Source your `bash.setup` file, change into the `vrx-docker` directory, and set the variable `TEAM` for later use:
+    ```bash
+    source ~/vrx_ws/devel/setup.bash
+    cd vrx-docker
+    TEAM=<your_team_name>
+    ```
+    Replace `<your_team_name>` with the team name you will use for your submission. 
 
-```bash
-git clone https://github.com/osrf/vrx-docker
-```
+1. Build the vrx-server docker image (may take 30-60 minutes the first time):
+    ```bash
+    ./vrx_server/build_image.bash -n
+    ```
+## Step 2: Configure your test
+In this step you will set up your platform and specify which task you want to evaluate.
+* **Note**: Practice worlds for VRX 2022 are coming soon! The instructions below rely on the VRX 2019 practice worlds provided in the VRX repository under [`vrx_gazebo/worlds/2019_practice`](https://github.com/osrf/vrx/tree/master/vrx_gazebo/worlds/2019_practice)
 
-This should create a new `vrx-docker` directory alongside the original `vrx` repository directory.
+1. Copy your submission files (yaml config files and docker hub image name) to the `vrx-docker/team_config` folder.
 
-3 . Source your `bash.setup` file, change into the `vrx-docker` directory, and set the variable `TEAM` for later use:
-```bash
-source ~/vrx_ws/devel/setup.bash
-cd vrx-docker
-TEAM=<your_team_name>
-```
-Replace <your_team_name> with the team name you used when adding your submission files to the `vrx-events` directory.
+1. Prepare your team's vehicle according to the configuration you provided:
+    ```bash
+    ./prepare_team_wamv.bash "$TEAM"
+    ```
+    Note that this will produce a `REQUIRED process [wamv_config/wamv_generator-2] has died!` message, which is expected.
 
-4 . Copy your submission files (yaml config files and docker hub image name) from your local fork of the vrx-events repository to the `vrx-docker/team_config` folder.  For example, if you are testing the submission files for the [Phase 3 VRX Challenge](https://github.com/osrf/vrx/wiki/events-19-vrx_challenge) in the [vrx-events](https://github.com/osrf/vrx-events/) repository.
+1. Define a TASK variable to indicate the task you wish to test against. 
+   ```bash
+   TASK=stationkeeping
+   ```
+   Other valid options include `wayfinding`, `perception`, `nav_challenge`, `dock`, and `scan_and_dock`.
 
-```bash
-cp -R "~/vrx-events/2019/phase3_vrx_challenge/$TEAM" team_config/
-```
+1. Get the practice worlds provided for your task: 
+   ```
+   cd ~/vrx_ws/src/vrx-docker
+   mkdir -p generated/task_generated/$TASK/worlds
+   cp ~/vrx_ws/src/vrx/vrx_gazebo/worlds/2019_practice/$TASK*.world generated/task_generated/$TASK/worlds/
+   ```
+1. Define a TRIAL variable to indicate which of the task worlds you would like to run (options are 0,1,2).
+   ```bash
+   TRIAL=0
+   ```
 
-4 . Build the vrx-server docker image (may take 30-60 minutes the first time):
-```bash
-./vrx_server/build_image.bash -n
-```
+## Step 3: Run and score your solution
+This step will test your submission on the task and trial specified above:
+1. Execute the `run_trial.bash` script with your team, task and trial variables as arguments: 
+    ```bash
+    ./run_trial.bash -n $TEAM $TASK $TRIAL
+    ```
+    This command will run your submission image and the `vrx-server` image at the same time and generate multiple log files which are saved in the `vrx-docker/generated/logs` directory.
 
-# Verify your dockerhub_image.txt file.
+1. View your score for the task:
+    ```bash
+    cat generated/logs/$TEAM/$TASK/$TRIAL/trial_score.txt
+    ```
 
-1 . Test that your dockerhub_image.txt file contains the name of a reachable docker image (and version):
-
-```
-#!bash
-    
-cat "team_config/$TEAM/dockerhub_image.txt" | xargs docker pull
-```
-
-2 . If the contents of the file are correct, docker should begin to pull your image. Once you have verified this is working, you can exit out of the pull using `ctrl+c`.
-
-# Check propulsion and sensor compliance.
-1 . Run the prepare_team_wamv.bash script included with `vrx-docker` to set up your team's wamv configuration: 
-```bash
-./prepare_team_wamv.bash "$TEAM"
-```
-Note that this will produce a `REQUIRED process [wamv_config/wamv_generator-2] has died!` message, which is expected.
-
-2 . Check compliance:
-```bash
-cat "generated/team_generated/$TEAM/compliant.txt"
-```
-The output of the above should be **true** if your configuration passes compliance tests.
-
-# Verify your docker image is working
-1 . Define a TASK variable to indicate the task you wish to test against. 
-```bash
-TASK=stationkeeping
-```
-Other valid options include `wayfinding`, `perception`, `nav_challenge`, `dock`, and `scan_and_dock`.
-
-2 . Build example task worlds using the `prepare_task_trials.bash` script included with `vrx-docker`:
-```bash
-./prepare_task_trials.bash $TASK
-```
-
-3 . Define a TRIAL variable to indicate which of the generated task worlds you would like to run.
-```bash
-TRIAL=0
-```
-
-4 . Use the `run_trial.bash` script to test your submission on the task and trial specified above:
-```bash
-./run_trial.bash -n $TEAM $TASK $TRIAL
-```
-This command will run your submission image and the `vrx-server` image at the same time and generate multiple log files which are saved in the `vrx-docker/generated/logs` directory.
-
-5 . View your score for the task:
-```bash
-cat generated/logs/$TEAM/$TASK/$TRIAL/trial_score.txt
-```
-
-6 . See a replay of your system's performance on the task and verify that it behaved as you expected:
-```bash
-roslaunch vrx_gazebo playback.launch log_file:=`pwd`/generated/logs/$TEAM/$TASK/$TRIAL/gazebo-server/state.log
-```
+1 . See a replay of your system's performance on the task and verify that it behaved as you expected:
+    ```bash
+    roslaunch vrx_gazebo playback.launch log_file:=`pwd`/generated/logs/$TEAM/$TASK/$TRIAL/gazebo-server/state.log
+    ```

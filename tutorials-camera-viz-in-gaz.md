@@ -12,3 +12,5 @@ We can turn on visualization by explicitly adding the `visualize` parameter like
 
 Now when we run one of the WAM-V demos, we see the visualization within Gazebo, e.g., 
 
+[[/images/camera_visualize.png|ALT TEXT]]
+

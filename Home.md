@@ -14,8 +14,6 @@ VRX documents, system requirements and theory of operation for Gazebo plugins.
 ## Additional Resources
  * [The VRX issue tracker](https://github.com/osrf/vrx/issues) for submitting and following bugs, feature requests and enhancements
  * [VRX Software Changelog](https://github.com/osrf/vrx/blob/master/Changelog.md) for brief history of VRX development.
- * [Docker Development](https://github.com/osrf/vrx/wiki/documentation-Docker%20Development)
-    * Instructions for Docker image developers.
  * [Maritime RobotX Website (General information)](https://www.robotx.org/)
  * [Past Events](event_list) for archived Wiki pages related to previous events involving the VRX simulation platform.
 

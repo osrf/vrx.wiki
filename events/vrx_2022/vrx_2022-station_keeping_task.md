@@ -36,5 +36,5 @@ rostopic echo /vrx/station_keeping/mean_pose_error
 ```
 
 ### Notes:
-* Further details on scoring can be found by exploring the `stationkeeping_scoring_plugin` found [here](https://github.com/osrf/vrx/blob/master/vrx_gazebo/include/vrx_gazebo/stationkeeping_scoring_plugin.hh).
+<!--* Further details on scoring can be found by exploring the `stationkeeping_scoring_plugin` found [here](https://github.com/osrf/vrx/blob/master/vrx_gazebo/include/vrx_gazebo/stationkeeping_scoring_plugin.hh). -->
 * To customize your WAM-V sensor and thruster configurations, see [this tutorial](https://github.com/osrf/vrx/wiki/customizing_vrx_tutorials)

@@ -35,5 +35,5 @@ rostopic echo /vrx/wayfinding/min_errors
 ```
 rostopic echo /vrx/wayfinding/mean_error
 ```
-### Notes
-* You are encouraged to explore the scoring code, `wayfinding_scoring_plugin`, found [here](https://github.com/osrf/vrx/blob/master/vrx_gazebo/include/vrx_gazebo/wayfinding_scoring_plugin.hh).
+<!-- ### Notes
+* You are encouraged to explore the scoring code, `wayfinding_scoring_plugin`, found [here](https://github.com/osrf/vrx/blob/master/vrx_gazebo/include/vrx_gazebo/wayfinding_scoring_plugin.hh). -->

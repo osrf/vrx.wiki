@@ -30,5 +30,5 @@ rostopic echo /vrx/task/info
 - Each trial will last for 5 seconds
 - Solutions must be submitted before the end of the trial
 - Only the first submission for each trial will be considered
-- Further details on scoring can be found by exploring the `perception_scoring_plugin` found [here](https://github.com/osrf/vrx/blob/master/vrx_gazebo/include/vrx_gazebo/perception_scoring_plugin.hh).
+<!-- - Further details on scoring can be found by exploring the `perception_scoring_plugin` found [here](https://github.com/osrf/vrx/blob/master/vrx_gazebo/include/vrx_gazebo/perception_scoring_plugin.hh). -->
 

@@ -42,7 +42,7 @@ For the holonomic 'X' configuration the topic names for the thrusters is a bit d
 In this case we need to change the ROS interface between the teleop nodes and the simulated WAMV to include the extra `rear` modifier.  The launch file accepts a command line argument for this case:
 
 ```
-roslaunch vrx_gazebo sandisland.launch thrust_config:=X
+roslaunch vrx_gazebo sydneyregatta.launch thrust_config:=X
 ```
 ```
 roslaunch vrx_gazebo usv_keydrive.launch thrust_config:=X

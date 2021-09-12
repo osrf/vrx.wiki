@@ -195,6 +195,6 @@ I keep my notes at https://github.com/bsb808/nps_robotx/blob/master/docker/bsb_d
 ## Re-run the docker build which should incrementally add in any changes  ##
 
 ```
-cd vrx
-docker/build.bash -n .
+cd dockwater
+./build.bash noetic
 ```

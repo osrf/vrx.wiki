@@ -38,7 +38,7 @@ In preparation for developing an automated solution, we recommend using a gamepa
   * Gamepad: `roslaunch vrx_gazebo usv_joydrive.launch`
   * Keyboard: `roslaunch vrx_gazebo usv_keydrive.launch`
 
-For more guidance and information, check out the [Driving tutorial](https://github.com/osrf/vrx/wiki/driving_overview_tutorial)).
+For more guidance and information, check out the [Driving tutorial](https://github.com/osrf/vrx/wiki/driving_overview_tutorial).
 
 
 ## Individual Tasks ##

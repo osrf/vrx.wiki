@@ -8,7 +8,7 @@ We first start the simulation with the command:
 roslaunch vrx_gazebo sydneyregatta.launch
 ```
 
-This launches an environment with a WAM-V two articulating aft thrusters, controlled by the `left_thrust_cmd` and  `right_thrust_cmd` topics. 
+This launches an environment with a WAM-V, two articulating aft thrusters, controlled by the `left_thrust_cmd` and  `right_thrust_cmd` topics. 
 
 **Note**: some customization is required to support teleoperation of other thruster configurations.  
 

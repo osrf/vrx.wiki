@@ -187,14 +187,3 @@ which should list the same DNS IPs, e.g.,
 nameserver 172.20.20.11
 nameserver 172.10.20.12
 ```
-
-## Add any additional steps or packages at the end of the docker file ##
-
-I keep my notes at https://github.com/bsb808/nps_robotx/blob/master/docker/bsb_docker_installs.txt
-
-## Re-run the docker build which should incrementally add in any changes  ##
-
-```
-cd dockwater
-./build.bash noetic
-```

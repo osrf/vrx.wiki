@@ -24,6 +24,7 @@ The [vrx_gazebo/Task](https://github.com/osrf/vrx/blob/master/vrx_gazebo/msg/Tas
 * task state {Initial, Ready, Running, Finished}
 * current score
 * timing information
+* number of WAM-V collisions
 
 Task status is published to `/vrx/task/info`.  We recommend that you monitor the task status during simulation. One way to do this, for example, is to run:
 

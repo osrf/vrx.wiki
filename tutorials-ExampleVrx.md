@@ -29,6 +29,8 @@ We can use the [robot_localization](http://wiki.ros.org/robot_localization) pack
 roslaunch wamv_gazebo localization_example.launch
 ```
 
+**Note**: Due to a recent change in ROS, this command may produce a lot of warnings. For purposes of this tutorial they can be disregarded.
+
 ## Visualization
 
 After executing both commands above, open a third terminal and start RViz with example configuration file to read URDF and sensors. Follow [these tutorials](http://wiki.ros.org/rviz/Tutorials) for an introduction to RViz.

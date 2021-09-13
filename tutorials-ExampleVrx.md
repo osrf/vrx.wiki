@@ -29,7 +29,7 @@ We can use the [robot_localization](http://wiki.ros.org/robot_localization) pack
 roslaunch wamv_gazebo localization_example.launch
 ```
 
-**Note**: Due to a recent change in ROS, this command may produce a lot of warnings. For purposes of this tutorial they can be disregarded.
+**Note**: Due to a recent change in ROS, this command and the command below may produce a lot of warnings. For purposes of this tutorial they can be disregarded.
 
 ## Visualization
 

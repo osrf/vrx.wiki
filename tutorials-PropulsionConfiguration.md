@@ -8,9 +8,9 @@ The image below illustrates a few possible thruster configurations. Note that al
 
 The topics below illustrate how to run three of the four configurations.
 
-## "H": Differential Thrust with Two Thrusters #
+## "H": Differential Thrust with Two Aft Thrusters #
 
-The default configuration is the "H" configuration with two thrusters.
+The default configuration is the "H" configuration with two aft-mounted thrusters.
 
 If you run the example simulation without any command line options
 
@@ -20,7 +20,7 @@ roslaunch vrx_gazebo sydneyregatta.launch
 
 The thruster configuration should like similar to the image below.
 
-![wamv_full_H.png](images/3341119966-wamv_full_H.png)
+![wamv_full_H.png](images/propulsion_h.png)
 
 
 # "T": Differential Thrust with An Additional Lateral/Bow Thruster #
@@ -38,7 +38,7 @@ roslaunch vrx_gazebo sydneyregatta.launch thrust_config:=T
 
 To generate a WAM-V propulsion/thruster configuration that looks like the image below.
 
-![wamv_full_t.png](images/3753451461-wamv_full_t.png)
+![wamv_full_t.png](images/propulsion_t.png)
 
 
 
@@ -51,10 +51,8 @@ Using the same process describe above, we can add a new set of URDF descriptions
 roslaunch vrx_gazebo sydneyregatta.launch thrust_config:=X
 ```
 
-![wamv_full_x.png](images/1776480031-wamv_full_x.png)
+![wamv_full_x.png](images/propulsion_x.png)
 
-
-![wamv_full_x2.png](images/2544748307-wamv_full_x2.png)
 
 ## Demonstration
 

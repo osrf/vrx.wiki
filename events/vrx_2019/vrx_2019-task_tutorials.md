@@ -59,7 +59,7 @@ of launching your environment and subscribing to any available task-specific mes
 
 **Summary**: Navigate through each of the published waypoints, such that vehicle achieves, as closely as possible, the positions and orientations specified.
 
-1. Start the example: `roslaunch vrx_gazebo wayfinding.launch`
+1. Start the example: `roslaunch vrx_2019 wayfinding.launch`
 1. Subscribe to the task-specific topics provided by the wayfinding scoring plugin:
     * The list of waypoints (given as a [geographic_msgs/GeoPath](http://docs.ros.org/api/geographic_msgs/html/msg/GeoPath.html) message):
         * `rostopic echo /vrx/wayfinding/waypoints`
@@ -74,7 +74,7 @@ of launching your environment and subscribing to any available task-specific mes
 
 **Summary**: In this task, the vehicle remains in a fixed location and markers will appear in the field of view (see this [video](https://vimeo.com/321818142) for a demonstration of the expected behavior). The objective is to use perceptive sensors to identify the markers and report their locations.
 
-1. Start the example: `roslaunch vrx_gazebo perception_task.launch`
+1. Start the example: `roslaunch vrx_2019 perception_task.launch`
 1. View the camera feeds from the front of the WAM-V:
     `rosrun rqt_gui rqt_gui --perspective-file ~/vrx_ws/src/vrx/vrx_gazebo/config/front_stereo.perspective`
 1. Trials will begin. Identify the type and location of the markers that appear during each trial.
@@ -90,7 +90,7 @@ of launching your environment and subscribing to any available task-specific mes
 
 **Summary**: Traverse a navigation channel specified by red and green markers, avoiding obstacles.
 
-1. Start the example: `roslaunch vrx_gazebo navigation_task.launch verbose:=true`
+1. Start the example: `roslaunch vrx_2019 navigation_task.launch verbose:=true`
 1. There are no ROS topics specific to this task. However, relevant Gazebo messages such as "New gate crossed!" will be printed to the terminal.
 1. For further details, see "4.3.1. Task 4: Traverse Navigation Channel" in the [Competition and Task Descriptions](files/VRX%202019%20Task%20Descriptions_v1.1.pdf), or refer to the [navigation scoring plugin](https://github.com//osrf/vrx/blob/master/vrx_gazebo/include/vrx_gazebo/navigation_scoring_plugin.hh).
 
@@ -107,7 +107,7 @@ Below are succinct steps to run the examples.  For more details on how successfu
 
 #### 5. Dock: Correct Dock Specified via ROS message ####
 
-1. Start the example: `roslaunch vrx_gazebo dock.launch verbose:=true`
+1. Start the example: `roslaunch vrx_2019 dock.launch verbose:=true`
 1. Subscribe to the ROS topic that specifies the color and shape of the placard on the target docking bay:
     * `rostopic echo /vrx/scan_dock/placard_symbol`
 1. Dock in the bay displaying the symbol published by to the `placard_symbol` topic.
@@ -123,11 +123,9 @@ If you would like to change the color and shape of the symbols there are a coupl
 1. Alternatively, if you would just like to change the color and shape without affecting the scoring plugin (which is how the system knows which is the "correct" bay), you can publish a ROS message to change the color and shape to a new random selection:
     * `rostopic pub /vrx/dock_2018_placard1/shuffle std_msgs/Empty "{}"` 
 
-
-
 #### 6. Scan-and-Dock: Correct Dock Specified via Scan-the-Code ####
 
-1. Start the example: `roslaunch vrx_gazebo scan_and_dock.launch verbose:=true`
+1. Start the example: `roslaunch vrx_2019 scan_and_dock.launch verbose:=true`
 1. View the camera feeds from the front of the WAM-V:
     `rosrun rqt_gui rqt_gui --perspective-file ~/vrx_ws/src/vrx/vrx_gazebo/config/front_stereo.perspective`
 1. Approach the scan-the-code buoy and identify the sequence of three colors displayed.

@@ -53,7 +53,7 @@ of launching your environment and subscribing to any available task-specific mes
     * The current position error values:
         * `rostopic echo /vrx/station_keeping/pose_error`
         * `rostopic echo /vrx/station_keeping/mean_pose_error`
-1. For implementation details, see "4.1.1. Task 1: Station-Keeping" in the [Competition and Task Descriptions](files/VRX%202019%20Task%20Descriptions_v1.1.pdf), or refer to the [stationkeeping scoring plugin](https://github.com/osrf/vrx/blob/master/vrx_gazebo/include/vrx_gazebo/stationkeeping_scoring_plugin.hh).
+1. For implementation details, see "4.1.1. Task 1: Station-Keeping" in the [Competition and Task Descriptions](files/VRX%202019%20Task%20Descriptions_v1.1.pdf), or refer to the [stationkeeping scoring plugin](https://github.com/osrf/vrx/blob/master/vrx_gazebo/include/vrx_gazebo/stationkeeping_scoring_plugin.hh). (Note that the scoring function and API have been modified slightly since the original VRX 2019 competition to reflect subsequent improvements.)
 
 ### 2. Wayfinding ###
 
@@ -67,7 +67,7 @@ of launching your environment and subscribing to any available task-specific mes
         * `rostopic echo /vrx/wayfinding/min_errors`
     * The current mean of the minimum errors: 
         * `rostopic echo /vrx/wayfinding/mean_error`
-1. For implementation details, see "4.1.2. Task 2: Wayfinding" in the [Competition and Task Descriptions](files/VRX%202019%20Task%20Descriptions_v1.1.pdf), or refer to the [wayfinding scoring plugin](https://github.com/osrf/vrx/blob/master/vrx_gazebo/include/vrx_gazebo/wayfinding_scoring_plugin.hh).
+1. For implementation details, see "4.1.2. Task 2: Wayfinding" in the [Competition and Task Descriptions](files/VRX%202019%20Task%20Descriptions_v1.1.pdf), or refer to the [wayfinding scoring plugin](https://github.com/osrf/vrx/blob/master/vrx_gazebo/include/vrx_gazebo/wayfinding_scoring_plugin.hh). (Note that the scoring function and API have been modified slightly since the original VRX 2019 competition to reflect subsequent improvements.)
 1. Review the [Waypoint visualization tutorial](https://github.com/osrf/vrx/wiki/vrx_2019-waypoint_vix_tutorial) to configure waypoint visualization markers inside Gazebo for station keeping or wayfinding tasks.
 
 ### 3. Perception ###

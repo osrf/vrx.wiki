@@ -46,13 +46,13 @@ of launching your environment and subscribing to any available task-specific mes
 
 **Summary**: Navigate to the goal pose and hold station. The best solutions will minimize the difference between the goal pose and the actual pose of the vehicle over the duration of the task.
 
-1. Start the example: `roslaunch vrx_gazebo station_keeping.launch`
+1. Start the example: `roslaunch vrx_2019 station_keeping.launch`
 1. Subscribe to the task-specific topics provided by the stationkeeping scoring plugin:
     * The station-keeping goal (given as a [geographic_msgs/GeoPoseStamped](http://docs.ros.org/api/geographic_msgs/html/msg/GeoPoseStamped.html) message):
         * `rostopic echo /vrx/station_keeping/goal`
     * The current position error values:
         * `rostopic echo /vrx/station_keeping/pose_error`
-        * `rostopic echo /vrx/station_keeping/rms_error`
+        * `rostopic echo /vrx/station_keeping/mean_pose_error`
 1. For implementation details, see "4.1.1. Task 1: Station-Keeping" in the [Competition and Task Descriptions](files/VRX%202019%20Task%20Descriptions_v1.1.pdf), or refer to the [stationkeeping scoring plugin](https://github.com/osrf/vrx/blob/master/vrx_gazebo/include/vrx_gazebo/stationkeeping_scoring_plugin.hh).
 
 ### 2. Wayfinding ###

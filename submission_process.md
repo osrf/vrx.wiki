@@ -31,7 +31,7 @@ cd <teamname>
 * Copy all files required for the event into your team folder. 
 * Follow the instructions detailed in the event page for the complete list of files to be submitted.
 
-### 4. Test your submission
+### 4. Test your submission (Phases 2 and 3 only)
 
 Before submitting your pull request we recommend that you validate your submission and evaluate it to verify that it works as expected. See the following tutorials for a walk through of this process:
 * [How to validate your submission](https://github.com/osrf/vrx/wiki/vrx_2022-validation).

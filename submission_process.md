@@ -1,6 +1,4 @@
 # Submission process
-**DRAFT: The process described below may be modified before phase 1 begins.**
-
 Submissions will be made though the [vrx-events](https://github.com/osrf/vrx-events) repository. All registered teams must perform the following steps to submit solutions to each phase:
 
 ### 1. Fork the `vrx-events` repository

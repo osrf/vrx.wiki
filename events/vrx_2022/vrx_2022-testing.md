@@ -41,7 +41,6 @@ This step installs the necessary testing tools on your system. You should only n
     ```
 ## Step 2: Configure your test
 In this step you will set up your platform and specify which task you want to evaluate.
-* **Note**: Practice worlds for VRX 2022 are coming soon! The instructions below rely on the VRX 2019 practice worlds provided in the VRX repository under [`vrx_gazebo/worlds/2019_practice`](https://github.com/osrf/vrx/tree/master/vrx_gazebo/worlds/2019_practice)
 
 1. Copy your submission files (yaml config files and docker hub image name) to the `vrx-docker/team_config` folder.
 
@@ -55,13 +54,13 @@ In this step you will set up your platform and specify which task you want to ev
    ```bash
    TASK=stationkeeping
    ```
-   Other valid options include `wayfinding`, `perception`, `nav_challenge`, `dock`, and `scan_and_dock`.
+   Other valid options include `wayfinding`, `perception`, `wildlife`, `gymkhana`, and `scan_dock_deliver`.
 
 1. Get the practice worlds provided for your task: 
    ```
    cd ~/vrx_ws/src/vrx-docker
    mkdir -p generated/task_generated/$TASK/worlds
-   cp ~/vrx_ws/src/vrx/vrx_gazebo/worlds/2019_practice/$TASK*.world generated/task_generated/$TASK/worlds/
+   cp ~/vrx_ws/src/vrx/vrx_gazebo/worlds/2022_practice/$TASK*.world generated/task_generated/$TASK/worlds/
    ```
 1. Define a TRIAL variable to indicate which of the task worlds you would like to run (options are 0,1,2).
    ```bash

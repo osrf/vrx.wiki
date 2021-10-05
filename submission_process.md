@@ -34,7 +34,7 @@ cd <teamname>
 ### 4. Test your submission
 
 Before submitting your pull request we recommend that you validate your submission and evaluate it to verify that it works as expected. See the following tutorials for a walk through of this process:
-* [How to validate your submission](https://github.com/osrf/vrx/wiki/vrx_2022-validation)
+* [How to validate your submission](https://github.com/osrf/vrx/wiki/vrx_2022-validation).
 * [How to run a trial and score yourself](https://github.com/osrf/vrx/wiki/vrx_2022-testing).
 
 

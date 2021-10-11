@@ -1,3 +1,5 @@
+## DRAFT: This tutorial is under revision. It needs to be updated to ROS Noetic.
+
 # Overview
 
 To participate in the VRX competition, teams must create a Docker image that runs their virtual autonomous system. This tutorial outlines the steps required to produce this image.

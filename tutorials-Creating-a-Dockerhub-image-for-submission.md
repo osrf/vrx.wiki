@@ -28,7 +28,7 @@ using an Nvidia GPU.
 
 ## Option 1: Pull the ROS Melodic Docker image and manually run desired commands to setup the system
 
-* Run `docker run --name my_container -it ros:melodic-ros-base`. This will pull the `ros:melodic-ros-base` image from DockerHub and create a container of that image called `my_container. `-it` is added so that when this is complete, it starts an interactive Bash session for you to run commands. This may take a few minutes to run.
+* Run `docker run --name my_container -it ros:noetic-ros-base`. This will pull the `ros:noetic-ros-base` image from DockerHub and create a container of that image called `my_container. `-it` is added so that when this is complete, it starts an interactive Bash session for you to run commands. This may take a few minutes to run.
 
 * This Bash session is very barebones. It does not have a text editor yet, so we will install one now. From the created interactive Bash session, run `apt-get update && apt-get install -y nano` or replace `nano` with your text editor of choice.  
 

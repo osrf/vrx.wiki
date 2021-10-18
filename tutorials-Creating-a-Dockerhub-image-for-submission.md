@@ -72,7 +72,8 @@ rostopic pub /wamv/thrusters/right_thrust_cmd std_msgs/Float32 -r ${RATE} -- ${C
 
 * Run `chmod +x /run_my_system.bash` to make it executable.
 
-* Run `/run_my_system.bash && rostopic echo /wamv/thrusters/left_thrust_cmd` to test if the script works. You should receive `/wamv/thrusters/left_thrust_cmd` data.
+* Run `/run_my_system.bash &` to execute the script in the background. You should see the ros core service start up, and the output of the echo message, "Sending forward command data", from the script you just created.
+* Hit enter to get back to a command prompt and run  `rostopic echo /wamv/thrusters/left_thrust_cmd` to test that your script is publishing data as expected. You should receive `/wamv/thrusters/left_thrust_cmd` data (which is set to 2.0 in the script).
 
 * Run `exit` to leave this container.
 

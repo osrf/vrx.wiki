@@ -24,7 +24,7 @@ source ./devel/setup.bash
 * Use the provided launch file to run the Sand Island example:
 
 ```bash
-$ roslaunch vrx_gazebo sandisland.launch
+$ roslaunch vrx_2019 sandisland.launch
 ```
 
 You should see a new Gazebo window similar to this one:

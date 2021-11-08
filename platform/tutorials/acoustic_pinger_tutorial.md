@@ -46,14 +46,8 @@ For convenience, we have included a `pinger.launch` file that places the acousti
 roslaunch vrx_gazebo pinger.launch
 ```
 
-Now, let's start RViz. Open two new terminals. In the first, run:
+Now, let's start RViz. Open a new terminal and run:
 
-```
-roslaunch wamv_gazebo localization_example.launch 
-```
-(Note that this command may produce a lot of warnings due to a [recent change in ROS](https://github.com/ros/geometry2/issues/467). For purposes of this tutorial they can be disregarded.) 
-
-In the second terminal, run
 ```
 roslaunch wamv_gazebo rviz_vrx.launch
 ```

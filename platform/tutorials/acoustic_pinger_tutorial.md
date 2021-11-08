@@ -43,7 +43,7 @@ elevation: -0.0155547577888
 For convenience, we have included a `pinger.launch` file that places the acoustic beacon under one of the entrance gates. This launch file also publishes RViz markers in the location where the beacon is detected. To use this file, open a new terminal and run:
 
 ```
-roslaunch vrx_gazebo pinger.launch
+roslaunch vrx_2019 pinger.launch
 ```
 
 Now, let's start RViz. Open a new terminal and run:

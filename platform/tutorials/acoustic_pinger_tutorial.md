@@ -11,7 +11,7 @@ You can use `rostopic echo` command to read the output of this sensor as follows
 * Launch the VRX 2019 simulation environment:
 
 ```
-roslaunch vrx_gazebo vrx_2019.launch
+roslaunch vrx_2019 vrx.launch
 ```
 
 * Show the data published by the acoustic sensor:

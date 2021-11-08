@@ -16,7 +16,7 @@ To open RViz with a configuration made for the WAM-V, open a new terminal and ru
 roslaunch wamv_gazebo rviz_vrx.launch
 ```
 
-RViz should open and display the WAM-V and a camera! Try [driving around](https://github.com/osrf/vrx/wiki/tutorials-Driving) to see the robot move both in Gazebo and RViz.
+RViz should open and display the WAM-V and a camera! Try [driving around](https://github.com/osrf/vrx/wiki/tutorials-Driving) to see the different sensor measurements in RViz.
 
 ![2018-06-28_11-56-12.gif](images/4238727469-2018-06-28_11-56-12.gif)
 

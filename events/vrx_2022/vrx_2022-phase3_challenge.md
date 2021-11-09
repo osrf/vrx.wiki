@@ -31,7 +31,7 @@ We expect to receive three files from each competitor prior to this event:
 
 * `dockerhub_image.txt`: Contains the name of the image to be pulled from DockerHub. 
 * `thruster_config.yaml`: Defines the WAM-V thruster configuration.
-* `sensor_config.yaml`: Defines the WAM-V sensor configuration.
+* `component_config.yaml`: Defines the WAM-V component configuration.
 
 ### Submission testing
 
@@ -46,7 +46,7 @@ We highly recommend that each team test their solution and the docker image by f
 
 Once you submit the pull request, the VRX technical team will do two things before merging (accepting) the submission:
 
-1. Check that the WAM-V thruster and sensor configuration complies with the configuration constraints described in the VRX Technical Guide
+1. Check that the WAM-V thruster and component configuration complies with the configuration constraints described in the VRX Technical Guide
 2. Check that the DockerHub image is accessible by the virtualrobotx DockerHub user.
 
 Once those two requirements are met, the pull request will be merged and your submission is considered ready.
@@ -59,7 +59,7 @@ Once those two requirements are met, the pull request will be merged and your su
 | 2022, April, date/time TBA    | Deadline for submitting a correction   |
 | 2022, April, date/time TBA    | Results published                      |
 
-Note: We'll allocate time in the schedule (date TBA) for fixing any problems related with the content of the submission files (e.g.: A noncompliant sensor or thruster configuration, a typo pointing to the DockerHub image, a problem with DockerHub permissions not letting Open Robotics to download your solution image). Teams are not allowed to modify the DockerHub image after the deadline for submitting solutions.
+Note: We'll allocate time in the schedule (date TBA) for fixing any problems related with the content of the submission files (e.g.: A noncompliant component or thruster configuration, a typo pointing to the DockerHub image, a problem with DockerHub permissions not letting Open Robotics to download your solution image). Teams are not allowed to modify the DockerHub image after the deadline for submitting solutions.
 
 ## Late Submissions ##
 

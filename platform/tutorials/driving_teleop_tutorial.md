@@ -60,6 +60,7 @@ The gamepad drives the left and right thrusters directly - similar to a [differe
 * the right stick left/right axis (axis 2) is mapped to rotating the thrusters clockwise/counter-clockwise
   
 Therefore, pushing both sticks forward should cause the WAM-V to drive forward.
+
 You can activate the ball shooter with the lower left trigger.
 
 

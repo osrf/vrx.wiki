@@ -1,6 +1,6 @@
 # Overview
 
-This tutorial explains how to create your own robot description file (URDF) for a custom WAM-V with your choice of sensors. These sensors will use gazebo to simulate a camera, lidar, GPS, IMU, etc. and publish the corresponding topics to ROS.
+This tutorial explains how to create your own robot description file (URDF) for a custom WAM-V with your choice of components. These components will use gazebo to simulate sensors (camera, lidar, GPS, IMU, etc) as well as the ball shooter component, and publish the corresponding topics to ROS.
 
 
 ## Prerequisites

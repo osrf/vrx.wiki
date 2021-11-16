@@ -1,6 +1,6 @@
 # Customizing VRX
 
-Robust autonomous solutions require a physical design and algorithms that have been throughly tested in a variety of environemnts. The tutorials below illustrate how to customize the USV platform and the operating environment to support development of solutions that are robust to the dynamic ocean environment.
+Robust autonomous solutions require a physical design and algorithms that have been throughly tested in a variety of environments. The tutorials below illustrate how to customize the USV platform and the operating environment to support development of solutions that are robust to the dynamic ocean environment.
 
 
 ## Environment

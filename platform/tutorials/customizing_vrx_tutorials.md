@@ -11,7 +11,7 @@ Robust autonomous solutions require a physical design and algorithms that have b
 
 ## USV Platform
 
-*  [Specifying WAM-V propulsion and component configuration](https://github.com/osrf/vrx/wiki/tutorials-Creating%20a%20custom%20WAM-V%20Thruster%20and%20Component%20Configuration%20For%20Competition): How to create a customize thruster/component locations and performance.
+*  [Specifying WAM-V propulsion and component configuration](https://github.com/osrf/vrx/wiki/tutorials-Creating%20a%20custom%20WAM-V%20Thruster%20and%20Component%20Configuration%20For%20Competition): How to create and customize thruster/component locations and performance.
 * [Existing propulsion configurations](https://github.com/osrf/vrx/wiki/tutorials-PropulsionConfiguration): How to use the existing "H", "T" and "X" WAM-V thruster configurations.
 * [Thruster articulation](https://github.com/osrf/vrx/wiki/thruster_articulation_tutorial): How to control the thrust angle of propulsion thrusters.
 * [Adding sensors to the WAM-V](https://github.com/osrf/vrx/wiki/tutorials-AddingSensors): How to manually custom the base USV by adding sensors (GPS, camera, etc.).

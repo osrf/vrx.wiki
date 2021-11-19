@@ -28,11 +28,11 @@ We expect to receive a single file from each competitor:
 
 | Date                          | Description                            |
 |-------------------------------|----------------------------------------|
-| 2021, December, date/time TBA | Deadline for submitting your video     |
-| 2021, December, date/time TBA | Deadline for submitting a correction   |
-| 2021, December, date/time TBA | Results published                      |
+| 2021, December 1, 23:59 PST   | Deadline for submitting your video     |
+| 2021, December 2, 23:59 PST   | Deadline for submitting a correction   |
+| 2021, December 8              | Results published                      |
 
-Note: We'll allocate an extra day in the schedule for fixing any problems related with the content of `video_link.txt` (e.g.: A typo writing the URL of the video). Teams are not allowed to modify the video after the initial video submission deadline.
+Note on submitting a correction: We allocate an extra day in the schedule for fixing any problems related with the content of `video_link.txt` (e.g.: A typo writing the URL of the video). Teams are not allowed to modify the video after the initial video submission deadline.
 
 
 ## Prizes

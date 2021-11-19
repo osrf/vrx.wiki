@@ -52,11 +52,11 @@ Once those two requirements are met, the pull request will be merged and your su
 
 | Date                          | Description                            |
 |-------------------------------|----------------------------------------|
-| 2022, March, date/time TBA    | Deadline for submitting your solution  |
-| 2022, March, date/time TBA    | Deadline for submitting a correction   |
-| 2022, March, date/time TBA    | Results published                      |
+| 2022, March 15, 23:59 PDT     | Deadline for submitting your solution  |
+| 2022, March 16, 23:59 PDT     | Deadline for submitting a correction   |
+| 2022, March 22                | Results published                      |
 
-Note: We'll allocate an extra day in the schedule (date TBA) for fixing any problems related with the content of the submission files (e.g.: A noncompliant component or thruster configuration, a typo pointing to the DockerHub image, a problem with DockerHub permissions not letting Open Robotics to download your solution image). Teams are not allowed to modify the DockerHub image after the deadline for submitting a solution.
+Note on submitting a correction: We allocate an extra day in the schedule (date TBA) for fixing any problems related with the content of the submission files (e.g.: A noncompliant component or thruster configuration, a typo pointing to the DockerHub image, a problem with DockerHub permissions not letting Open Robotics to download your solution image). Teams are not allowed to modify the DockerHub image after the deadline for submitting a solution.
 
 
 ## Scoring and Results

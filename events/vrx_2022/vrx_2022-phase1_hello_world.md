@@ -11,7 +11,7 @@ Videos should be limited to no more than 5 minutes in length.
 ## Preparing your system
 
  * Teams have access to the [VRX code, documentation and tutorials](https://github.com/osrf/vrx) to support setting up their local development environment.
- * [The VRX task description](https://github.com/osrf/vrx/wiki/documentation) document has all the details about the tasks and about the environmental envelope expected in the unseen competition scenarios.
+ * The VRX 2022 Task Descriptions document, available on the [VRX website](https://robotx.org/programs/vrx-2022), has all the details about the tasks and about the environmental envelope expected in the unseen competition scenarios.
  * For technical support, teams are encouraged to submit to the [VRX issue tracker](https://github.com/osrf/vrx/issues).
 
 

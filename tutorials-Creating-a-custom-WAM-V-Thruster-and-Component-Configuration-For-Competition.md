@@ -365,6 +365,13 @@ lidar:
     - name: lidar_wamv
       type: 16_beam
       P: ${radians(8)}
+wamv_ball_shooter:
+    - name: ball_shooter
+      x: 0.55
+      y: -0.3
+      z: 1.3
+      pitch: ${radians(-20)}
+      yaw: 0
 ```
 
 ### Example Non-compliant Yaml Component Configuration File

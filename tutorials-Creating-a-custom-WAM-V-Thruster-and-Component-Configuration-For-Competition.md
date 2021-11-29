@@ -83,7 +83,7 @@ Initiating shutdown!
 
     ![Desired_Thruster_Config.jpg](images/3459109275-Desired_Thruster_Config.jpg)
 
-    ![Desired_Sensors.jpg](images/1664943221-Desired_Sensors.jpg)
+    ![Desired_Components.png](images/Desired_Components.png)
 
 * Confirm that these are the thrusters and components you want in the places that you want
 * Observe the ros topics being published and confirm they are the topics you want:

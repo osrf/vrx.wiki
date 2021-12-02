@@ -11,41 +11,23 @@ Below are links to the 22 videos submitted by student and faculty teams around t
 
 Affiliation | Team  | Video URL
 ------------- | ------------- | ------------- 
- Lake Superior State | AMORE_LSSU_UniBz | https://youtu.be/hF0alNKbJVY 
-  |  | 
-  |  | 
-  |  | 
-  |  | 
-  |  | 
-  |  | 
-  |  | 
-  |  | 
-  |  | 
-  |  | 
-  |  | 
-  |  | 
-  |  | 
-  |  | 
-  |  | 
-  |  | 
-  |  | 
-  |  | 
-  |  | 
-  |  | 
-  |  | 
-
-
-  Flinders University | australis2 | https://vimeo.com/361766803  
-  Indian Institute of Technology Kanpur | auviitk | https://drive.google.com/open?id=1zpgONDEywSaVN8yntFoMtZgUsg6AIejt  
-  Georgia Institute of Technology | gt-marine-robotics | https://www.youtube.com/watch?v=mL9yQqX4VH0&feature=youtu.be  
-  Korea Advanced Institute of Science and Technology (KAIST) | NIROM | https://www.youtube.com/watch?v=YqchycaU0aY  
-  McGill University| mcgill_robotics | https://www.youtube.com/watch?v=jvBZCnQ0t9c  
-  National University of Singapore | bumblebee | https://youtu.be/EGfL2FXSrlk  
-  University of Sydney | USYD_RobotX | https://youtu.be/X4E_MOWlgK4  
-  Florida Atlantic University | team_owltonomous | https://www.youtube.com/watch?v=WVvMmu9NS4A  
-  National Taiwan University | tang | https://www.youtube.com/watch?v=Y45Wb5cffdM  
-  University of Florida's Machine Intelligence Laboratory | uf | https://drive.google.com/file/d/1Ma8OEIQ1_oqBvMVylgv7mwJDRbWZ7k6e/view?usp=sharing  
-  Osaka Prefecture University | OUXT_Polaris | https://youtu.be/SaizmxDic7E  
-  Northwestern Polytechnical University | Breaking Wave__NWPU | https://drive.google.com/file/d/1kmRmKGPFeY1SejOj46DQwwFGLMErIqqG/view?usp=sharing  
-  State Key Laboratory of Ocean Engineering, Shanghai Jiaotong University | SKLOE | https://www.youtube.com/watch?v=RTfHYwwzJeI  
-  University of Hawaii at Manoa | Kanaloa | https://www.youtube.com/watch?v=aYpy9VSk5OI&t=17s
+ Lake Superior State Univerisity| AMORE_LSSU_UniBz | https://youtu.be/hF0alNKbJVY 
+ Indian Institute of Technology Madras | AMV_IITM | https://www.youtube.com/watch?v=dt3fHW4m3t0
+  | ANT61 | https://www.youtube.com/watch?v=5kKvwAZ0WQY
+  | BARUNASTRA-ITS | https://www.youtube.com/watch?v=Jet9Lm6OIPk
+ Yogyakarta State University | Cepheus | https://youtu.be/kLIsOhiOWaA
+ City University of Hong King | CityU Underwater Robotics | https://streamable.com/wqxwr9
+ Georgia Institute of Technology | GTMRG | https://www.youtube.com/watch?v=xDMevGKGKLg
+  | ITUASTEAM | https://www.youtube.com/watch?v=N1RuT9o1FnM&ab_channel=G%C3%B6kdenizTuran
+  | MacU | https://youtu.be/IVFgekD5cFE
+ Northwestern Polytechnical University | NWPU-IntelliSense-Lab | https://www.youtube.com/watch?v=ak87VQoNE5A
+ Massachusetts Institute of Technology | Robotics and Circuits | https://youtu.be/cZdb9_lSOd4
+ Nanyang Technological University | SINGABOAT-VRX | https://youtu.be/jI0Y9ovG-Dg
+  | Team_Inspiration | https://youtu.be/zozgI_AveJ0
+  | TurboSailers | https://www.youtube.com/watch?v=PwNhPieCEXs
+ The University of Sydney | USYD_RobotX | https://www.youtube.com/watch?v=d-cum8KPat8
+ Flinders University | australis2 | https://vimeo.com/652341686
+  | hyperion | https://www.youtube.com/watch?v=EYSRZwoDD7w
+ Istanbul Medeniyet University | team-imu-vrx | https://www.youtube.com/watch?v=Fc8njxZzgFI
+ Washington State University | wazzu-worms | https://youtu.be/dHJjAwlHB-8
+ Chongqing University | yapyap | https://youtu.be/x38p77EWxzE

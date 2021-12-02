@@ -6,8 +6,7 @@
 
 For [Phase 1 of the VRX challenge](https://github.com/osrf/vrx/wiki/vrx_2022-phase1_hello_world) teams were tasked with creating a video to demonstrate their ability to setup, provision and run the VRX virtual environment.  This first step, "Hello World", showed that teams are well on their way to being able to submit full solutions for the next step, [Phase 2: Dress Rehearsal](https://github.com/osrf/vrx/wiki/vrx_2022-phase2_dress_rehearsal).
 
-Below are links to the 22 videos submitted by student and faculty teams around the world.  
- We laughed, we cried, it was better than Cats.
+Below are links to the 21 videos submitted by student and faculty teams around the world.  
 
 Affiliation | Team  | Video URL
 ------------- | ------------- | ------------- 

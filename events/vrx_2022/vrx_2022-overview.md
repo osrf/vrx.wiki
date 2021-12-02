@@ -11,6 +11,8 @@ Competitors must develop and submit solutions to each of the three phases of the
 ### [Phase 1: Hello World](https://github.com/osrf/vrx/wiki/vrx_2022-phase1_hello_world)
 The first VRX milestone. Teams submit a video demonstrating they are able to run the simulation environment.
 
+* [Results](https://github.com/osrf/vrx/wiki/VRX-2022-results#phase-1-hello-world)
+
 ### [Phase 2: Dress Rehearsal](https://github.com/osrf/vrx/wiki/vrx_2022-phase2_dress_rehearsal) 
 A test run of the competition. Teams submit preliminary solutions and get to see how they currently rank against all other competitors. 
 

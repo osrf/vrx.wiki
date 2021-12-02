@@ -22,6 +22,7 @@ Affiliation | Team  | Video URL
  Macquarie University | MacU | https://youtu.be/IVFgekD5cFE
  Nanyang Technological University | SINGABOAT-VRX | https://youtu.be/jI0Y9ovG-Dg
  Northwestern Polytechnical University | NWPU-IntelliSense-Lab | https://www.youtube.com/watch?v=ak87VQoNE5A
+ Purdue University | PACE | https://www.youtube.com/watch?v=I5qazKjz0N0
  Robotics and Circuits | Robotics and Circuits | https://youtu.be/cZdb9_lSOd4
  Team_Inspiration | Team_Inspiration | https://youtu.be/zozgI_AveJ0
  Thapar Institute of Engineering and Technology | TurboSailers | https://www.youtube.com/watch?v=PwNhPieCEXs

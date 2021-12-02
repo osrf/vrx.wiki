@@ -1,5 +1,3 @@
-[TOC]
-
 # VRX 2022 Results #
 
 ## Phase 1: Hello World ##

@@ -30,6 +30,7 @@ Affiliation | Team  | Video URL
  Team_Inspiration | Team_Inspiration | https://youtu.be/zozgI_AveJ0
  Thapar Institute of Engineering and Technology | TurboSailers | https://www.youtube.com/watch?v=PwNhPieCEXs
  The University of Sydney | USYD_RobotX | https://www.youtube.com/watch?v=d-cum8KPat8
+ University of Florida Machine Intelligence Lab | NaviGator | https://youtu.be/zxqMEqHtoY0
  University of the West Indies | hyperion | https://www.youtube.com/watch?v=EYSRZwoDD7w
  Washington State University | wazzu-worms | https://youtu.be/dHJjAwlHB-8
  Yogyakarta State University | Cepheus | https://youtu.be/kLIsOhiOWaA

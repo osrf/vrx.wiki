@@ -26,6 +26,7 @@ Affiliation | Team  | Video URL
  Northwestern Polytechnical University | NWPU-IntelliSense-Lab | https://www.youtube.com/watch?v=ak87VQoNE5A
  Purdue University | PACE | https://www.youtube.com/watch?v=I5qazKjz0N0
  Robotics and Circuits | Robotics and Circuits | https://youtu.be/cZdb9_lSOd4
+ SENAI CIMATEC and Universidade Federal da Bahia | Soteroboat | https://youtu.be/N3yYTLvEvsE
  Team_Inspiration | Team_Inspiration | https://youtu.be/zozgI_AveJ0
  Thapar Institute of Engineering and Technology | TurboSailers | https://www.youtube.com/watch?v=PwNhPieCEXs
  The University of Sydney | USYD_RobotX | https://www.youtube.com/watch?v=d-cum8KPat8

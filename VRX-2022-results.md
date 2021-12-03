@@ -9,9 +9,11 @@ Below are links to the videos submitted by student and faculty teams around the 
 Affiliation | Team  | Video URL
 ------------- | ------------- | ------------- 
  Ant61 | ANT61 | https://www.youtube.com/watch?v=5kKvwAZ0WQY
+ AUV Society IIITDM | Scorpion | https://youtu.be/_sEbUTe7m_8
  Brigham Young University Capstone | byu_vrx| https://youtu.be/5sok6SCO8lE
  Chongqing University | yapyap | https://youtu.be/x38p77EWxzE
  City University of Hong King | CityU Underwater Robotics | https://streamable.com/wqxwr9
+ Embry-Riddle Aeronautical University | Team_Minion | https://www.youtube.com/watch?v=RksXKSzMQ8I
  Flinders University | australis2 | https://vimeo.com/652341686
  Georgia Institute of Technology | GTMRG | https://www.youtube.com/watch?v=xDMevGKGKLg
  Indian Institute of Technology Madras | AMV_IITM | https://www.youtube.com/watch?v=dt3fHW4m3t0

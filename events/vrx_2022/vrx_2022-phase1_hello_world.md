@@ -25,15 +25,14 @@ We expect to receive a single file from each competitor:
 
 
 ## Important dates
-
-| Date                          | Description                            |
-|-------------------------------|----------------------------------------|
-| 2021, December 1, 23:59 PST   | Deadline for submitting your video     |
-| 2021, December 2, 23:59 PST   | Deadline for submitting a correction   |
-| 2021, December 8              | Results published                      |
+**Note**: _The phase 1 deadline has been extended one week._ See the updated table below.
+| Date                           | Description                            |
+|--------------------------------|----------------------------------------|
+| 2021, December 8, 23:59 PST    | Deadline for submitting your video     |
+| 2021, December 9, 23:59 PST    | Deadline for submitting a correction   |
+| 2021, December 10              | Results published                      |
 
 Note on submitting a correction: We allocate an extra day in the schedule for fixing any problems related with the content of `video_link.txt` (e.g.: A typo writing the URL of the video). Teams are not allowed to modify the video after the initial video submission deadline.
-
 
 ## Prizes
 

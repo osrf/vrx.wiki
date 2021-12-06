@@ -10,7 +10,7 @@ In addition, this script also makes sure that the requested thruster and compone
 * First be sure your VRX workspace is built and sourced. Then launch the example world:
 
     ```
-       $ roslaunch vrx_gazebo sydneyregatta.launch
+    roslaunch vrx_gazebo sydneyregatta.launch
     ```
 
 * Look at the WAM-V in the Sydney Regatta Centre. It currently has the default thruster configuration and component configuration for `sydneyregatta.launch` (as of July 15, 2021, the default configuration is the [H thruster configuration](https://github.com/osrf/vrx/wiki/tutorials-PropulsionConfiguration) and no components). In Gazebo, click View => Transparent to see the thrusters.
@@ -21,13 +21,13 @@ In addition, this script also makes sure that the requested thruster and compone
 * Make a directory for your custom WAM-V, eg:
 
     ```
-       $ mkdir ~/my_wamv
+    mkdir ~/my_wamv
     ```
 
 * Scroll down this tutorial and copy the contents of **Example Compliant Yaml Thruster Configuration File 1**. Next, paste those contents into a new file.
 
     ```
-       $ gedit ~/my_wamv/thruster_config.yaml
+    gedit ~/my_wamv/thruster_config.yaml
     ```
 
     Later, we will edit this file to customize your WAM-V.
@@ -35,7 +35,7 @@ In addition, this script also makes sure that the requested thruster and compone
 * Scroll down this tutorial and copy the contents of **Example Compliant Yaml Component Configuration File 1**. Next, paste those contents into a new file.
 
     ```
-       $ gedit ~/my_wamv/component_config.yaml
+    gedit ~/my_wamv/component_config.yaml
     ```
 
     Later, we will edit this file to customize your WAM-V.
@@ -43,7 +43,7 @@ In addition, this script also makes sure that the requested thruster and compone
 * Run the script to generate your WAM-V's URDF with these newly specified thrusters and components. Note: on most systems, `$HOME` is `/home/<username>`. If this is not the case, you can change all uses of `$HOME` to `/home/<username>`.
 
     ```
-       $ roslaunch vrx_gazebo generate_wamv.launch thruster_yaml:=$HOME/my_wamv/thruster_config.yaml  component_yaml:=$HOME/my_wamv/component_config.yaml wamv_target:=$HOME/my_wamv/my_wamv.urdf
+    roslaunch vrx_gazebo generate_wamv.launch thruster_yaml:=$HOME/my_wamv/thruster_config.yaml  component_yaml:=$HOME/my_wamv/component_config.yaml wamv_target:=$HOME/my_wamv/my_wamv.urdf
     ```
 
     Parameters Explained:

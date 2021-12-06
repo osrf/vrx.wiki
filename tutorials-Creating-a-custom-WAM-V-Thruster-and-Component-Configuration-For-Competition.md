@@ -76,7 +76,7 @@ Initiating shutdown!
 * Launch the example world with your WAM-V:
 
     ```
-       $ roslaunch vrx_gazebo sydneyregatta.launch urdf:=$HOME/my_wamv/my_wamv.urdf
+    roslaunch vrx_gazebo sydneyregatta.launch urdf:=$HOME/my_wamv/my_wamv.urdf
     ```
 
 * Look at the WAM-V in the Sydney Regatta Centre. It should have your thruster and component configurations. If everything went correctly and you used the example thruster and component configuration yaml files below, you should see the desired components and you can click View => Transparent to see the desired thrusters.
@@ -89,7 +89,7 @@ Initiating shutdown!
 * Observe the ros topics being published and confirm they are the topics you want:
 
     ```
-       $ rostopic list
+    rostopic list
     ```
 
 *  Close gazebo

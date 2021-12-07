@@ -2,7 +2,7 @@
 * RoboNation [VRX Main Page](https://robotx.org/programs/vrx-competition-2022/): Includes overview of the VRX project, registration information, dates, etc.
 * [Virtual RobotX (VRX) Competition 2022: Introduction](https://robonation.org/app/uploads/sites/2/2021/06/Introduction-Document-Virtual-RobotX-2022.pdf)
 * [VRX 2022 Competition and Task Descriptions Version 1.0](https://robonation.org/app/uploads/sites/2/2021/09/VirtualRobotX2022_Task-Descriptions_v1.0.pdf)
-* [VRX 2022 Competition Technical Guide Version 1.0](https://robonation.org/app/uploads/sites/2/2021/09/VirtualRobotX2022_Technical-Guide_v1.1.pdf)
+* [VRX 2022 Competition Technical Guide Version 1.1](https://robonation.org/app/uploads/sites/2/2021/09/VirtualRobotX2022_Technical-Guide_v1.1.pdf)
 
 ## VRX Simulation Platform Information
 1. [System Requirements](https://github.com/osrf/vrx/wiki/system_requirements)

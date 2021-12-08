@@ -15,6 +15,7 @@ Affiliation | Team  | Video URL
  City University of Hong King | CityU Underwater Robotics | https://streamable.com/wqxwr9
  Embry-Riddle Aeronautical University | Team_Minion | https://www.youtube.com/watch?v=RksXKSzMQ8I
  Flinders University | australis2 | https://vimeo.com/652341686
+ Florida Atlantic University | Owltonomous | https://youtu.be/PzKyxCqtiK0
  Georgia Institute of Technology | GTMRG | https://www.youtube.com/watch?v=xDMevGKGKLg
  Indian Institute of Technology Madras | AMV_IITM | https://www.youtube.com/watch?v=dt3fHW4m3t0
  Institut Teknologi Sepuluh Nopember | BARUNASTRA-ITS | https://www.youtube.com/watch?v=Jet9Lm6OIPk

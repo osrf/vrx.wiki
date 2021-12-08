@@ -23,6 +23,7 @@ Affiliation | Team  | Video URL
  Lake Superior State Univerisity| AMORE_LSSU_UniBz | https://youtu.be/hF0alNKbJVY 
  Macquarie University | MacU | https://youtu.be/IVFgekD5cFE
  Nanyang Technological University | SINGABOAT-VRX | https://youtu.be/jI0Y9ovG-Dg
+ National University of Singapore | Team_Bumblebee | https://www.youtube.com/watch?v=6ZE5DvcmBfg
  Northwestern Polytechnical University | NWPU-IntelliSense-Lab | https://www.youtube.com/watch?v=ak87VQoNE5A
  Purdue University | PACE | https://www.youtube.com/watch?v=I5qazKjz0N0
  Robotics and Circuits | Robotics and Circuits | https://youtu.be/cZdb9_lSOd4
@@ -30,6 +31,7 @@ Affiliation | Team  | Video URL
  Team_Inspiration | Team_Inspiration | https://youtu.be/zozgI_AveJ0
  Thapar Institute of Engineering and Technology | TurboSailers | https://www.youtube.com/watch?v=PwNhPieCEXs
  The University of Sydney | USYD_RobotX | https://www.youtube.com/watch?v=d-cum8KPat8
+ University Of Electronic Science And Technology Of China | USV_106 | https://s21.aconvert.com/convert/p3r68-cdx67/bprxm-ynrx1.mp4
  University of Florida Machine Intelligence Lab | NaviGator | https://youtu.be/zxqMEqHtoY0
  University of the West Indies | hyperion | https://www.youtube.com/watch?v=EYSRZwoDD7w
  Washington State University | wazzu-worms | https://youtu.be/dHJjAwlHB-8

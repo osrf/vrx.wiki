@@ -1,6 +1,5 @@
 # Phase 2 - Dress Rehearsal
 
-
 For the 2022 Phase 2 - Dress Rehearsal, teams will submit their system so that it can be run against previously-unseen scenarios.
 Teams have already been exposed to all of the tasks that will be present in the Dress Rehearsal scenarios.
 A single system must be designed to solve any of the VRX 2022 tasks.
@@ -24,20 +23,20 @@ Some features of docker require extra command line arguments. If your team would
 We do not expect many teams to want or need the flexibility to add additional command line arguments, but in cases where it can allow teams to innovate without giving them an unfair competitive advantage, we want to work to make that happen.
 
 ## Submission process
-To submit an entry, you must:
+To submit an entry, you must do the following:
+* Create a solution to one or more tasks.
+* Create a Docker image containing your solution upload it to Docker Hub. (Follow [this tutorial](https://github.com/osrf/vrx/wiki/tutorials-Creating%20a%20Dockerhub%20image%20for%20submission) for guidance on how to do this.)
 * Express your solution using the files and formats described under the submission content section (below);
 * Follow the instructions in the [submission process tutorial](https://github.com/osrf/vrx/wiki/submission_process) to submit these files.
 
-### Submission content
+### Submission format
 We expect to receive three files from each competitor prior to this event: 
 
 * `dockerhub_image.txt`: Contains the name of the image to be pulled from DockerHub. 
 * `thruster_config.yaml`: Defines the WAM-V thruster configuration.
 * `component_config.yaml`: Defines the WAM-V component configuration.
 
-### Important Notes: 
-* **If you're using a private DockerHub repository, please grant access to the `virtualrobotx` DockerHub user.** Otherwise we will not be able to evaluate your submission.
-* Follow [this tutorial](https://github.com/osrf/vrx/wiki/tutorials-Creating%20a%20Dockerhub%20image%20for%20submission) for instructions about how to create your own Docker image.
+**Important**: If you're using a private DockerHub repository, please grant access to the `virtualrobotx` DockerHub user.** Otherwise we will not be able to evaluate your submission.
 
 ### Submission testing
 

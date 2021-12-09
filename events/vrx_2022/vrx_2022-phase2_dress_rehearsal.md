@@ -36,7 +36,7 @@ We expect to receive three files from each competitor prior to this event:
 * `thruster_config.yaml`: Defines the WAM-V thruster configuration.
 * `component_config.yaml`: Defines the WAM-V component configuration.
 
-**Important**: If you're using a private DockerHub repository, please grant access to the `virtualrobotx` DockerHub user.** Otherwise we will not be able to evaluate your submission.
+**Important**: If you're using a private DockerHub repository, please grant access to the `virtualrobotx` DockerHub user. Otherwise we will not be able to evaluate your submission.
 
 ### Submission testing
 
@@ -59,7 +59,7 @@ Once those two requirements are met, the pull request will be merged and your su
 | 2022, March 16, 23:59 PDT     | Deadline for submitting a correction   |
 | 2022, March 22                | Results published                      |
 
-Note on submitting a correction: We allocate an extra day in the schedule for fixing any problems related with the content of the submission files (e.g.: A noncompliant component or thruster configuration, a typo pointing to the DockerHub image, a problem with DockerHub permissions not letting Open Robotics to download your solution image). Teams are not allowed to modify the DockerHub image after the deadline for submitting a solution.
+**Note on submitting a correction**: We allocate an extra day in the schedule for fixing any problems related with the content of the submission files (e.g.: A noncompliant component or thruster configuration, a typo pointing to the DockerHub image, a problem with DockerHub permissions not letting Open Robotics to download your solution image). Teams are not allowed to modify the DockerHub image after the deadline for submitting a solution.
 
 
 ## Scoring and Results

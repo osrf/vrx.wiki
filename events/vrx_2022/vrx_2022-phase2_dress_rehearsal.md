@@ -26,7 +26,7 @@ We do not expect many teams to want or need the flexibility to add additional co
 To submit an entry, you must do the following:
 * Create a solution to one or more tasks.
 * Create a Docker image containing your solution upload it to Docker Hub. (Follow [this tutorial](https://github.com/osrf/vrx/wiki/tutorials-Creating%20a%20Dockerhub%20image%20for%20submission) for guidance on how to do this.)
-* Express your solution using the files and formats described under the submission content section (below);
+* Create the required files described in the submission format section (below);
 * Follow the instructions in the [submission process tutorial](https://github.com/osrf/vrx/wiki/submission_process) to submit these files.
 
 ### Submission format
@@ -43,6 +43,7 @@ We expect to receive three files from each competitor prior to this event:
 Before submitting your pull request we recommend that you validate your submission and evaluate it to verify that it works as expected. See the following tutorials for a walk through of this process:
 * [How to validate your submission](https://github.com/osrf/vrx/wiki/vrx_2022-validation).
 * [How to run a trial and score yourself](https://github.com/osrf/vrx/wiki/vrx_2022-testing).
+
 Once you submit the pull request, the VRX technical team will do two things before merging (accepting) the submission:
 
 1. Check that the WAM-V thruster and component configuration complies with the configuration constraints described in the VRX Technical Guide

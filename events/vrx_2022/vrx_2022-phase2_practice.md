@@ -33,8 +33,9 @@ roslaunch vrx_gazebo vrx.launch verbose:=true \
 ```
 where you will want to change the value of the `WORLD` variable to match each of the worlds you want to run.  Also, note that the world files (e.g., stationkeeping0.world) are in the VRX workspace.  In the example above, the workspace is `${HOME}/vrx_ws`.  Yours might be different, e.g., `${HOME}/catkin_ws`, in which case you will need to make that change.
 
+## Practice World Details
+### [Task 1: Stationkeeping Practice Worlds]()
 
-## Task 1: Stationkeeping ##
 The three example worlds provided for the Stationkeeping task are as follows:
 
 * `stationkeeping0.world`: Easy environment.

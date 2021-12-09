@@ -15,7 +15,7 @@ The VRX Tasks will be be the same as provided in the VRX task description docume
 
 To ensure that your system can adapt to previously-unseen scenarios, teams should test their system at least against all released sample tasks.
 
-To help you prepare, we will provide updated testing examples for VRX 2022. These will be released in September 2021. In the meantime, you may find it helpful to look at [Phase 2 Task Testing](https://github.com/osrf/vrx/wiki/vrx_2019-phase2_testing) from VRX 2019, which includes example worlds for some of the tasks previously used in VRX 2019. These example worlds are representative of the task configurations and environmental conditions specified in the task documentation.
+To help you prepare, we will provide updated testing examples for VRX 2022. These will be released in September 2021. In the meantime, you may find it helpful to look at [Phase 2 Task Practice](https://github.com/osrf/vrx/wiki/vrx_2019-phase2_practice) from VRX 2019, which includes example worlds for some of the tasks previously used in VRX 2019. These example worlds are representative of the task configurations and environmental conditions specified in the task documentation.
 
 For the evaluation of your Phase 3 submissions, the solutions will be run through new configurations that are not released prior to the Phase 3 deadline, to exercise the solutions ability to deal with new configurations and conditions.
 

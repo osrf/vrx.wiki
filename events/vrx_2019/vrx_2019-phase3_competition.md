@@ -15,7 +15,7 @@ The VRX Tasks will be be the same as provided in the [VRX task description docum
 
 To ensure that your system can adapt to previously-unseen scenarios, teams should test their system at least against all released sample tasks.
 
-To help you prepare, we've provided [Phase 2 Task Testing](https://github.com/osrf/vrx/wiki/vrx_2019-phase2_testing) which includes thirty-six example worlds for local testing to prepare for VRX 2019, Phase 2 and Phase 3. These example worlds are representative of the task configurations and environmental conditions specified in the task documentation.
+To help you prepare, we've provided [Phase 2 Task Practice](https://github.com/osrf/vrx/wiki/vrx_2019-phase2_practice) which includes thirty-six example worlds for local testing to prepare for VRX 2019, Phase 2 and Phase 3. These example worlds are representative of the task configurations and environmental conditions specified in the task documentation.
 
 For the evaluation of your Phase 3 submissions, the solutions will be run through new configurations that are not released prior to the Phase 3 deadline, to exercise the solutions ability to deal with new configurations and conditions.
 

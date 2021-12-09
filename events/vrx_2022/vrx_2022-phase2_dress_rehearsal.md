@@ -24,24 +24,26 @@ Some features of docker require extra command line arguments. If your team would
 We do not expect many teams to want or need the flexibility to add additional command line arguments, but in cases where it can allow teams to innovate without giving them an unfair competitive advantage, we want to work to make that happen.
 
 ## Submission process
+To submit an entry, you must:
+* Express your solution using the files and formats described under the submission content section (below);
+* Follow the instructions in the [submission process tutorial](https://github.com/osrf/vrx/wiki/submission_process) to submit these files.
 
+### Submission content
 We expect to receive three files from each competitor prior to this event: 
 
 * `dockerhub_image.txt`: Contains the name of the image to be pulled from DockerHub. 
 * `thruster_config.yaml`: Defines the WAM-V thruster configuration.
 * `component_config.yaml`: Defines the WAM-V component configuration.
 
+### Important Notes: 
+* **If you're using a private DockerHub repository, please grant access to the `virtualrobotx` DockerHub user.** Otherwise we will not be able to evaluate your submission.
+* Follow [this tutorial](https://github.com/osrf/vrx/wiki/tutorials-Creating%20a%20Dockerhub%20image%20for%20submission) for instructions about how to create your own Docker image.
+
 ### Submission testing
 
 Before submitting your pull request we recommend that you validate your submission and evaluate it to verify that it works as expected. See the following tutorials for a walk through of this process:
 * [How to validate your submission](https://github.com/osrf/vrx/wiki/vrx_2022-validation).
 * [How to run a trial and score yourself](https://github.com/osrf/vrx/wiki/vrx_2022-testing).
-
-### Submission process notes
-* **If you're using a private DockerHub repository, please grant access to the `virtualrobotx` DockerHub user, which will be used by the organization to access your solution.** 
-* Follow [this tutorial](https://github.com/osrf/vrx/wiki/tutorials-Creating%20a%20Dockerhub%20image%20for%20submission) for instructions about how to create your own Docker image.
-* See the [submission process section](https://github.com/osrf/vrx/wiki/submission_process) in the wiki for instructions about how to submit these files.
-
 Once you submit the pull request, the VRX technical team will do two things before merging (accepting) the submission:
 
 1. Check that the WAM-V thruster and component configuration complies with the configuration constraints described in the VRX Technical Guide
@@ -62,6 +64,6 @@ Note on submitting a correction: We allocate an extra day in the schedule for fi
 
 ## Scoring and Results
 
-From the VRX Competition and Task Descriptions, “To be eligible for Phase 3, teams must submit their solution for automatic evaluation as described in the VRX Technical Guide”. So as long as a team provides the three files, they will move on to Phase 3.
+From the VRX Competition and Task Descriptions, "To be eligible for Phase 3, teams must submit their solution for automatic evaluation as described in the VRX Technical Guide." All teams that provide the three files will move on to Phase 3.
 
-The submissions will be scored by the technical team and the scores will be made available to the teams, but the dress rehearsal score is not counted toward the final score - it is only for helping the teams get ready for the final.
+The submissions will be scored by the technical team and the scores will be made available to the teams, but the dress rehearsal score is not counted toward the final score. It is only for helping the teams get ready for the final.

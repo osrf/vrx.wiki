@@ -17,6 +17,7 @@ Affiliation | Team  | Video URL
  Flinders University | australis2 | https://vimeo.com/652341686
  Florida Atlantic University | Owltonomous | https://youtu.be/PzKyxCqtiK0
  Georgia Institute of Technology | GTMRG | https://www.youtube.com/watch?v=xDMevGKGKLg
+ Guyane Universite | KIUTEAM | https://www.youtube.com/watch?v=RHCPoLbjx3Y
  Indian Institute of Technology Madras | AMV_IITM | https://www.youtube.com/watch?v=dt3fHW4m3t0
  Institut Teknologi Sepuluh Nopember | BARUNASTRA-ITS | https://www.youtube.com/watch?v=Jet9Lm6OIPk
  Istanbul Medeniyet University | team-imu-vrx | https://www.youtube.com/watch?v=Fc8njxZzgFI

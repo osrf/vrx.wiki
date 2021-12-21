@@ -47,14 +47,14 @@ header:
   frame_id: ''
 pose: 
   position: 
-    latitude: 21.31085
-    longitude: -157.8886
+    latitude: -33.72267
+    longitude: 150.67406
     altitude: 0.0
   orientation: 
     x: 0.0
     y: 0.0
-    z: 0.501213004674
-    w: 0.865323941623
+    z: 0.841470004674
+    w: 0.540303941623
 ---
 ```
 

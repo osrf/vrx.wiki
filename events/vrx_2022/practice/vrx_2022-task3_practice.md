@@ -1,7 +1,4 @@
-# Task 3: Perception Practice Worlds
-**Under construction**: This tutorial is in the process of being updated for VRX 2022. For the VRX 2019 tutorial, see [Phase 2 Task Practice 2019](https://github.com/osrf/vrx/wiki/vrx_2019-phase2_practice)
-
-## Task 3: Perception ##
+## Task 3: Perception Practice Worlds ##
 The three example worlds provided for the Perception task are as follows:
 
 * `perception0.world`: Easy environment.

@@ -1,7 +1,4 @@
-# Task 1: Scan and Dock and Deliver Practice Worlds
-**Under construction**: This tutorial is in the process of being updated for VRX 2022. For the VRX 2019 tutorial, see [Phase 2 Task Practice 2019](https://github.com/osrf/vrx/wiki/vrx_2019-phase2_practice)
-
-# Task 6: Scan-and-Dock
+# Task 6: Scan, Dock and Deliver Practice Worlds
 
 The three example trials for this task have the same environmental and dock layout of Task 5: Dock, described above.  In each example world a RoboX Light Buoy is added and the system must find the light buoy, read the code, and infer the correct dock from the light sequence.  
 

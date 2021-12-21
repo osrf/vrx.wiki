@@ -1,4 +1,4 @@
-# Task 6: Scan, Dock and Deliver Practice Worlds
+# Task 6: Scan, Dock, and Deliver Practice Worlds
 
 The three example trials for this task have the same environmental and dock layout of Task 5: Dock, described above.  In each example world a RoboX Light Buoy is added and the system must find the light buoy, read the code, and infer the correct dock from the light sequence.  
 

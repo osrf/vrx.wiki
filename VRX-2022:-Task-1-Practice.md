@@ -87,12 +87,12 @@ Note: As discussed in the current VRX Competition and Task Descriptions document
 
 ### stationkeeping0.world ###
 
-![sk0.png](images/2774369190-sk0.png)
+![sk0.png](images/2022_practice_world_stationkeeping0.png)
 
 ### stationkeeping1.world ###
 
-![SK1.png](images/70001950-SK1.png)
+![SK1.png](images/2022_practice_world_stationkeeping1.png)
 
 ### stationkeeping2.world ###
 
-![sk2.png](images/1018026200-sk2.png)
+![sk2.png](images/2022_practice_world_stationkeeping2.png)

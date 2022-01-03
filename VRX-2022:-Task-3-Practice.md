@@ -11,16 +11,16 @@ See below for screenshots showing the objects spawn in each trial.
 
 In this world, there is up to one object per trial.
 
-![perception_0.png](images/851874491-perception_0.png)
+![perception_0.png](images/2022_practice_world_perception_0.png)
 
 ### perception1.world ###
 
 In this world, there is up to two objects per trial and even repeated models.
 
-![perception_1.png](images/3018688757-perception_1.png)
+![perception_1.png](images/2022_practice_world_perception_1.png)
 
 ### perception2.world ###
 
 In this world, there is up to six objects per trial, partial occlusions and objects at long distance.
 
-![perception_2.png](images/1612892141-perception_2.png)
+![perception_2.png](images/2022_practice_world_perception_2.png)

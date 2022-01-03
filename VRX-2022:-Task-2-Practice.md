@@ -32,16 +32,16 @@ Note: As discussed in the current VRX Competition and Task Descriptions document
 
 Easy environment. Three waypoints, relatively close together.
 
-![wayfinding0.png](images/1116678533-wayfinding0.png)
+![wayfinding0.png](images/2022_practice_world_wayfinding_0.png)
 
 ### wayfinding1.world ###
 
 Medium difficulty environment. Four waypoints, more widely dispersed.
 
-![wayfinding1.png](images/33173320-wayfinding1.png)
+![wayfinding1.png](images/2022_practice_world_wayfinding_1.png)
 
 ### wayfinding2.world ###
 
 Hard difficulty environment.  Five waypoints in a more challenging arrangement.
 
-![wayfinding2.png](images/1278469224-wayfinding2.png)
+![wayfinding2.png](images/2022_practice_world_wayfinding_2.png)

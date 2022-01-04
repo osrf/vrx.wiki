@@ -1,4 +1,4 @@
-## Task 3: Perception Practice Worlds ##
+# Task 3: Perception Practice Worlds #
 The three example worlds provided for the Perception task are as follows:
 
 * `perception0.world`: Easy environment.

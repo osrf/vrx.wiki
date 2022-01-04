@@ -1,7 +1,5 @@
 # Task 2: Wayfinding Practice Worlds
-**Under construction**: This tutorial is in the process of being updated for VRX 2022. For the VRX 2019 tutorial, see [Phase 2 Task Practice 2019](https://github.com/osrf/vrx/wiki/vrx_2019-phase2_practice)
 
-## Task 2: Wayfinding ##
 The three example worlds provided for the Wayfinding task are as follows:
 
 * `wayfinding0.world`: Easy environment. Three waypoints, relatively close together.

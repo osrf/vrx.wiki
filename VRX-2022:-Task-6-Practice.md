@@ -33,3 +33,6 @@ rosservice call /vrx/scan_dock/color_sequence "red" "green" "blue"
 [Msg] Adding <10> points for correct reporting of color sequence
 ```
 3. The score will be incremented, which you can see with ` rostopic echo /vrx/task/info`
+
+The [VRX Tasks: Examples](https://github.com/osrf/vrx/wiki/vrx_2019-task_tutorials#markdown-header-5-and-6-dock-and-scan-and-dock) wiki provides general notes on the API and [Docking Details](https://github.com/osrf/vrx/wiki/tutorials-docking_details) wiki describes the how successful docking is determined and how the docking state is provided to stdout.
+

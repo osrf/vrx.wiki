@@ -10,12 +10,12 @@ See below for screenshots showing the placement of the wildlife in each example 
 
 ### wildlife0.world ###
 A bright, easy environment with large separation between wildlife.
-![nav_0.png](images/3581781577-nav_0.png)
+![nav_0.png](images/2022_practice_world_wildlife_0.png)
 
 ### wildlife1.world ###
 The environment is a medium difficulty, with less separation between wildlife.
-![nav_1.png](images/2459925737-nav_1.png)
+![nav_1.png](images/2022_practice_world_wildlife_1.png)
 
 ### wildlife2.world ###
 The most difficult enivornment of the three, with the least spacing between wildlife.
-![nav_2.png](images/3187437283-nav_2.png)
+![nav_2.png](images/2022_practice_world_wildlife_2.png)

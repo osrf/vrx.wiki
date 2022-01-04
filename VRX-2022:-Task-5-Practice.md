@@ -9,16 +9,16 @@ Three example worlds are supplied to represent three potential trials of the Doc
 
 Easy environment.
 
-![dock0.png](images/81999219-dock0.png)
+![dock0.png](images/2022_practice_world_gymkhana_0.png)
 
 ### gymkhana1.world ###
 
  Medium difficulty environment.
 
-![dock1.png](images/3348985337-dock1.png)
+![dock1.png](images/2022_practice_world_gymkhana_1.png)
 
 ### gymkhana2.world ###
 
 Hard difficulty environment.
 
-![dock2b.png](images/2950511854-dock2b.png)
+![dock2b.png](images/2022_practice_world_gymkhana_2.png)

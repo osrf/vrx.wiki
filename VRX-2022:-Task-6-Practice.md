@@ -8,15 +8,15 @@ The three example trials for this task have the same environmental and dock layo
 
 ### scan_and_dock0.world ###
 
-![scandock0.png](images/2522946443-scandock0.png)
+![scandock0.png](images/2022_practice_world_sdd_0.png)
 
 ### scan_and_dock1.world ###
 
-![scandock1.png](images/2101582440-scandock1.png)
+![scandock1.png](images/2022_practice_world_sdd_1.png)
 
 ### scan_and_dock2.world ###
 
-![scandock2b.png](images/1386018359-scandock2b.png)
+![scandock2b.png](images/2022_practice_world_sdd_2.png)
 
 ### Development and Debugging Recommendations ###
 

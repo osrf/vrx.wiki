@@ -6,7 +6,7 @@ The three example worlds provided for the Wayfinding task are as follows:
 * `wayfinding1.world`: Medium difficulty environment. Four waypoints, more widely dispersed.
 * `wayfinding2.world`: Hard difficulty environment.  Five waypoints in a more challenging arrangement.
 
-See below for screenshots showing the arrangement of waypoints in each example world.
+The tutorial for this task can be found [here](https://github.com/osrf/vrx/wiki/vrx_2022-wayfinding_task).
 
 <!-- ### Development and Debugging Tips ###
 

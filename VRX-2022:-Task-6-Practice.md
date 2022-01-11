@@ -10,15 +10,15 @@ For each world, the placard targets keep the same position relative to the rest 
 
 The tutorial for this task can be found [here](https://github.com/osrf/vrx/wiki/vrx_2022-scan_dock_deliver_task).
 
-### scan_and_dock0.world ###
+### scan_dock_deliver0.world ###
 
 ![scandock0.png](images/2022_practice_world_sdd_0.png)
 
-### scan_and_dock1.world ###
+### scan_dock_deliver1.world ###
 
 ![scandock1.png](images/2022_practice_world_sdd_1.png)
 
-### scan_and_dock2.world ###
+### scan_dock_deliver2.world ###
 
 ![scandock2b.png](images/2022_practice_world_sdd_2.png)
 

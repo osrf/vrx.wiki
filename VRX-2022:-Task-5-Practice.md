@@ -5,6 +5,8 @@ The three example worlds for the Navigation, Localization, and Avoidance task ar
 * `gymkhana1.world`: Medium difficulty environment.
 * `gymkhana2.world`: Hard difficulty environment.
 
+The tutorial for this task can be found [here](https://github.com/osrf/vrx/wiki/VRX-2022%3A-Task-5-Practice).
+
 ### gymkhana0.world ###
 
 Easy environment with three gates lined up. The obstacle field is relatively low density.

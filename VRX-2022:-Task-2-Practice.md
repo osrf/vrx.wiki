@@ -8,7 +8,7 @@ The three example worlds provided for the Wayfinding task are as follows:
 
 See below for screenshots showing the arrangement of waypoints in each example world.
 
-### Development and Debugging Tips ###
+<!-- ### Development and Debugging Tips ###
 
 The waypoints (goal poses) for each trial are available via ROS topic:
 ```
@@ -24,7 +24,7 @@ rostopic echo /vrx/wayfinding/mean_error
 Note: As discussed in the current VRX Competition and Task Descriptions document, the following ROS API topics are only available for development/debugging, they will not be available to the team's software during scored runs of the competition.
 
 * `/vrx/wayfinding/min_errors`
-* `/vrx/wayfinding/mean_error`
+* `/vrx/wayfinding/mean_error` -->
 
 ### wayfinding0.world ###
 

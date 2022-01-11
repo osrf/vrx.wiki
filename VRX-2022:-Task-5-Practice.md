@@ -1,5 +1,5 @@
 # Task 5: Navigation, Localization, and Avoidance Practice Worlds
-Three example worlds are supplied to represent three potential trials of the Dock task.
+Traverse a channel marked by pairs of colored buoys
 
 * `gymkhana0.world`: Easy environment.
 * `gymkhana1.world`: Medium difficulty environment.

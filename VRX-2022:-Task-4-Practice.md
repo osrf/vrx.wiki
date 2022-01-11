@@ -6,7 +6,7 @@ The three example worlds provided for the Wildlife task are as follows:
 * `wildlife1.world`: Medium difficulty environment.
 * `wildlife2.world`: Hard difficulty environment.
 
-See below for screenshots showing the placement of the wildlife in each example world.
+The tutorial for this task can be found [here](https://github.com/osrf/vrx/wiki/vrx_2022-wildlife_task).
 
 ### wildlife0.world ###
 A bright, easy environment with large separation between wildlife.

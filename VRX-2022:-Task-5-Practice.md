@@ -1,5 +1,5 @@
 # Task 5: Navigation, Localization, and Avoidance Practice Worlds
-Traverse a channel marked by pairs of colored buoys
+The three example worlds for the Navigation, Localization, and Avoidance task are as follows:
 
 * `gymkhana0.world`: Easy environment.
 * `gymkhana1.world`: Medium difficulty environment.

@@ -30,7 +30,6 @@ rosservice call /vrx/scan_dock_deliver/color_sequence "red" "green" "yellow"
 2. In the Gazebo terminal stdout will report some debugging information, e.g.,
 ```[ INFO] [1570143447.600037397, 12.694000000]: Color sequence submission received
 [ INFO] [1570143447.600102983, 12.694000000]: Received color sequence is correct.  Additional points will be scored.
-[Msg] Adding <10> points for correct reporting of color sequence
 ```
 3. The score will be incremented, which you can see with ` rostopic echo /vrx/task/info`
 

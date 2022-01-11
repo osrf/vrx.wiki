@@ -7,18 +7,18 @@ The three example worlds for the Navigation, Localization, and Avoidance task ar
 
 ### gymkhana0.world ###
 
-Easy environment.
+Easy environment with three gates lined up. The obstacle field is relatively low density.
 
 ![dock0.png](images/2022_practice_world_gymkhana_0.png)
 
 ### gymkhana1.world ###
 
- Medium difficulty environment.
+ Medium difficulty environment with four gates making up a curve. The obstacle field is a higher density than the previous world's.
 
 ![dock1.png](images/2022_practice_world_gymkhana_1.png)
 
 ### gymkhana2.world ###
 
-Hard difficulty environment.
+Hard difficulty environment with four gates offset relative to each other. This world has the highest density obstacle field.
 
 ![dock2b.png](images/2022_practice_world_gymkhana_2.png)

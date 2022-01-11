@@ -25,7 +25,7 @@ Difficult environment with the dock bays nearly perpendicular to the WAM-V initi
 
 ![scandock2b.png](images/2022_practice_world_sdd_2.png)
 
-<1-- ### Development and Debugging Recommendations ###
+<!-- ### Development and Debugging Recommendations ###
 
 Additional points are awarded when correctly reporting the color sequence through the ROS service API.  For example, for `scan_dock_deliver0.world` if you call the service with the correct color sequence:
 

@@ -21,7 +21,7 @@ Medium difficulty environment with the dock bay directions offset from the WAM-V
 ![scandock1.png](images/2022_practice_world_sdd_1.png)
 
 ### scan_dock_deliver2.world ###
-Difficult environment with the dock bays nearly perpendicular to the WAM-V initial heading. 
+Difficult environment requiring substantial WAM-V maneuvering to enter dock bays. 
 
 ![scandock2b.png](images/2022_practice_world_sdd_2.png)
 

@@ -5,7 +5,7 @@ The three example worlds provided for the Perception task are as follows:
 * `perception1.world`: Medium difficulty environment.
 * `perception2.world`: Hard difficulty environment.
 
-See below for screenshots showing the objects spawn in each trial.
+The tutorial for this task can be found [here](https://github.com/osrf/vrx/wiki/vrx_2022-perception_task).
 
 ### perception0.world ###
 

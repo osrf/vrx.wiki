@@ -2,7 +2,7 @@
 
 The three example trials for this task have the same environmental and dock layout of Task 5: Dock, described above.  In each example world a RoboX Light Buoy is added and the system must find the light buoy, read the code, and infer the correct dock from the light sequence.  
 
-* `scan_dock_deliver0.world`: Easy environment.  Correct bay is the red_rectangle (color sequence is "red" "green" "yellow") directly ahead of the WAM-V in its initial position.  Light buoy is immediately visible.  
+* `scan_dock_deliver0.world`: Easy environment.  Correct bay is the red_rectangle (color sequence is "red" "green" "yellow") directly ahead of the WAM-V in its initial position. 
 * `scan_dock_deliver1.world`: Medium difficulty environment.  Correct bay is the yellow_circle.
 * `scan_dock_deliver2.world`: Hard difficulty environment.   The correct bay is yellow_triangle.
 

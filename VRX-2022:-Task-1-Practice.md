@@ -1,4 +1,4 @@
-# Task 1: Stationkeeping Practice Worlds
+# Task 1: Station Keeping Practice Worlds
 
 The three example worlds provided for the Stationkeeping task are as follows:
 

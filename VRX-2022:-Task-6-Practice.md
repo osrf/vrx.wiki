@@ -20,10 +20,10 @@ In each example world a RoboX Light Buoy is added and the system must find the l
 
 ### Development and Debugging Recommendations ###
 
-Additional points are awarded when correctly reporting the color sequence through the ROS service API.  For example, for `scan_and_dock0.world` if you call the service with the correct color sequence:
+Additional points are awarded when correctly reporting the color sequence through the ROS service API.  For example, for `scan_dock_deliver0.world` if you call the service with the correct color sequence:
 
 ```
-rosservice call /vrx/scan_dock/color_sequence "red" "green" "blue"
+rosservice call /vrx/scan_dock_deliver/color_sequence "red" "green" "yellow"
 ```
 
 1. The service will return `success: True` - the service returns this as long as the color sequence is valid (has three items, etc.)  Even if the sequence is incorrect ,it will return `success: True`

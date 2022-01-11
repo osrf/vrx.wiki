@@ -8,7 +8,7 @@ The three example worlds provided for the Stationkeeping task are as follows:
 
 These three worlds all have goals set relatively close to the WAM-V starting position. Due to the nature of the task, they vary primarily in terms of environmental factors.
 
-The tutorial for this task can be found at the bottom of the [VRX Tasks: Examples](https://github.com/osrf/vrx/wiki/vrx_2022-task_tutorials) page.
+The tutorial for this task can be found [here](https://github.com/osrf/vrx/wiki/vrx_2022-station_keeping_task).
 
 <!-- ### Development and Debugging Tips ###
 

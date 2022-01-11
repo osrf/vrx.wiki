@@ -45,7 +45,7 @@ For more guidance and information, check out the [Driving tutorial](https://gith
 The following quick start instructions walk you through the initial process
 of launching your environment and subscribing to any available task-specific messages.
 
-### Task 1: [Station-Keeping](https://github.com/osrf/vrx/wiki/vrx_2022-station_keeping_task)
+### Task 1: [Station Keeping](https://github.com/osrf/vrx/wiki/vrx_2022-station_keeping_task)
 
 ### Task 2: [Wayfinding](https://github.com/osrf/vrx/wiki/vrx_2022-wayfinding_task)
 

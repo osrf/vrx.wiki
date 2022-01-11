@@ -8,7 +8,7 @@ The three example worlds provided for the Stationkeeping task are as follows:
 
 These three worlds all have goals set relatively close to the WAM-V starting position. Due to the nature of the task, they vary primarily in terms of environmental factors.
 
-### Development and Debugging Tips ###
+<!-- ### Development and Debugging Tips ###
 
 Details of the ROS interface are provided in the VRX competition documents available on the [Documentation Wiki](https://github.com/osrf/vrx/wiki/documentation).
 
@@ -83,7 +83,7 @@ rostopic echo /vrx/station_keeping/mean_pose_error
 Note: As discussed in the current VRX Competition and Task Descriptions document, the following ROS API topics are only available for development/debugging, they will not be available to the team's software during scored runs of the competition.
 
 * `/vrx/station_keeping/pose_error`
-* `/vrx/station_keeping/mean_pose_error`
+* `/vrx/station_keeping/mean_pose_error` -->
 
 ### stationkeeping0.world ###
 

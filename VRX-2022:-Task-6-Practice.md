@@ -11,18 +11,21 @@ For each world, the placard targets keep the same position relative to the rest 
 The tutorial for this task can be found [here](https://github.com/osrf/vrx/wiki/vrx_2022-scan_dock_deliver_task).
 
 ### scan_dock_deliver0.world ###
+Easy environment with the dock bays facing the WAM-V.
 
 ![scandock0.png](images/2022_practice_world_sdd_0.png)
 
 ### scan_dock_deliver1.world ###
+Medium difficulty environment with the dock bay directions offset from the WAM-V heading.
 
 ![scandock1.png](images/2022_practice_world_sdd_1.png)
 
 ### scan_dock_deliver2.world ###
+Difficult environment with the dock bays nearly perpendicular to the WAM-V initial heading. 
 
 ![scandock2b.png](images/2022_practice_world_sdd_2.png)
 
-### Development and Debugging Recommendations ###
+<1-- ### Development and Debugging Recommendations ###
 
 Additional points are awarded when correctly reporting the color sequence through the ROS service API.  For example, for `scan_dock_deliver0.world` if you call the service with the correct color sequence:
 
@@ -37,5 +40,5 @@ rosservice call /vrx/scan_dock_deliver/color_sequence "red" "green" "yellow"
 ```
 3. The score will be incremented, which you can see with ` rostopic echo /vrx/task/info`
 
-The [VRX Tasks: Examples](https://github.com/osrf/vrx/wiki/vrx_2022-scan_dock_deliver_task) wiki provides general notes on the API and [Docking Details](https://github.com/osrf/vrx/wiki/tutorials-docking_details) wiki describes the how successful docking is determined and how the docking state is provided to stdout.
+The [VRX Tasks: Examples](https://github.com/osrf/vrx/wiki/vrx_2022-scan_dock_deliver_task) wiki provides general notes on the API and [Docking Details](https://github.com/osrf/vrx/wiki/tutorials-docking_details) wiki describes the how successful docking is determined and how the docking state is provided to stdout. -->
 

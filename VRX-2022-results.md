@@ -36,6 +36,7 @@ Affiliation | Team  | Video URL
  University Of Electronic Science And Technology Of China | USV_106 | https://www.bilibili.com/video/BV1R34y1X7rg/
  University of Florida Machine Intelligence Lab | NaviGator | https://youtu.be/zxqMEqHtoY0
  University of Newcastle | NUMarine | https://www.dropbox.com/s/t1k2u2lxgtgylt4/NUMarine_VRX22_Phase1_Hello_World.mp4?dl=0
+ University of South Australia | RoboSeals | https://www.youtube.com/watch?v=W98AEd5X-LM
  University of the West Indies | hyperion | https://www.youtube.com/watch?v=EYSRZwoDD7w
  Washington State University | wazzu-worms | https://youtu.be/dHJjAwlHB-8
  Yogyakarta State University | Cepheus | https://youtu.be/kLIsOhiOWaA

@@ -6,6 +6,8 @@ In each example world a RoboX Light Buoy is added and the system must find the l
 * `scan_dock_deliver1.world`: Medium difficulty environment.  Correct bay is the yellow_circle.
 * `scan_dock_deliver2.world`: Hard difficulty environment.   The correct bay is yellow_triangle.
 
+For each world, the placard targets keep the same position relative to the rest of the dock.
+
 ### scan_and_dock0.world ###
 
 ![scandock0.png](images/2022_practice_world_sdd_0.png)

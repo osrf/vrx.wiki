@@ -8,6 +8,8 @@ In each example world a RoboX Light Buoy is added and the system must find the l
 
 For each world, the placard targets keep the same position relative to the rest of the dock.
 
+The tutorial for this task can be found [here](https://github.com/osrf/vrx/wiki/vrx_2022-scan_dock_deliver_task).
+
 ### scan_and_dock0.world ###
 
 ![scandock0.png](images/2022_practice_world_sdd_0.png)

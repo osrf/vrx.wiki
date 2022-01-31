@@ -24,7 +24,7 @@ using an Nvidia GPU.
 
 * From here, there are two main options to create your Docker image. The first option is simpler and more intuitive for first-time Docker users. The second option is cleaner and less prone to error, but is more advanced.
 
-## Option 1: Pull the ROS Melodic Docker image and manually run desired commands to setup the system
+## Option 1: Pull the ROS Noetic Docker image and manually run desired commands to setup the system
 
 * Run `docker run --name my_container -it ros:noetic-ros-base`. This will pull the `ros:noetic-ros-base` image from DockerHub and create a container of that image called `my_container. `-it` is added so that when this is complete, it starts an interactive Bash session for you to run commands. This may take a few minutes to run.
 

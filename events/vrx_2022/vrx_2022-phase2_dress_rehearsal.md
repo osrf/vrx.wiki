@@ -14,7 +14,7 @@ To ensure that your system can adapt to previously-unseen scenarios, teams shoul
 
 To help you prepare, we have provided the [Phase 2 Task Practice](https://github.com//osrf/vrx/wiki/vrx_2022-phase2_practice) tutorial, as well as eighteen [example worlds for practice](https://github.com/osrf/vrx/tree/master/vrx_gazebo/worlds/2022_practice). These example worlds are representative of the task configurations and environmental conditions specified in the task documentation.
 
-For the evaluation of your Phase 2 submissions, the solutions will be run through each of these example worlds, along with some new configurations that are not released prior to the Phase 2 deadline.  The objective of this approach is to allow teams to practice with some of the actual scenarios they will see in the Phase 2 competition, so that they can compare their local performance with the results from the phase.  We also introduce new, previously-unseen scenarios, to exercise the solutions' ability to deal with new configurations and conditions.
+For the evaluation of your Phase 2 submissions, the solutions will be run through a subset of these example worlds, along with some new configurations that are not released prior to the Phase 2 deadline.  The objective of this approach is to allow teams to practice with some of the actual scenarios they will see in the Phase 2 competition, so that they can compare their local performance with the results from the phase.  We also introduce new, previously-unseen scenarios, to exercise the solutions' ability to deal with new configurations and conditions.
 
 ### Docker Optional Arguments
 

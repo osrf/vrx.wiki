@@ -13,6 +13,9 @@ Additionally, Gazebo supports the use of real world latitude and longitude coord
 Gazebo follows the right-hand rule. The robot front facing surface is in the positive x direction, left facing being in the positive y direction, top facing being in the positive z direction and so forth.
 
 ![model_frame_sm](https://user-images.githubusercontent.com/1440739/156787618-3795012f-3a77-4048-8a16-94d6ba163f2b.jpg)
+
+The next diagram shows the transformation of the model when applying positive roll, pitch and yaw respectively.
+
 ![roll_pitch_yaw](https://user-images.githubusercontent.com/1440739/156788264-b98a5fda-5535-436b-91e7-9494a3148fbc.png)
 
 

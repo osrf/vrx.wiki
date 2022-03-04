@@ -18,4 +18,9 @@ The next diagram shows the transformation of the model when applying positive ro
 
 ![roll_pitch_yaw](https://user-images.githubusercontent.com/1440739/156788264-b98a5fda-5535-436b-91e7-9494a3148fbc.png)
 
+# Wind
 
+The wind plugin publishes the wind vector that is applied to calculate forces on the WAM-V, rather than a
+wind reading like you would get from a weather report. Thus, the direction value that is reported is where
+the wind is going to, rather than coming from, so the WAM-V will move in the direction of reported wind.
+The wind vector direction is expressed in the Gazebo world frame, and in degrees. So, for example, a wind direction of 360 (or 0) will push the WAM-V in the direction of the world frame x-axis, which is towards the east. A wind direction of 090 will push the WAM-V towards the north. The magnitude reported is in meters per second.

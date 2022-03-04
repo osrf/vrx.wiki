@@ -1,3 +1,5 @@
+This page captures some of the reference frames and conventions that we use in VRX.
+
 # World frame
 
 Gazebo's simulation is always performed in Cartesian coordinates (good old XYZ). You can visualize the Gazebo origin by selecting `View->Origin` in the GUI menu.

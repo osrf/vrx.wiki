@@ -8,6 +8,7 @@
 1. [System Requirements](https://github.com/osrf/vrx/wiki/system_requirements)
 2. [Gazebo Plugins](https://github.com/osrf/vrx/wiki/vrx_theory)
     * Description of environmental and model plugins used in VRX
+3. [VRX conventions](https://github.com/osrf/vrx/wiki/frame_conventions)
 
 ## How to cite VRX
 If you use the VRX simulation in your work, please cite our summary publication, [Toward Maritime Robotic Simulation in Gazebo](https://wiki.nps.edu/display/BB/Publications?preview=/1173263776/1173263778/PID6131719.pdf): 

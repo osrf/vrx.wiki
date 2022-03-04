@@ -17,6 +17,7 @@ Gazebo follows the right-hand rule. The robot front facing surface is in the pos
 The next diagram shows the transformation of the model when applying positive roll, pitch and yaw respectively.
 
 ![roll_pitch_yaw](https://user-images.githubusercontent.com/1440739/156788264-b98a5fda-5535-436b-91e7-9494a3148fbc.png)
+_Note: This image is courtesy of https://www.pix4d.com/_
 
 # Wind
 
@@ -24,3 +25,26 @@ The wind plugin publishes the wind vector that is applied to calculate forces on
 wind reading like you would get from a weather report. Thus, the direction value that is reported is where
 the wind is going to, rather than coming from, so the WAM-V will move in the direction of reported wind.
 The wind vector direction is expressed in the Gazebo world frame, and in degrees. So, for example, a wind direction of 360 (or 0) will push the WAM-V in the direction of the world frame x-axis, which is towards the east. A wind direction of 090 will push the WAM-V towards the north. The magnitude reported is in meters per second.
+
+# Acoustic pinger
+
+Bearings are reported in the WAM-V frame and coordinate system: the x-axis is towards the vehicle’s nose,
+the y-axis is towards the port side, and the z-axis points upwards. As an example, imagine that the acoustic pinger is located 25m right below the light buoy.
+
+![pinger](https://user-images.githubusercontent.com/1440739/156793656-d84c593a-194c-4e07-8928-d34f7d7f169d.jpg)
+
+The measurement from the WAM-V (with some noise) is:
+
+```
+header: 
+  seq: 21
+  stamp: 
+    secs: 22
+    nsecs: 249000000
+  frame_id: "wamv/pinger"
+range: 64.8294677734375
+bearing: 0.2934380769729614
+elevation: -0.4265419840812683
+```
+
+**Important**: It seems that we have a bug in the way we calculate the elevation angle as it should be positive in this example. We'll fix this issue **after** the 2022 VRX finals.

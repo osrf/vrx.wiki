@@ -69,6 +69,7 @@ Before submitting your pull request we recommend that you validate your submissi
 1. Open a pull request for `vrx-events` on this link: `https://github.com/<yourname>/vrx-events/pulls/new`
     * Make sure to select your branch on the left box and target your pull request against the `osrf/vrx-events` repository to the `master` branch.
     * Be sure to include the year, name of the event and your team name in the title. E.g.: 2022/rehearsal/team_osrf
+    * We're going to assume that your solution works for all the tasks. If that's not the case, please let us know in the description. For example: "This submission tackles tasks #1, #2 and #3 but it won't work for tasks #4, #5 or #6. This information is very useful for us because we'll run an initial evaluation of your submission before approving your pull request. If we observe that your WAM-V isn't moving, we'll reply in your pull request to confirm if that's expected or you have some issue in the Docker image unless you warned us before in the description.
     * Click on the `Create pull request` button and wait for your pull request to be approved and merged.
 
 ![vrx-events_pr_example.png](images/vrx-events_pr_example_2022.png)

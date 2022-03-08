@@ -1,4 +1,4 @@
-This page captures some of the reference frames and conventions that we use in VRX.  In general, VRX follows [REP 203: Standard Units of Measure and Coordinate Conventions](https://www.ros.org/reps/rep-0103.html).
+This page captures some of the reference frames and conventions that we use in VRX.  In general, VRX follows [REP 103: Standard Units of Measure and Coordinate Conventions](https://www.ros.org/reps/rep-0103.html).
 
 # World frame
 

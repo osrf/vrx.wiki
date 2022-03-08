@@ -2,8 +2,9 @@
 
 For each of the individual tasks in the 2022 VRX competition we provide examples of simulation worlds and Gazebo plugins to evaluate and score task performance.  General instructions pertaining to all tasks as well as instructions for running individual examples are given below.
 
-### Note
-Detailed descriptions of each task, its application interface (API) and scoring is included in the Task Descriptions and Technical Guide, available on the [VRX 2022 website](https://robotx.org/programs/vrx-competition-2022/).
+### Notes
+* Detailed descriptions of each task, its application interface (API) and scoring is included in the Task Descriptions and Technical Guide, available on the [VRX 2022 website](https://robotx.org/programs/vrx-competition-2022/).
+* For instructions on how to participate in each phase of the VRX 2022 competition, please see the [VRX 2022 Overview](https://github.com/osrf/vrx/wiki/vrx_2022-overview).
 
 ## General Instructions: ##
 

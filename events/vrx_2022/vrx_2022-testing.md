@@ -82,5 +82,5 @@ This step will test your submission on the task and trial specified above:
 
 1. See a replay of your system's performance on the task and verify that it behaved as you expected:
     ```bash
-    roslaunch vrx_gazebo playback.launch log_file:=`pwd`/generated/logs/$TEAM/$TASK/$TRIAL/gazebo-server/state.log
+    ./replay_trial.bash -n ghostship wayfinding 0
     ```

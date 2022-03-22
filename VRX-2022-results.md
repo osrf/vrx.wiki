@@ -12,26 +12,26 @@ The following table includes the overall ranking for each team. The "Total" is t
 
 Team                  |    Total   |  Ranking  |
 --------------------  | ---------  | --------  |
-wazzu_worms           |    77.5    |   12      |
-australis2            |    67.5    |   10      |
-SINGABOAT-VRX         |    60.5    |    9      |
 NaviGator             |    15      |    1      |
-GTMRG                 |    74.5    |   11      |
-Team_Bumblebee        |    53      |    5      |
-MacU                  |    79.5    |   14      |
-team-imu-vrx          |    60      |    8      |
-USYD_RobotX           |    54.5    |    7      |
-byuvrx                |    42      |    3      |
-amore_lssu_unibz      |    81.5    |   17      |
-team_AMV_IITM         |    47      |    4      |
-Robotics and Circuits |    85.5    |   20      |
-Owltonomous           |    80.5    |   16      |
-hyperion              |    54      |    6      |
-TeamInspiration       |    81.5    |   17      |
-ERAU-Minion           |    79.5    |   14      |
-TurboSailers          |    83.5    |   19      |
-ANT61                 |    78.5    |   13      |
 PACE                  |    41      |    2      |
+byuvrx                |    42      |    3      |
+team_AMV_IITM         |    47      |    4      |
+Team_Bumblebee        |    53      |    5      |
+hyperion              |    54      |    6      |
+USYD_RobotX           |    54.5    |    7      |
+team-imu-vrx          |    60      |    8      |
+SINGABOAT-VRX         |    60.5    |    9      |
+australis2            |    67.5    |   10      |
+GTMRG                 |    74.5    |   11      |
+wazzu_worms           |    77.5    |   12      |
+ANT61                 |    78.5    |   13      |
+ERAU-Minion           |    79.5    |   14      |
+MacU                  |    79.5    |   14      |
+Owltonomous           |    80.5    |   16      |
+amore_lssu_unibz      |    81.5    |   17      |
+TeamInspiration       |    81.5    |   17      |
+TurboSailers          |    83.5    |   19      |
+Robotics and Circuits |    85.5    |   20      |
 ITUASTEAM             |    89.5    |   21      |
 
 ### Ranking by task ###

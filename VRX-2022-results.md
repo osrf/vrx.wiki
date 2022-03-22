@@ -40,27 +40,27 @@ The following table includes the rank score for each of the six VRX tasks.
 
 Team                  | Station keeping | Wayfinding | Perception | Wildlife  | Gymkhana  | Scan, dock and deliver |
 --------------------  | ------------    |--------    | --------   | --------- | -------   | ------------------     |
-wazzu_worms           |     15          |   13       |   13.5     |    12.5   |  11.5     |          12            |
-australis2            |     10          |    8       |   13.5     |    12.5   |  11.5     |          12            |
-SINGABOAT-VRX         |      8          |    3       |   13.5     |    12.5   |  11.5     |          12            |
-NaviGator             |      6          |    2       |    4       |     1     |   1       |           1            |
-GTMRG                 |     11          |   14       |   13.5     |    12.5   |  11.5     |          12            |
-Team_Bumblebee        |      5          |   10       |    2       |    12.5   |  11.5     |          12            |
-MacU                  |     13          |   17       |   13.5     |    12.5   |  11.5     |          12            |
-team-imu-vrx          |     14          |    5       |    5       |    12.5   |  11.5     |          12            |
-USYD_RobotX           |      1          |    4       |   13.5     |    12.5   |  11.5     |          12            |
-byuvrx                |      4          |    1       |    1       |    12.5   |  11.5     |          12            |
 amore_lssu_unibz      |     17          |   15       |   13.5     |    12.5   |  11.5     |          12            |
-team_AMV_IITM         |      2          |    6       |    3       |    12.5   |  11.5     |          12            |
-Robotics and Circuits |     20          |   16       |   13.5     |    12.5   |  11.5     |          12            |
-Owltonomous           |     12          |   19       |   13.5     |    12.5   |  11.5     |          12            |
-hyperion              |      7          |    7       |   13.5     |     3     |  11.5     |          12            |
-TeamInspiration       |     21          |   11       |   13.5     |    12.5   |  11.5     |          12            |
-ERAU-Minion           |     18          |   12       |   13.5     |    12.5   |  11.5     |          12            |
-TurboSailers          |     16          |   18       |   13.5     |    12.5   |  11.5     |          12            |
 ANT61                 |      9          |   20       |   13.5     |    12.5   |  11.5     |          12            |
-PACE                  |      3          |    9       |   13.5     |     2     |  11.5     |           2            |
+australis2            |     10          |    8       |   13.5     |    12.5   |  11.5     |          12            |
+byuvrx                |      4          |    1       |    1       |    12.5   |  11.5     |          12            |
+ERAU-Minion           |     18          |   12       |   13.5     |    12.5   |  11.5     |          12            |
+GTMRG                 |     11          |   14       |   13.5     |    12.5   |  11.5     |          12            |
+hyperion              |      7          |    7       |   13.5     |     3     |  11.5     |          12            |
 ITUASTEAM             |     19          |   21       |   13.5     |    12.5   |  11.5     |          12            |
+MacU                  |     13          |   17       |   13.5     |    12.5   |  11.5     |          12            |
+NaviGator             |      6          |    2       |    4       |     1     |   1       |           1            |
+Owltonomous           |     12          |   19       |   13.5     |    12.5   |  11.5     |          12            |
+PACE                  |      3          |    9       |   13.5     |     2     |  11.5     |           2            |
+Robotics and Circuits |     20          |   16       |   13.5     |    12.5   |  11.5     |          12            |
+SINGABOAT-VRX         |      8          |    3       |   13.5     |    12.5   |  11.5     |          12            |
+team_AMV_IITM         |      2          |    6       |    3       |    12.5   |  11.5     |          12            |
+Team_Bumblebee        |      5          |   10       |    2       |    12.5   |  11.5     |          12            |
+team-imu-vrx          |     14          |    5       |    5       |    12.5   |  11.5     |          12            |
+TeamInspiration       |     21          |   11       |   13.5     |    12.5   |  11.5     |          12            |
+TurboSailers          |     16          |   18       |   13.5     |    12.5   |  11.5     |          12            |
+USYD_RobotX           |      1          |    4       |   13.5     |    12.5   |  11.5     |          12            |
+wazzu_worms           |     15          |   13       |   13.5     |    12.5   |  11.5     |          12            |
 
 ### Scoring Summary ###
 

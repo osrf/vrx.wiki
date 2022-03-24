@@ -19,8 +19,8 @@ A brief explanation of Docker images and containers, and how they relate to the 
 </details>
 
 ## [Troubleshooting trial runs](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_troubleshooting)
-<summary>This sequence of tutorials explains how to test and debug a competitor image.</summary>
 <details>
+<summary>This sequence of tutorials explains how to test and debug a competitor image.</summary>
 
 ### Tutorials in this sequence:
 * [Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_troubleshooting)

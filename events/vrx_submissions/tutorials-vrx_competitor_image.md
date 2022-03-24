@@ -9,7 +9,8 @@ A brief explanation of Docker images and containers, and how they relate to the 
 <details>
 <summary>This sequences of tutorials explains how to create and interact with a competitor image.</summary>
 
-Included tutorials:
+### Tutorials in this sequence:
+* [Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_make_competitor_image)
 * [Preparation](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_setup)
 * [Interactive process using `docker commit`](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_interactive)
 * [Scripted process using a `Dockerfile`](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_scripted)
@@ -21,12 +22,11 @@ Included tutorials:
 <summary>This sequence of tutorials explains how to test and debug a competitor image.</summary>
 <details>
 
-### [Get basic debugging information](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_debug_info)
-
-### [Inspect a running container](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_inspect)
-
-### [Run your container manually](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_manual_run)
- 
-### [Run a trial manually](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_manual_trial)
+### Tutorials in this sequence:
+* [Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_troubleshooting)
+* [Get basic debugging information](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_debug_info)
+* [Inspect a running container](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_inspect)
+* [Run your container manually](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_manual_run)
+* [Run a trial manually](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_manual_trial)
 
 </details>

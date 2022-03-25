@@ -12,5 +12,3 @@ This sequence of tutorials explains how to test and debug a competitor image.
 ## [Run your container manually](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_manual_run)
  
 ## [Run a trial manually](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_manual_trial)
-
-

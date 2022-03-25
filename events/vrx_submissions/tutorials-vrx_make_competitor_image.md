@@ -4,7 +4,10 @@ This sequence of tutorials describes required preparation, two alternative proce
 ## [Preparation](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_setup)
 How to install required dependencies and set up a Dockerhub account.
 
-## Option 1: [Interactive process using `docker commit`](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_interactive)
+## Image Development
+Competitors may use either of the two options below to create a competitor image:
+
+### Option 1: [Interactive process using `docker commit`](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_interactive)
 <details>
 <summary>In this tutorial we open a terminal into a Docker image and save changes with the Docker commit command.</summary>
 
@@ -12,7 +15,7 @@ How to install required dependencies and set up a Dockerhub account.
 * The interactive process is more similar to the experience of developing directly on a machine, and thus has a lower barrier of entry for first-time Docker users.
 </details>
 
-## Option 2: [Scripted process using a `Dockerfile`](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_scripted)
+### Option 2: [Scripted process using a `Dockerfile`](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_scripted)
 <details>
 <summary>This tutorial explains a fully automated and self-documenting process for building an image using a `Dockerfile`.</summary>
 

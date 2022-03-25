@@ -109,12 +109,16 @@ We will now use the `docker build` command to create an image from the `Dockerfi
   USERNAME=virtualrobotx
   IMAGE_NAME=vrx-competitor-example
   TAG=v2.2019
-  docker build --tag ${USERNAME}/${IMAGE_REPOSITORY_NAME}:${TAG}
+  docker build --tag ${USERNAME}/${IMAGE_NAME}:${TAG}
  
   ```
 
 ### Step 4: Run your image
-* Run `docker run <USERNAME>/<IMAGE_REPOSITORY_NAME>:<TAG>` This will create a container with the image you created in the previous step, and then run `/run_my_system.bash`.
+* Run 
+  ```
+  docker run ${USERNAME}/${IMAGE_NAME}:${TAG}
+  ```
+  This will use the image you created in the previous step to run a container that will execute `/run_my_system.bash`.
 
 
 ### Step 5: Push your image to Dockerhub

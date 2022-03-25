@@ -89,7 +89,7 @@ Now that we've told the entrypoint script to call `run_my_system.bash`, we need 
   to test that your script is publishing data as expected.
 * You should receive `/wamv/thrusters/left_thrust_cmd` data (which is set to 2.0 in the script).
 
-## Save your changes
+### Save your changes
 * Everything you have done up until this point has altered the Docker *container*, which is running in system memory.
 * We now need to commit these changes back to a Docker *image* so they will be persistent.
 

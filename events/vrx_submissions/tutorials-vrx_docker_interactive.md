@@ -137,8 +137,8 @@ To do this:
 * If you want to keep your repository private, you can click on your repository, then click Settings, then Make Private.
 * To ensure we can access and evaluate your image, you can click Collaborators and add `virtualrobotx`. 
 
-## Developing further
-Once you have a minimal image working, you can continue to develop it by repeating the process above. Be sure to use `docker commit` and `docker push` to save your changes and push them to the repository.
+## Developing your Image further
+Once you have a minimal image working, you can continue to develop it by repeating the process above. Be sure to use `docker commit` and `docker push` to save your changes periodically and push them to the Dockerhub repository.
 
 ### Adding local files with `docker cp`
 As you develop your image, you may need to add files from your host system. There are several ways to do this, but one convenient method is to use the `docker cp` command.

@@ -110,7 +110,6 @@ We will now use the `docker build` command to create an image from the `Dockerfi
   IMAGE_NAME=vrx-competitor-example
   TAG=v2.2019
   docker build --tag ${USERNAME}/${IMAGE_NAME}:${TAG} .
- 
   ```
 
 ### Step 4: Run your image

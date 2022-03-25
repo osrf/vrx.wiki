@@ -1,66 +1,157 @@
-## Option 1: Pull the ROS Noetic Docker image and manually run desired commands to setup the system
+# Option 1: Build interactively using `docker commit`
+In this tutorial we begin by pulling a clean ROS Noetic Docker image. We then manually run desired commands in a terminal to setup the system, and use `docker commit` to make our changes permanent. This is one of two options for building a competitor image. [The second option is described here](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_scripted).
 
-* Run `docker run --name my_container -it ros:noetic-ros-base`. This will pull the `ros:noetic-ros-base` image from DockerHub and create a container of that image called `my_container. `-it` is added so that when this is complete, it starts an interactive Bash session for you to run commands. This may take a few minutes to run.
+## Get a clean ROS Noetic Docker image
+* Open a terminal and execute the following:
+  ```
+  docker run --name my_container -it ros:noetic-ros-base
+  ```
+  The run command does several things:
+  * It will check whether the `ros:noetic-ros-base` image exists locally.
+  * If not, it will download the image from DockerHub. (This may take a few minutes.)
+  * Once the download is complete, it will run the image and create a container, which we've called `my_container.
+  * The `-it` options specify that we want an "interactive" session and a "terminal."
+  * When the command is finished it will open an interactive Bash session for you to run commands.
+  * Note that your terminal prompt will change to:
+    ```
+    root@<container_id>:/#
+    ```
+    where the container ID is the hash assigned to the container by Docker.
 
-* This Bash session is very barebones. It does not have a text editor yet, so we will install one now. From the created interactive Bash session, run `apt-get update && apt-get install -y nano` or replace `nano` with your text editor of choice.  
+## Add development tools
+This Bash session is very barebones. It does not have a text editor yet, so we will install one now. 
+* In the Bash session you just opened run `apt update && apt install -y nano` or replace `nano` with your text editor of choice.  
+* Note that running this command in the session installs nano *inside* your container, not on your host system.
+* Proceed similarly to add any other development tools you need.
 
-* Use the text editor to edit `ros_entrypoint.sh`. Eg. `nano /ros_entrypoint.sh`. This is a script that is run immediately after your container has been built. Replace all the text with the following:
+## Edit the entrypoint script
+By default, the `ros:noetic-ros-base` image we started from is configured to look for and execute the `ros_entrypoint.sh` script when it is run. We will edit this script so it calls the `run_my_system.bash` script, which we will provide.
+* Use the text editor to edit `ros_entrypoint.sh`. For example:
+  ```
+  nano /ros_entrypoint.sh
+  ``` 
+* Replace all the text with the following:
 
-```
-#!/bin/bash
-set -e
+  ```
+  #!/bin/bash
+  set -e
+  
+  # setup ros environment
+  source "/opt/ros/$ROS_DISTRO/setup.bash"
+  
+  /run_my_system.bash
+  ```
+* Save your changes and exit.
 
-# setup ros environment
-source "/opt/ros/$ROS_DISTRO/setup.bash"
-
-/run_my_system.bash
-```
-
-This will run the script `run_my_system.bash`. 
-
-* Create the `run_my_system.bash` script. `nano /run_my_system.bash`. Copy the following text into the file
-
-```
-#!/bin/bash
-
-# Create ros master if not already started
-rostopic list > /dev/null 2>&1
-retVal=$?
-if [ $retVal -ne 0 ]; then
-    roscore &
-    echo "Wait for 5s to allow rosmaster to start"
-    sleep 5s
-else
-    echo "rosmaster already setup"
-fi
-
-# Send forward command
-RATE=1
-CMD=2
-echo "Sending forward command"
-rostopic pub /wamv/thrusters/left_thrust_cmd std_msgs/Float32 -r ${RATE} -- ${CMD} &
-rostopic pub /wamv/thrusters/right_thrust_cmd std_msgs/Float32 -r ${RATE} -- ${CMD}
-```
-
+## Create `run_my_system.bash`
+Now that we've told the entrypoint script to call `run_my_system.bash`, we need to add that script to the system.
+* Open the new script in a text editor:
+  ```
+  nano /run_my_system.bash 
+  ```
+* Copy the following text into the blank file:
+  ```
+  #!/bin/bash
+  
+  # Create ros master if not already started
+  rostopic list > /dev/null 2>&1
+  retVal=$?
+  if [ $retVal -ne 0 ]; then
+      roscore &
+      echo "Wait for 5s to allow rosmaster to start"
+      sleep 5s
+  else
+      echo "rosmaster already setup"
+  fi
+  
+  # Send forward command
+  RATE=1
+  CMD=2
+  echo "Sending forward command"
+  rostopic pub /wamv/thrusters/left_thrust_cmd std_msgs/Float32 -r ${RATE} -- ${CMD} &
+  rostopic pub /wamv/thrusters/right_thrust_cmd std_msgs/Float32 -r ${RATE} -- ${CMD}
+  ```
 * Run `chmod +x /run_my_system.bash` to make it executable.
 
-* Run `/run_my_system.bash &` to execute the script in the background. You should see the ros core service start up, and the output of the echo message, "Sending forward command data", from the script you just created.
-* Hit enter to get back to a command prompt and run  `rostopic echo /wamv/thrusters/left_thrust_cmd` to test that your script is publishing data as expected. You should receive `/wamv/thrusters/left_thrust_cmd` data (which is set to 2.0 in the script).
+## Test `run_my_system.bash`
+* Run 
+  ```
+  /run_my_system.bash &
+  ```
+  to execute the script in the background. 
+* You should see the ros core service start up, and the output of the echo message, "Sending forward command", from the script you just created.
+* Hit enter to get back to a command prompt. 
+* Run  
+  ```
+  rostopic echo /wamv/thrusters/left_thrust_cmd
+  ``` 
+  to test that your script is publishing data as expected.
+* You should receive `/wamv/thrusters/left_thrust_cmd` data (which is set to 2.0 in the script).
 
-* Run `exit` to leave this container.
+## Save your changes
+* Everything you have done up until this point has altered the Docker *container*, which is running in system memory.
+* We now need to commit these changes back to a Docker *image* so they will be persistent.
 
-* Run `docker ps -a` to list all containers. You should see your container `my_container`.
+To do this:
+* Run `exit` to leave this container. Your prompt will change to indicate you are back on your host computer.
+* Run 
+  ```
+  docker ps -a
+  ```
+  to list all containers. You should see your container `my_container`. The `STATUS` should indicate that the container exited recently.
+* Copy the `Container ID` of `my_container` from the far left column.
+* Set up some useful variables, substituting the appropriate values below:
+  ```
+  AUTHOR_NAME=<your_name>
+  CONTAINER_ID=<container_id>
+  USERNAME=<dockerhub_username>
+  IMAGE_NAME=<name_your_image>
+  TAG=<image_version>
+  ```
+  * `AUTHOR_NAME` is your name.
+  * `USERNAME` must match the username of your Dockerhub account. 
+  * `CONTAINER_ID` must be the ID you copied in the previous step. 
+  * `IMAGE_NAME` should describe your image. It will be used to find your image locally and on Dockerhub.   
+  * `TAG` can be anything, but we recommend you use it to store version information.
+* Run 
+  ```
+  docker commit -m "<Write your commit message here.>" -a ${AUTHOR_NAME} ${CONTAINER_ID} ${USERNAME}/${IMAGE_NAME}:${TAG}
+  ```
+* For example:
+  ```
+  AUTHOR_NAME=Michael McCarrin
+  CONTAINER_ID=a0e1e92cb6a5
+  USERNAME=virtualrobotx
+  IMAGE_NAME=vrx-competitor-example
+  TAG=v2.2019
+  docker commit -m "Start from ros-noetic-base and add run_my_system.bash" -a ${AUTHOR_NAME} ${CONTAINER_ID} ${USERNAME}/${IMAGE_NAME}:${TAG}
+  ``` 
 
-* Copy the Container ID of `my_container`.
+## Push your image to Dockerhub
+* Run `docker login` and enter your credentials.
+* Run `docker push ${USERNAME}/${IMAGE_NAME}:${TAG}`
+* You should be able to log onto your Dockerhub account at https://hub.docker.com and see your new repository. 
 
-* Run `docker commit -m "Start off ros-noetic-base, add run_my_system simple script" -a "<FULL NAME>" <Container_ID> <USERNAME>/<IMAGE_REPOSITORY_NAME>:<TAG>`. Your username must match the username of your Dockerhub account. The image repository name is the repository name that the image will be saved to on Dockerhub. The tag and colon are optional (but highly recommended) to help you version your images. Example: `docker commit -m "Start off ros-melodic-base, add run_my_system simple script" -a "Tyler Lum" a0e1e92cb6a5 tylerlum/vrx-competitor-example:v2.2019` or `docker commit -m "Start off ros-melodic-base, add run_my_system simple script" -a "Tyler Lum" a0e1e92cb6a5 tylerlum/vrx-competitor-example`
+### Optional: Make your repository private
+* If you want to keep your repository private, you can click on your repository, then click Settings, then Make Private.
+* To ensure we can access and evaluate your image, you can click Collaborators and add `virtualrobotx`. 
 
-* Run `docker login`
+## Developing further
+Once you have a minimal image working, you can continue to develop it by repeating the process above. Be sure to use `docker commit` and `docker push` to save your changes and push them to the repository.
 
-* Run `docker push <USERNAME>/<IMAGE_REPOSITORY_NAME>:<TAG>` with the same information as the previous step. Eg. `docker push tylerlum/vrx-competitor-example:v2.2019`
+### Adding local files with `docker cp`
+As you develop your image, you may need to add files from your host system. There are several ways to do this, but one convenient method is to use the `docker cp` command.
+* While your container is running, open a new terminal, and navigate to the directory of the file you want to copy.
+* Run
+  ```
+  docker cp <your_local_file> <container_name>:/path/to/file/in/container/
+  ```
+* For example, if you want to copy `script.py` to `/root/scripts` inside your container named `my_container`, run:
+  ```
+  docker cp script.py my_container:/root/scripts
+  ```
+* For full documentation of the `docker cp` command, see https://docs.docker.com/engine/reference/commandline/cp/
 
-* You should be able to log onto your Dockerhub account and see your new repository. 
-
-* Optional: If you want to keep your repository private, you can click on your repository, then click Settings, then Make Private. To ensure that your Docker image can be evaluated, you can click Collaborators and add the desired Docker ID. Exact details about submission and Docker ID are coming soon. 
-
+|Back: [Image Creation Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_setup)|Top: [VRX Docker Image Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image)|Next: [Option 2: Scripted](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_scripted)|
+|:--|:-:|--:|  
 

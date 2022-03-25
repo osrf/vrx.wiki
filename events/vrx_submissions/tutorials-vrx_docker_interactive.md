@@ -88,11 +88,10 @@ Now that we've told the entrypoint script to call `run_my_system.bash`, we need 
   to execute the script in the background. 
 * You should see the ros core service start up, and the output of the echo message, "Sending forward command", from the script you just created.
 * Hit enter to get back to a command prompt. 
-* Run  
+* Check that your script is publishing data as expected.
   ```
   rostopic echo /wamv/thrusters/left_thrust_cmd
   ``` 
-  to test that your script is publishing data as expected.
 * You should receive `/wamv/thrusters/left_thrust_cmd` data (which is set to 2.0 in the script).
 
 ### Step 6: Save your changes locally

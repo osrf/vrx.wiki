@@ -83,8 +83,8 @@ By default, the `ros:noetic-ros-base` image we started from is configured to loo
   RATE=1
   CMD=2
   echo "Sending forward command"
-  rostopic pub /left_thrust_cmd std_msgs/Float32 -r ${RATE} -- ${CMD} &
-  rostopic pub /right_thrust_cmd std_msgs/Float32 -r ${RATE} -- ${CMD}
+  rostopic pub /wamv/thrusters/left_thrust_cmd std_msgs/Float32 -r ${RATE} -- ${CMD} &
+  rostopic pub /wamv/thrusters/right_thrust_cmd std_msgs/Float32 -r ${RATE} -- ${CMD}
   ```
 * Run `chmod +x run_my_system.bash` to make it executable.
 
@@ -112,13 +112,62 @@ We will now use the `docker build` command to create an image from the `Dockerfi
   docker build --tag ${USERNAME}/${IMAGE_NAME}:${TAG} .
   ```
 
-### Step 4: Run your image
-* Run 
+### Step 4: Test the image
+* Run your image 
   ```
-  docker run ${USERNAME}/${IMAGE_NAME}:${TAG}
+  docker run -it ${USERNAME}/${IMAGE_NAME}:${TAG}
   ```
-  This will use the image you created in the previous step to run a container that will execute `/run_my_system.bash`.
-
+  * This will use the image you created in the previous step to run a container.
+  * The container will call the `ros_entrypoint.sh` script, which will execute `/run_my_system.bash`.
+  * The `-it` option specifies that we want an interactive terminal. This is useful for our current example because it allows us to see terminal output and kill the container with `CTRL+C` when we're finished. (Without this option we would need to use a `docker stop` command to close the container.)
+* You should see output that looks something like:
+  ```
+  Wait for 5s to allow rosmaster to start
+  ... logging to /root/.ros/log/b5d45620-ac91-11ec-a3ef-0242ac110002/roslaunch-2e00994a7ad0-45.log
+  Checking log directory for disk usage. This may take a while.
+  Press Ctrl-C to interrupt
+  Done checking log file disk usage. Usage is <1GB.
+  
+  started roslaunch server http://2e00994a7ad0:45947/
+  ros_comm version 1.15.14
+  
+  
+  SUMMARY
+  ========
+  
+  PARAMETERS
+   * /rosdistro: noetic
+   * /rosversion: 1.15.14
+  
+  NODES
+  
+  auto-starting new master
+  process[master]: started with pid [54]
+  ROS_MASTER_URI=http://2e00994a7ad0:11311/
+  
+  setting /run_id to b5d45620-ac91-11ec-a3ef-0242ac110002
+  process[rosout-1]: started with pid [64]
+  started core service [/rosout]
+  Sending forward command
+  ```
+* To verify that the script is working as expected, open a new terminal and get the container ID:
+  ```
+  docker container ls
+  ```
+  Copy the container ID in the far left column.
+* Now we will create a second connection to the running container:
+  ```
+  docker exec -it <container_id> bash
+  ```
+  Where `<container_id>` is the ID you just copied. This command will open an interactive bash session into the container.
+* In this session, check that your script is publishing data as expected.
+  ```
+  source /opt/ros/noetic/setup.bash
+  rostopic echo /wamv/thrusters/left_thrust_cmd
+  ``` 
+* You should receive `/wamv/thrusters/left_thrust_cmd` data (which is set to 2.0 in the script).
+* Switch back to your original terminal and hit `CTRL+C` to exit the container.
+* Note that this will also terminate your secondary bash session. 
 
 ### Step 5: Push your image to Dockerhub
 * Run `docker login` and enter your credentials.
@@ -132,5 +181,5 @@ We will now use the `docker build` command to create an image from the `Dockerfi
 * If you want to keep your repository private, you can click on your repository, then click Settings, then Make Private.
 * To ensure we can access and evaluate your image, you can click Collaborators and add `virtualrobotx`.
 
-|Back: [Option 2: Scripted](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_scripted) | |Top: [VRX Docker Image Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image)|Next: [Minimal Working Examples](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_mwes)|
-|:--|:-:|--:|  
+|Back: [Option 2: Interactive](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_interactive) |Top: [VRX Docker Image Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image)|Next: [Minimal Working Examples](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_mwes)|
+|:--|:-:|--:|

@@ -11,11 +11,7 @@ Teams may use either of the two options below to create a competitor image:
 In this tutorial we open a terminal into a Docker image and save changes with the Docker commit command. The interactive process is more similar to the experience of developing directly on a machine, and thus has a lower barrier of entry for first-time Docker users. This is probably the fastest way to get started for new Docker users. 
 
 ### Option 2: [Scripted process using a `Dockerfile`](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_scripted)
-<details>
-<summary>This tutorial explains a fully automated and self-documenting process for building an image using a `Dockerfile`.</summary>
-
-* This approach uses a more common workflow for Docker users, but requires more familiarity with Docker's concepts and practices.
-</details>
+This tutorial explains a fully automated and self-documenting process for building an image using a `Dockerfile`. This approach uses a more common workflow for Docker users, but requires more familiarity with Docker's concepts and practices.
 
 ## [Minimal Working Examples](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_mwes)
 How to find and build the minimal working examples of competitor images provided in the `vrx-docker` repository.

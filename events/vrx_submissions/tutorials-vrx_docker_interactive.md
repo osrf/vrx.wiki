@@ -2,7 +2,9 @@
 In this tutorial we begin by pulling a clean ROS Noetic Docker image. We then manually run desired commands in a terminal to setup the system, and use `docker commit` to make our changes permanent. This is one of two options for building a competitor image. [The second option is described here](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_scripted).
 
 ## Build a Minimal Working Image
-### Get a clean ROS Noetic Docker image
+Follow the steps below to get a minimal version of a competitor image up and running:
+
+### Step 1: Get a clean ROS Noetic Docker image
 * Open a terminal and execute the following:
   ```
   docker run --name my_container -it ros:noetic-ros-base
@@ -19,13 +21,13 @@ In this tutorial we begin by pulling a clean ROS Noetic Docker image. We then ma
     ```
     where the container ID is the hash assigned to the container by Docker.
 
-### Add development tools
+### Step 2: Add development tools
 This Bash session is very barebones. It does not have a text editor yet, so we will install one now. 
 * In the Bash session you just opened run `apt update && apt install -y nano` or replace `nano` with your text editor of choice.  
 * Note that running this command in the session installs nano *inside* your container, not on your host system.
 * Proceed similarly to add any other development tools you need.
 
-### Edit the entrypoint script
+### Step 3: Edit the entrypoint script
 By default, the `ros:noetic-ros-base` image we started from is configured to look for and execute the `ros_entrypoint.sh` script when it is run. We will edit this script so it calls the `run_my_system.bash` script, which we will provide.
 * Use the text editor to edit `ros_entrypoint.sh`. For example:
   ```
@@ -44,7 +46,7 @@ By default, the `ros:noetic-ros-base` image we started from is configured to loo
   ```
 * Save your changes and exit.
 
-### Create `run_my_system.bash`
+### Step 4: Create `run_my_system.bash`
 Now that we've told the entrypoint script to call `run_my_system.bash`, we need to add that script to the system.
 * Open the new script in a text editor:
   ```
@@ -74,7 +76,7 @@ Now that we've told the entrypoint script to call `run_my_system.bash`, we need 
   ```
 * Run `chmod +x /run_my_system.bash` to make it executable.
 
-### Test `run_my_system.bash`
+### Step 5: Test `run_my_system.bash`
 * Run 
   ```
   /run_my_system.bash &
@@ -89,7 +91,7 @@ Now that we've told the entrypoint script to call `run_my_system.bash`, we need 
   to test that your script is publishing data as expected.
 * You should receive `/wamv/thrusters/left_thrust_cmd` data (which is set to 2.0 in the script).
 
-### Save your changes
+### Step 6: Save your changes locally
 * Everything you have done up until this point has altered the Docker *container*, which is running in system memory.
 * We now need to commit these changes back to a Docker *image* so they will be persistent.
 
@@ -128,7 +130,7 @@ To do this:
   docker commit -m "Start from ros-noetic-base and add run_my_system.bash" -a ${AUTHOR_NAME} ${CONTAINER_ID} ${USERNAME}/${IMAGE_NAME}:${TAG}
   ``` 
 
-### Push your image to Dockerhub
+### Step 7: Push your image to Dockerhub
 * Run `docker login` and enter your credentials.
 * Run `docker push ${USERNAME}/${IMAGE_NAME}:${TAG}`
 * You should be able to log onto your Dockerhub account at https://hub.docker.com and see your new repository. 
@@ -155,4 +157,3 @@ As you develop your image, you may need to add files from your host system. Ther
 
 |Back: [Image Creation Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_setup)|Top: [VRX Docker Image Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image)|Next: [Option 2: Scripted](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_scripted)|
 |:--|:-:|--:|  
-

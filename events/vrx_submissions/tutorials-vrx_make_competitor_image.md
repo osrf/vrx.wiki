@@ -19,5 +19,5 @@ How to find and build the minimal working examples of competitor images provided
 ## [Working with your container](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_commands)
 A few simple commands for interacting with a running competitor container.
 
-|Back: [Docker Orientation for VRX Competitors](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_orientation)|Up: [VRX Docker Image Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image)|Next Sequence: [Troubleshooting Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_make_competitor_image)|
+|Back: [Docker Orientation for VRX Competitors](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_orientation)|Up: [VRX Docker Image Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image)|Next: [Preparation](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_setup)|
 |:--|:-:|--:|  

@@ -16,8 +16,6 @@ Follow the steps below to get a minimal version of a competitor image up and run
 * Create a file called `Dockerfile`, open it in a text editor, and copy in the following:
 
   ```
-  # This is an auto generated Dockerfile for ros:ros-base
-  # generated from docker_images/create_ros_image.Dockerfile.em
   FROM ros:noetic-ros-base
   
   # Install required utilities
@@ -30,7 +28,7 @@ Follow the steps below to get a minimal version of a competitor image up and run
         python3-rosdep \
         python3-rosinstall \
         python3-vcstools \
- && rm -rf /var/lib/apt/lists/*
+  && rm -rf /var/lib/apt/lists/*
  
   # Install ROS packages
   RUN apt update \

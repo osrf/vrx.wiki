@@ -109,7 +109,7 @@ We will now use the `docker build` command to create an image from the `Dockerfi
   USERNAME=virtualrobotx
   IMAGE_NAME=vrx-competitor-example
   TAG=v2.2019
-  docker build --tag ${USERNAME}/${IMAGE_NAME}:${TAG}
+  docker build --tag ${USERNAME}/${IMAGE_NAME}:${TAG} .
  
   ```
 

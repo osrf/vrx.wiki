@@ -9,7 +9,7 @@
 * A **Docker container** is a runtime instance of an image. 
 * To the end user, a Docker container behaves very like any other executable processes.
 
-To learn more about what Docker images and containers are, Docker has excellent [tutorials and explanations](https://docs.docker.com/get-started/).
+To learn more about Docker, see their excellent [tutorials and explanations](https://docs.docker.com/get-started/).
 
 ## Docker and VRX
 * The VRX competition relies on Docker as a component of its automated evaluation system.

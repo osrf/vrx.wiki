@@ -102,7 +102,7 @@ We will now use the `docker build` command to create an image from the `Dockerfi
 
 * Build the image:
   ```
-  docker build --tag ${USERNAME}/${IMAGE_REPOSITORY_NAME}:${TAG}
+  docker build --tag ${USERNAME}/${IMAGE_NAME}:${TAG} .
   ``` 
 * For example:
   ```

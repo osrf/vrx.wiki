@@ -5,15 +5,10 @@ This sequence of tutorials describes required preparation, two alternative proce
 How to install required dependencies and set up a Dockerhub account.
 
 ## Image Development
-Competitors may use either of the two options below to create a competitor image:
+Teams may use either of the two options below to create a competitor image:
 
 ### Option 1: [Interactive process using `docker commit`](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_interactive)
-<details>
-<summary>In this tutorial we open a terminal into a Docker image and save changes with the Docker commit command.</summary>
-
-* This is probably the fastest way to get started for new Docker users. 
-* The interactive process is more similar to the experience of developing directly on a machine, and thus has a lower barrier of entry for first-time Docker users.
-</details>
+In this tutorial we open a terminal into a Docker image and save changes with the Docker commit command. The interactive process is more similar to the experience of developing directly on a machine, and thus has a lower barrier of entry for first-time Docker users. This is probably the fastest way to get started for new Docker users. 
 
 ### Option 2: [Scripted process using a `Dockerfile`](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_scripted)
 <details>

@@ -1,5 +1,9 @@
 # Option 1: Build interactively using `docker commit`
-In this tutorial we begin by pulling a clean ROS Noetic Docker image. We then manually run desired commands in a terminal to setup the system, and use `docker commit` to make our changes permanent. This is one of two options for building a competitor image. [The second option is described here](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_scripted).
+In this tutorial we begin by pulling a clean ROS Noetic Docker image. We then manually run desired commands in a terminal to setup the system, and use `docker commit` to make our changes permanent. 
+* This is one of two options for building a competitor image.
+* [The second option is described here](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_scripted).
+* This development process is more similar to the experience of developing directly on a machine, and thus has a lower barrier of entry for first-time Docker users.
+* For new Docker users, this is probably the fastest way to get started.
 
 ## Build a Minimal Working Image
 Follow the steps below to get a minimal version of a competitor image up and running:
@@ -132,7 +136,10 @@ To do this:
 
 ### Step 7: Push your image to Dockerhub
 * Run `docker login` and enter your credentials.
-* Run `docker push ${USERNAME}/${IMAGE_NAME}:${TAG}`
+* Push your image: 
+  ```
+  docker push ${USERNAME}/${IMAGE_NAME}:${TAG}
+  ```
 * You should be able to log onto your Dockerhub account at https://hub.docker.com and see your new repository. 
 
 #### Optional: Make your repository private

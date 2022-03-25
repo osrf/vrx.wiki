@@ -3,8 +3,10 @@ In this tutorial we begin by pulling a clean ROS Noetic Docker image. We then ma
 
 ## Build a Minimal Working Image
 Follow the steps below to get a minimal version of a competitor image up and running:
-
+<details>
+<summary>
 ### Step 1: Get a clean ROS Noetic Docker image
+</summary>
 * Open a terminal and execute the following:
   ```
   docker run --name my_container -it ros:noetic-ros-base
@@ -21,6 +23,7 @@ Follow the steps below to get a minimal version of a competitor image up and run
     ```
     where the container ID is the hash assigned to the container by Docker.
 
+</details>
 ### Step 2: Add development tools
 This Bash session is very barebones. It does not have a text editor yet, so we will install one now. 
 * In the Bash session you just opened run `apt update && apt install -y nano` or replace `nano` with your text editor of choice.  

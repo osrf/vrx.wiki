@@ -1,7 +1,8 @@
 # Option 1: Build interactively using `docker commit`
 In this tutorial we begin by pulling a clean ROS Noetic Docker image. We then manually run desired commands in a terminal to setup the system, and use `docker commit` to make our changes permanent. This is one of two options for building a competitor image. [The second option is described here](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_scripted).
 
-## Get a clean ROS Noetic Docker image
+## Build a Minimal Working Image
+### Get a clean ROS Noetic Docker image
 * Open a terminal and execute the following:
   ```
   docker run --name my_container -it ros:noetic-ros-base
@@ -18,13 +19,13 @@ In this tutorial we begin by pulling a clean ROS Noetic Docker image. We then ma
     ```
     where the container ID is the hash assigned to the container by Docker.
 
-## Add development tools
+### Add development tools
 This Bash session is very barebones. It does not have a text editor yet, so we will install one now. 
 * In the Bash session you just opened run `apt update && apt install -y nano` or replace `nano` with your text editor of choice.  
 * Note that running this command in the session installs nano *inside* your container, not on your host system.
 * Proceed similarly to add any other development tools you need.
 
-## Edit the entrypoint script
+### Edit the entrypoint script
 By default, the `ros:noetic-ros-base` image we started from is configured to look for and execute the `ros_entrypoint.sh` script when it is run. We will edit this script so it calls the `run_my_system.bash` script, which we will provide.
 * Use the text editor to edit `ros_entrypoint.sh`. For example:
   ```
@@ -43,7 +44,7 @@ By default, the `ros:noetic-ros-base` image we started from is configured to loo
   ```
 * Save your changes and exit.
 
-## Create `run_my_system.bash`
+### Create `run_my_system.bash`
 Now that we've told the entrypoint script to call `run_my_system.bash`, we need to add that script to the system.
 * Open the new script in a text editor:
   ```
@@ -73,7 +74,7 @@ Now that we've told the entrypoint script to call `run_my_system.bash`, we need 
   ```
 * Run `chmod +x /run_my_system.bash` to make it executable.
 
-## Test `run_my_system.bash`
+### Test `run_my_system.bash`
 * Run 
   ```
   /run_my_system.bash &
@@ -127,12 +128,12 @@ To do this:
   docker commit -m "Start from ros-noetic-base and add run_my_system.bash" -a ${AUTHOR_NAME} ${CONTAINER_ID} ${USERNAME}/${IMAGE_NAME}:${TAG}
   ``` 
 
-## Push your image to Dockerhub
+### Push your image to Dockerhub
 * Run `docker login` and enter your credentials.
 * Run `docker push ${USERNAME}/${IMAGE_NAME}:${TAG}`
 * You should be able to log onto your Dockerhub account at https://hub.docker.com and see your new repository. 
 
-### Optional: Make your repository private
+#### Optional: Make your repository private
 * If you want to keep your repository private, you can click on your repository, then click Settings, then Make Private.
 * To ensure we can access and evaluate your image, you can click Collaborators and add `virtualrobotx`. 
 

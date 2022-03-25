@@ -5,7 +5,6 @@ In this tutorial we begin by pulling a clean ROS Noetic Docker image. We then ma
 Follow the steps below to get a minimal version of a competitor image up and running:
 <details>
 <summary>
-
 **Step 1: Get a clean ROS Noetic Docker image**
 
 </summary>

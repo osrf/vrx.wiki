@@ -2,11 +2,11 @@
 
 ## What is Docker?
 
-* Docker is a tool for creating and managing executable packages called *Docker images*.
+* Docker is a tool for creating and managing executable packages called **Docker images**.
 * You can think of these images as very lightweight virtual machines.
 * Internally, they contain everything needed to run an application in its native environment: the executables, a runtime, libraries, environment variables, configuration files, etc.
 * Because they bring their dependencies and environment with them, Docker images are very portable.
-* A *Docker container* is a runtime instance of an image. 
+* A **Docker container** is a runtime instance of an image. 
 * To the end user, a Docker container behaves very like any other executable processes.
 
 To learn more about what Docker images and containers are, Docker has excellent [tutorials and explanations](https://docs.docker.com/get-started/).

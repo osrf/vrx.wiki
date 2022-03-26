@@ -23,6 +23,7 @@ A brief explanation of Docker images and containers, and how they relate to the 
 
 ### Tutorials in this sequence:
 * [Troubleshooting Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_troubleshooting)
+* [Troubleshooting Prerequisites](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_before_trouble)
 * [Get basic debugging information](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_debug_info)
 * [Inspect a running container](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_inspect)
 * [Run your container manually](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_manual_run)

@@ -16,8 +16,5 @@ This tutorial explains a fully automated and self-documenting process for buildi
 ## [Minimal Working Examples](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_mwes)
 How to find and build the minimal working examples of competitor images provided in the `vrx-docker` repository.
 
-## [Working with your container](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_commands)
-A few simple commands for interacting with a running competitor container.
-
 |Back: [Docker Orientation for VRX Competitors](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_orientation)|Top: [VRX Docker Image Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image)|Next: [Preparation](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_setup)|
 |:--|:-:|--:|  

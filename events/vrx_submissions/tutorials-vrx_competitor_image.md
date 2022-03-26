@@ -15,7 +15,6 @@ A brief explanation of Docker images and containers, and how they relate to the 
 * [Interactive process using `docker commit`](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_interactive)
 * [Scripted process using a `Dockerfile`](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_scripted)
 * [Minimal Working Examples](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_mwes)
-* [Working with your container](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_commands)
 </details>
 
 ## [Troubleshooting trial runs](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_troubleshooting)

@@ -24,7 +24,6 @@ We do not expect many teams to want or need the flexibility to add additional co
 
 ## Submission process
 To submit an entry, you must do the following:
-* [Define compliant thruster and component configurations for your WAMV.](https://github.com/osrf/vrx/wiki/tutorials-thruster_component_config)
 * Create a solution to one or more tasks.
 * [Create a Docker image containing your solution upload it to Docker Hub.](https://github.com/osrf/vrx/wiki/tutorials-Creating%20a%20Dockerhub%20image%20for%20submission)
 * Create the required files described in the submission format section (below);
@@ -60,8 +59,7 @@ Once those two requirements are met, the pull request will be merged and your su
 | 2022, March 16, 23:59 PDT     | Deadline for submitting a correction   |
 | 2022, March 22                | Results published                      |
 
-**Note on submitting a correction**: We allocate an extra day in the schedule for fixing any problems related with the content of the submission files (e.g.: A noncompliant component or thruster configuration, a typo pointing to the DockerHub image, a problem with DockerHub permissions not letting Open Robotics to download your solution image). Teams are not allowed to modify the DockerHub image after the deadline for submitting a solution.
-
+**note on submitting a correction**: we allocate an extra day in the schedule for fixing any problems related with the content of the submission files (e.g.: a noncompliant component or thruster configuration, a typo pointing to the dockerhub image, a problem with dockerhub permissions not letting open robotics to download your solution image). teams are not allowed to modify the dockerhub image after the deadline for submitting a solution.
 
 ## Scoring and Results
 

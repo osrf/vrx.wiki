@@ -84,3 +84,10 @@ This step will test your submission on the task and trial specified above:
     ```bash
     ./replay_trial.bash -n ghostship wayfinding 0
     ```
+## Troubleshooting
+If you have completed the steps above and playback of your trial shows that:
+* either your WAMV does not move at all or 
+* the behavior of your WAMV in the container does not match its behavior when run directly on a host system
+then there may be a problem with your Docker image setup.
+
+In this case, refer to our [Docker troubleshooting tutorials](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_troubleshooting) for some suggestions for detecting and correcting docker-related problems.

@@ -181,5 +181,16 @@ We will now use the `docker build` command to create an image from the `Dockerfi
 * If you want to keep your repository private, you can click on your repository, then click Settings, then Make Private.
 * To ensure we can access and evaluate your image, you can click Collaborators and add `virtualrobotx`.
 
+## Developing your image further
+* Once you have a minimal image working, you can continue to develop it by adding commands to the `Dockerfile` and rebuilding.
+* For efficiency, Docker will only rerun build commands starting from the first line in the Dockerfile which has changed, so it is advantageous to put commands that are unlikely to change (or take a long time to run) toward the top of the file.
+* See Docker's [Best Practices for Writing Dockerfiles](https://docs.docker.com/develop/develop-images/dockerfile_best-practices/) for many useful tips on how to write good `Dockerfiles`, as well as an extensive list of available commands.
+
+### Building ROS Workspaces using a Dockerfile
+* Because each command in a Dockerfile runs with a clean environment, commands that depend on sourcing many environment variables can be tricky.
+* Commands that rely on ROS tools are an obvious example.
+* The solution is generally to make sure the same run command both sets up the environment and immediately calls the command that requires it.
+* For specific working examples, please see the minimal working examples provided in the [`vrx-repository`](https://github.com/osrf/vrx-docker/tree/master/mwes) and discussed in the next tutorial. 
+
 |Back: [Option 2: Interactive](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_interactive) |Top: [VRX Docker Image Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image)|Next: [Minimal Working Examples](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_mwes)|
 |:--|:-:|--:|

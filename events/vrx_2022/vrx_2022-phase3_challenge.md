@@ -1,21 +1,17 @@
-# Phase 3 - VRX Challenge #
+# Phase 3 - VRX Challenge
 The process and content of the Phase 3 will be very similar to the [Phase 2: Dress Rehearsal](https://github.com/osrf/vrx/wiki/vrx_2022-phase2_dress_rehearsal).
 
-## Lessons Learned ##
+## What to expect
 
-Please review our Phase 2 Retrospective and Lessons Learned and the Phase 2 Results for notes and feedback from the Phase 2 Dress Rehearsal. (These will be posted after Phase 2 has been completed).
+* The VRX 2022 Task Descriptions and Technical Guide, available at the [VRX 2022 Competition website](https://robotx.org/programs/vrx-competition-2022/), contain all the details about the tasks and about the environmental envelope expected in the unseen competition scenarios.
+* Just as in Phase 2, team performance will be assessed by running the team submission on multiple trials of each task, where each trial instantiates a specific task scenario consistent with the general task description.
+* The submission process will be the same as Phase 2.
 
-## What to expect ##
-
-For the purposes of continued development, teams can expect that the submission process will be the same as Phase 2.  We will only introduce changes to incorporate lessons learned from Phase 2.  
-
-The VRX Tasks will be be the same as provided in the VRX task description document (to be released in September 2021).  Just as in Phase 2, team performance for these tasks will be assessed by running the team software on multiple trials of each task, where each trial instantiates a specific task scenario consistent with the general task description.
-
-## Preparing your system ##
+## Preparing your system
 
 To ensure that your system can adapt to previously-unseen scenarios, teams should test their system at least against all released sample tasks.
 
-To help you prepare, we will provide updated testing examples for VRX 2022. These will be released in September 2021. In the meantime, you may find it helpful to look at [Phase 2 Task Practice](https://github.com/osrf/vrx/wiki/vrx_2019-phase2_practice) from VRX 2019, which includes example worlds for some of the tasks previously used in VRX 2019. These example worlds are representative of the task configurations and environmental conditions specified in the task documentation.
+To help you prepare, we have provided the [Phase 2 Task Practice](https://github.com//osrf/vrx/wiki/vrx_2022-phase2_practice) tutorial, as well as eighteen [example worlds for practice](https://github.com/osrf/vrx/tree/master/vrx_gazebo/worlds/2022_practice). These example worlds are representative of the task configurations and environmental conditions specified in the task documentation.
 
 For the evaluation of your Phase 3 submissions, the solutions will be run through new configurations that are not released prior to the Phase 3 deadline, to exercise the solutions ability to deal with new configurations and conditions.
 
@@ -26,12 +22,21 @@ Some features of docker require extra command line arguments. If your team would
 We do not expect many teams to want or need the flexibility to add additional command line arguments, but in cases were it can allow teams to innovate without giving them a competitive advantage, we want to work to make that happen.
 
 ## Submission process
+To submit an entry, you must do the following:
+* [Define compliant thruster and component configurations for your WAMV.](https://github.com/osrf/vrx/wiki/tutorials-thruster_component_config)
+* Create a solution to one or more tasks.
+* [Create a Docker image containing your solution upload it to Docker Hub.](https://github.com/osrf/vrx/wiki/tutorials-Creating%20a%20Dockerhub%20image%20for%20submission)
+* Create the required files described in the submission format section (below);
+* Follow the instructions in the [submission process tutorial](https://github.com/osrf/vrx/wiki/submission_process) to submit these files.
 
+### Submission format
 We expect to receive three files from each competitor prior to this event: 
 
 * `dockerhub_image.txt`: Contains the name of the image to be pulled from DockerHub. 
-* `thruster_config.yaml`: Defines the WAM-V thruster configuration.
-* `component_config.yaml`: Defines the WAM-V component configuration.
+* `thruster_config.yaml`: Defines the WAM-V thruster configuration ([see tutorial for examples](https://github.com/osrf/vrx/wiki/tutorials-thruster_component_config)).
+* `component_config.yaml`: Defines the WAM-V component configuration ([see tutorial for examples](https://github.com/osrf/vrx/wiki/tutorials-thruster_component_config))..
+
+**Important**: If you're using a private DockerHub repository, please grant access to the `virtualrobotx` DockerHub user. Otherwise we will not be able to evaluate your submission.
 
 ### Submission testing
 
@@ -39,10 +44,9 @@ We highly recommend that each team test their solution and the docker image by f
 
 ### Submission process notes
 
-* **If you're using a private DockerHub repository, please grant access to the `virtualrobotx` DockerHub user, which will be used by the organization to access your solution.** 
-* Follow [this tutorial](https://github.com/osrf/vrx/wiki/tutorials-Creating%20a%20Dockerhub%20image%20for%20submission) for instructions about how to create your own Docker image.
-* Check out [this tutorial](https://github.com/osrf/vrx/wiki/vrx_2022-testing) to learn how to verify your submission.
-* See the [submission process section](https://github.com/osrf/vrx/wiki/submission_process) in the wiki for instructions about how to submit these files.
+Before submitting your pull request we recommend that you validate your submission and evaluate it to verify that it works as expected. See the following tutorials for a walk through of this process:
+* [How to validate your submission](https://github.com/osrf/vrx/wiki/vrx_2022-validation).
+* [How to run a trial and score yourself](https://github.com/osrf/vrx/wiki/vrx_2022-testing).
 
 Once you submit the pull request, the VRX technical team will do two things before merging (accepting) the submission:
 
@@ -59,8 +63,8 @@ Once those two requirements are met, the pull request will be merged and your su
 | 2022, April 13, 23:59 PDT     | Deadline for submitting a correction   |
 | 2022, April 22                | Results published                      |
 
-Note on submitting a correction: We allocate an extra day in the schedule for fixing any problems related with the content of the submission files (e.g.: A noncompliant component or thruster configuration, a typo pointing to the DockerHub image, a problem with DockerHub permissions not letting Open Robotics to download your solution image). Teams are not allowed to modify the DockerHub image after the deadline for submitting solutions.
+**note on submitting a correction**: we allocate an extra day in the schedule for fixing any problems related with the content of the submission files (e.g.: a noncompliant component or thruster configuration, a typo pointing to the dockerhub image, a problem with dockerhub permissions not letting open robotics to download your solution image). teams are not allowed to modify the dockerhub image after the deadline for submitting a solution.
 
-## Late Submissions ##
+## Late Submissions
 
 As a rule, late submissions will not be accepted. All teams must submit the required elements by the solution deadline. The technical team does reserve the right to accept late submissions if the submission was delayed due to unforeseen problems with the submission process. Acceptance of any submissions after the solution deadline will be at the discretion of the VRX Technical Team.

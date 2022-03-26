@@ -6,7 +6,7 @@ A single system must be designed to solve any of the VRX 2022 tasks.
 
 ## What to expect
 
-[The VRX Documentation](https://github.com//osrf/vrx/wiki/documentation) has all the details about the tasks and about the environmental envelope expected in the unseen competition scenarios.
+The VRX 2022 Task Descriptions and Technical Guide, available at the [VRX 2022 Competition website](https://robotx.org/programs/vrx-competition-2022/), contain all the details about the tasks and about the environmental envelope expected in the unseen competition scenarios.
 
 ## Preparing your system
 
@@ -26,7 +26,7 @@ We do not expect many teams to want or need the flexibility to add additional co
 To submit an entry, you must do the following:
 * [Define compliant thruster and component configurations for your WAMV.](https://github.com/osrf/vrx/wiki/tutorials-thruster_component_config)
 * Create a solution to one or more tasks.
-* [Create a Docker image containing your solution upload it to Docker Hub.](https://github.com/osrf/vrx/wiki/tutorials-Creating%20a%20Dockerhub%20image%20for%20submission) (Follow the linked tutorial for guidance on how to do this.)
+* [Create a Docker image containing your solution upload it to Docker Hub.](https://github.com/osrf/vrx/wiki/tutorials-Creating%20a%20Dockerhub%20image%20for%20submission)
 * Create the required files described in the submission format section (below);
 * Follow the instructions in the [submission process tutorial](https://github.com/osrf/vrx/wiki/submission_process) to submit these files.
 

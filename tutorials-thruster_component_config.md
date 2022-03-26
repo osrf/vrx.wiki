@@ -1,5 +1,5 @@
 # Overview
-The purpose of this tutorial is to demonstrate how to create a custom WAM-V thruster and component configuration for competition. This involves writing a user-generated thruster YAML file and a user-generated component YAML file, and then running a script that will generate a custom WAM-V URDF file with the specified thrusters and components. This WAM-V URDF file can then be passed in as a parameter to the VRX simulation `roslaunch` files.
+The purpose of this tutorial is to demonstrate how to create a custom WAM-V thruster and component configuration for competition. Allowable configurations are documented in the VRX Technical Guide, available on the [VRX competition website](https://robotx.org/programs/vrx-competition-2022/). This involves writing a user-generated thruster YAML file and a user-generated component YAML file, and then running a script that will generate a custom WAM-V URDF file with the specified thrusters and components. This WAM-V URDF file can then be passed in as a parameter to the VRX simulation `roslaunch` files.
 
 In addition, this script also makes sure that the requested thruster and component configurations are in compliance  with basic VRX constraints. More details about compliance below.
 

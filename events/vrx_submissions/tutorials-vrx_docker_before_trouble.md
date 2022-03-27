@@ -13,5 +13,5 @@ If you have completed the steps above and playback of your trial shows that:
 
 then the problem may be your Docker image setup. This sequence of tutorials will guide you through the process of identifying and correcting docker-related problems.
 
-|Back: [Troubleshooting Trial Runs](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_troubleshooting)  |Top: [VRX Docker Image Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image)|Next: [](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_troubleshooting)|
+|Back: [Troubleshooting Trial Runs](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_troubleshooting)  |Top: [VRX Docker Image Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image)|Next: [Basic Debugging](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_debug_info)|
 |:--|:-:|--:|

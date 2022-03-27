@@ -2,7 +2,7 @@
 This sequence of tutorials explains how to troubleshoot a competitor image. 
 
 ## [Troubleshooting Prerequisites](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_before_trouble)
-Before you can troubleshoot, you must first build an image that does something confusing.
+Before you can troubleshoot, you must first build an image and try it out. 
 
 ## [Get basic debugging information](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_debug_info)
 Using Docker commands to get basic information about your container's behavior during a trial.

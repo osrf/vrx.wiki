@@ -86,5 +86,5 @@ These instructions assume you have modified your `run_trial.bash` script as desc
 * Before moving on, it's worth noting that a common error is to attempt to build software in the container at runtime using a script.
 * Generally, all system software should be built during the image build process.
 
-|Back: [Troubleshooting Prerequisites](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_before_trouble) | Top: [VRX Docker Image Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image) | Next: [Examine Running Container](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_examine)|
+|Back: [Troubleshooting Prerequisites](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_before_trouble) | Top: [VRX Docker Image Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image) | Next: [Examine a Running Container](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_examine)|
 |:--|:-:|--:|

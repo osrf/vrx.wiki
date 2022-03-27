@@ -6,7 +6,7 @@ If your competitor image is not working as expected, it's helpful to know the fo
 
 In this tutorial we will walk through how to get this information using `docker` commands.
 
-## Debugging steps
+## Debugging Steps
 
 ### Preparation
 Before you begin, open two terminals:
@@ -52,8 +52,9 @@ If you only see the server image listed, or if your image only appears for a sho
   
   exit 0
   ```
-* Save the file.
-You will now be able to use `docker` commands to get information about these containers after the run has terminated.
+* Save the file. 
+* You will now be able to use `docker` commands to get information about these containers after the run has terminated.
+* When you are finished debugging you can reverse this change.
 
 ### Get exit status of your container
 These instructions assume you have modified your `run_trial.bash` script as described in the previous section.

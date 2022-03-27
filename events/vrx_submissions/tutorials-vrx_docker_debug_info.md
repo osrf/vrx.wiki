@@ -78,13 +78,15 @@ These instructions assume you have modified your `run_trial.bash` script as desc
     ```
     docker ps -a --no-trunc | grep "vrx-competitor-system"
     ```
-  * In our case, however, we can already see what is wrong. The correct entrypoint for the container should be `/ros_entrypoint.sh`, so the command listed should also be `/ros_entrypoint.sh`.
-  * Instead, the image has been misconfigured to call `catkin_make` on startup.
-  * Since nothing is running `ros_entrypoint.sh`, `setup.bash` has not been sourced, and the container is crashing because it can't find `catkin_make`. 
+  * In our case, however, we can already guess what is wrong. The correct entrypoint for the container should be `/ros_entrypoint.sh`, so the command listed should also be `/ros_entrypoint.sh`.
+  * Instead, the image has been misconfigured to call a `catkin` tool on startup.
+  * Since nothing is running `ros_entrypoint.sh`, `setup.bash` has not been sourced, and the container is crashing because it can't find the requested tool in its path.
 
-#### Note:
-* Before moving on, it's worth noting that a common error is to attempt to build software in the container at runtime using a script.
-* Generally, all system software should be built during the image build process.
+#### Avoid building at runtime:
+* Using the `--no-trunc` option reveals that the intended command was `catkin_make`.
+* This demonstrates a second common error: attempting to build software in the container at runtime.
+* Since our Docker image represents the WAMV platform, this is analoguous to compiling software on the WAMV _after_ it has been placed in the water.
+* Although there may be some exceptional cases where building on the fly might make sense, generally the best practice is to build any required system software into the image during the image build process.
 
 |Back: [Troubleshooting Prerequisites](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_before_trouble) | Top: [VRX Docker Image Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image) | Next: [Examine a Running Container](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_examine)|
 |:--|:-:|--:|

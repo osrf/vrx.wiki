@@ -82,7 +82,7 @@ These instructions assume you have modified your `run_trial.bash` script as desc
   * Instead, the image has been misconfigured to call a `catkin` tool on startup.
   * Since nothing is running `ros_entrypoint.sh`, `setup.bash` has not been sourced, and the container is crashing because it can't find the requested tool in its path.
 
-#### Avoid building at runtime:
+#### Note: Avoid building at runtime
 * Using the `--no-trunc` option reveals that the intended command was `catkin_make`.
 * This demonstrates a second common error: attempting to build software in the container at runtime.
 * Since our Docker image represents the WAMV platform, this is analoguous to compiling software on the WAMV _after_ it has been placed in the water.

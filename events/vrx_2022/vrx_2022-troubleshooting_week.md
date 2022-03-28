@@ -17,7 +17,7 @@ competitor Docker images are welcome to resubmit for continued review.
 
 ## Dates
 * Members of the VRX technical team will be available to help work with teams
-and troubleshoot pull requests submitted between 3/28/2022 and 11:59PM PT 4/1/2022.
+and troubleshoot pull requests submitted between **3/28/2022 and 11:59PM PT 4/1/2022**.
 
 ## Additional Notes
 * Solutions submitted during this period will not be considered final!

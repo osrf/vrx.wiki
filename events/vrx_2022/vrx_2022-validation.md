@@ -3,7 +3,7 @@ This tutorial will allow you to check that your submission for phase 2 or 3 comp
 
 ## Prerequisites 
 We assume you have already installed VRX and prepared a submission that you want to validate. This means:
-* You have [created a Docker image containing your solution](https://github.com/osrf/vrx/wiki/tutorials-Creating%20a%20Dockerhub%20image%20for%20submission) to one or more tasks and uploaded it to Docker hub.
+* You have [created a Docker image containing your solution](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image) to one or more tasks and uploaded it to Docker hub.
 * You have created the required files for a [phase 2](https://github.com/osrf/vrx/wiki/vrx_2022-phase2_dress_rehearsal) or [phase 3](https://github.com/osrf/vrx/wiki/vrx_2022-phase3_challenge) submission.
 
 ## Step 1: Get ready to validate 

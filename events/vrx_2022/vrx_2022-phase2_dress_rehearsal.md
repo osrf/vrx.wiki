@@ -25,7 +25,7 @@ We do not expect many teams to want or need the flexibility to add additional co
 ## Submission process
 To submit an entry, you must do the following:
 * Create a solution to one or more tasks.
-* [Create a Docker image containing your solution upload it to Docker Hub.](https://github.com/osrf/vrx/wiki/tutorials-Creating%20a%20Dockerhub%20image%20for%20submission)
+* [Create a Docker image containing your solution upload it to Docker Hub.](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image)
 * Create the required files described in the submission format section (below);
 * Follow the instructions in the [submission process tutorial](https://github.com/osrf/vrx/wiki/submission_process) to submit these files.
 

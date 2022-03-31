@@ -93,7 +93,7 @@ section should be run within a few seconds of each other.
   TEAM=example_team
   TASK=stationkeeping
   TRIAL=0
-  /run_vrx_trial.sh /team_generated/"${TEAM}".urdf /task_generated/worlds/${TASK}${TRIAL}.world /vrx/logs
+  /run_vrx_trial.sh /team_generated/"${TEAM}".urdf /task_generated/${TASK}/worlds/${TASK}${TRIAL}.world /vrx/logs
   ```
   * Note that you need to set the `TEAM`, `TASK`, and `TRIAL` variables again inside the container.
   * You will see some output with the message `Starting vrx trial...` and the simulation will begin to run.

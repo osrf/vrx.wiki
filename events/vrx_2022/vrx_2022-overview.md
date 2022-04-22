@@ -22,6 +22,7 @@ A test run of the competition. Teams submit preliminary solutions and get to see
 The main event. Teams submit their finished solutions and receive scores and final rankings.
 
 * [Interactive troubleshooting week (3/28-4/1)](https://github.com/osrf/vrx/wiki/vrx_2022-troubleshooting_week)
+* [Results](https://github.com/osrf/vrx/wiki/vrx_2022-phase3_results)
 
 ## Test your solution
 * Before you submit, [validate your solution](https://github.com/osrf/vrx/wiki/vrx_2022-validation) to make sure it passes simple sanity checks.

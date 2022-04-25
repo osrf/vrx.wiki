@@ -2,7 +2,7 @@
 
 ### Logs
 
-Logs coming soon! See [this tutorial](https://github.com/osrf/vrx/wiki/download_logs) for instructions.
+All logs are available. See [this tutorial](https://github.com/osrf/vrx/wiki/download_logs) for instructions.
 
 ### Overall Ranking
 

@@ -1,0 +1,1 @@
+Virtual Ocean Robotics Challenge (VORC)

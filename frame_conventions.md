@@ -31,7 +31,7 @@ The wind vector direction is expressed in the Gazebo world frame, and in degrees
 # Acoustic pinger
 
 Bearings are reported in the WAM-V frame and coordinate system: the x-axis is towards the vehicle’s nose,
-the y-axis is towards the port side, and the z-axis points upwards. As an example, imagine that the acoustic pinger is located 25m right below the light buoy.
+the y-axis is towards the port side, and the z-axis points upwards. Following the right-hand rule, bearing angles are measured counter-clockwise beginning from the x-axis.  As an example, imagine that the acoustic pinger is located below the light buoy as depicted in the image below.
 
 ![pinger](https://user-images.githubusercontent.com/1440739/156793656-d84c593a-194c-4e07-8928-d34f7d7f169d.jpg)
 

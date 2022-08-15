@@ -7,7 +7,8 @@ We're happy to announce VRX will soon be switching over from Gazebo Classic to t
 ### After the Port
 Once the port is complete:
 * the migrated version of VRX will become the default;
-* the current version, based on Gazebo Classic, will be archived as VRX Classic; 
+* the current version, based on Gazebo Classic, will be archived as VRX Classic;
+* tutorials and documentation will be updated to work with the ported version.
 
 ### During the Port
 * We continue to review and triage all issues and pull requests.

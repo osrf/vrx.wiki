@@ -1,12 +1,19 @@
 We're happy to announce VRX will soon be switching over from Gazebo Classic to the newer Gazebo simulator (formerly [Ignition Gazebo](https://www.openrobotics.org/blog/2022/4/6/a-new-era-for-gazebo)).
-### Key Details:
+## Key Details:
 
-#### Timeline
-* The bulk of the migration should be finished by the end of 2022.
+### Timeline
+* The bulk of the port should be finished by the end of 2022.
 
-#### Status 
+### After the Port
+Once the port is complete:
+* the migrated version of VRX will become the default;
+* the current version, based on Gazebo Classic, will be archived as VRX Classic; 
+
+### During the Port
+* We continue to review and triage all issues and pull requests.
+* However, PRs that introduce major updates or add new functionality may need to wait for final approval until the port is complete.
+
+### Status 
 * The new version is currently being developed in the [gazebosim branch](https://www.openrobotics.org/blog/2022/4/6/a-new-era-for-gazebo) of this repository.
-* Once the migration is complete:
-  * the migrated version of VRX will become the default;
-  * the current version, based on Gazebo Classic, will be archived as VRX Classic; 
-* Generally, new feature requests targeting VRX Classic will not be accepted during the migration.
+* Please be aware that this code is under active development. It may not work or may be missing key features. Support is extremely limited.
+* Users wishing to preview the ported version may follow the draft tutorials for [installing](https://github.com/osrf/vrx/wiki/2023-installation) and [running](https://github.com/osrf/vrx/wiki/2023-running_vrx) from the gazebosim branch. 

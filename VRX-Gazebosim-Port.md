@@ -6,8 +6,9 @@ We're happy to announce VRX will soon be switching over from Gazebo Classic to t
 
 ### After the Port
 Once the port is complete:
-* the migrated version of VRX will become the default;
-* the current version, based on Gazebo Classic, will be archived as VRX Classic;
+* the ported version of VRX will become the default;
+* the current version, based on Gazebo Classic, will be moved to the vrx_classic branch and archived;
+* the default interface will transition from ROS 1 to ROS 2;
 * tutorials and documentation will be updated to work with the ported version.
 
 ### During the Port

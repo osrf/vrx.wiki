@@ -14,3 +14,9 @@ The entire Sydney International Regatta Centre, venue for the 2023 RobotX compet
     ```sh
     ros2 launch vrx_ros competition_local.launch.py ign_args:="-v 4 -r sydney_regatta.sdf"
     ```
+
+2. Spawn the WAM-V:
+
+    ```sh
+    ros2 launch vrx_ign spawn.launch.py name:=wamv world:=sydney_regatta model:=wam-v x:=-532 y:=162 z:=0 R:=0 P:=0 Y:=1
+    ```

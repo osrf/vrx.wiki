@@ -12,13 +12,7 @@ The entire Sydney International Regatta Centre, venue for the 2023 RobotX compet
 1. This can take some time due to size of the environment. The first time this world is launched, it will also download 3D models from the [vrx collection on Fuel](https://app.ignitionrobotics.org/OpenRobotics/fuel/collections/vrx)
 
     ```sh
-    ros2 launch vrx_ros competition_local.launch.py ign_args:="-v 4 -r sydney_regatta.sdf"
-    ```
-
-2. Spawn the WAM-V:
-
-    ```sh
-    ros2 launch vrx_ign spawn.launch.py name:=wamv world:=sydney_regatta model:=wam-v x:=-532 y:=162 z:=0 R:=0 P:=0 Y:=1
+    ros2 launch vrx_ros competition_local.launch.py gz_args:="-v 4 -r sydney_regatta.sdf"
     ```
 
 ## Gamepad Teleoperation
@@ -26,7 +20,7 @@ The entire Sydney International Regatta Centre, venue for the 2023 RobotX compet
 To enable teleoperation using a gamepad, run:
 
 ```
-ros2 launch vrx_ign usv_joy_teleop.py
+ros2 launch vrx_gz usv_joy_teleop.py
 ```
 
 The gamepad drives the left and right thrusters directly - similar to a [differential drive wheeled robot](http://planning.cs.uiuc.edu/node659.html).

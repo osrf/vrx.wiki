@@ -2,14 +2,14 @@
 
 ### Prerequsite
 
-* Platform: Ubuntu 22.04 (Focal)
-* Ignition Garden
-* ROS2 Humble
+* Platform: Ubuntu 22.04 (Jammy)
+* Gazebo Garden
+* ROS 2 Humble
 
 See Installation instructions for:
 
-* Ignition Garden: https://gazebosim.org/docs/garden/install
-* ROS2 Humble: https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html
+* Gazebo Garden: https://gazebosim.org/docs/garden/install
+* ROS 2 Humble: https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html
 
 
 ### Installation from Source

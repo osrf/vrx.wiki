@@ -9,7 +9,7 @@ For each of the individual tasks in the 2022 VRX competition we provide examples
 ## General Instructions: ##
 
 ### Initial State ###
-After launch, all examples given below should begin with the wamv floating on the water near the
+After launch, e.g., `roslaunch vrx_gazebo sydneyregatta.launch`, all examples given below should begin with the wamv floating on the water near the
 shore, as shown:
 
 ![Initial position of WAM-V for VRX 2022](images/vrx_2022_initial.png)

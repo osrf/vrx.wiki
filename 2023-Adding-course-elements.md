@@ -1,87 +1,83 @@
 # Overview
-The vrx_gazebo package has a basic RobotX course with water, sky, coastline, and some of the challenges in fixed positions. It is easy to create your own static course or even add new challenges into a running simulation.
+VRX has a basic set of worlds with water, sky, coastline, and some of the RobotX elements in fixed positions. It is easy to create your own static course or even add new elements into a running simulation.
 
 ## Prerequisites
-This guide assumes you already have installed ROS and the vrx packages as covered in the [setup instructions](https://github.com/osrf/vrx/wiki/system_setup_tutorials).
+This guide assumes you already have installed ROS 2 and the vrx packages as covered in the [setup instructions](https://github.com/osrf/vrx/wiki/2023-installation).
 
 ***
 ## Creating a world file
-A world file defines the initial environment gazebo starts in, including lighting, sky, ground, and models. Let's copy one of the examples from vrx_gazebo as a starting point for our world file:
+A world file defines the initial environment Gazebo starts in, including lighting, sky, ground, and models. Let's copy one of the examples as a starting point for our world file:
 ```
 $ mkdir example_vrx_package
 $ cd example_vrx_package/
-$ roscp vrx_gazebo example_course.world.xacro .
+$ cp <YOUR_VRX_INSTALLATION>/src/vrx/vrx_gz/worlds/sydney_regatta.sdf sydney_regatta_custom.sdf
 ```
-Now you should have a file that looks something like this:
-```
-cat example_course.world.xacro
-```
-```
-<?xml version="1.0" ?>
-<!-- World containing sydneyregatta model and some course challenges -->
-<sdf version="1.6" xmlns:xacro="http://ros.org/wiki/xacro">
-  <world name="robotx_example_course">
-    <xacro:include filename="$(find vrx_gazebo)/worlds/sydneyregatta.xacro" />
-    <xacro:sydneyregatta />
-    <!--Waves-->
-    <xacro:include filename="$(find wave_gazebo)/world_models/ocean_waves/model.xacro"/>
-    <xacro:ocean_waves scale="2.5"/>
 
-    <xacro:include filename="$(find vrx_gazebo)/worlds/xacros/usv_wind_plugin.xacro"/>
-    <xacro:usv_wind_gazebo>
-      <wind_objs>
-        <wind_obj>
-          <name>wamv</name>
-          <link_name>base_link</link_name>
-          <coeff_vector>.5 .5 .33</coeff_vector>
-        </wind_obj>
-      </wind_objs>
-    </xacro:usv_wind_gazebo>
-  </world>
-</sdf>
-```
-Notice that this is an **.xacro** file. If you aren't familiar with xacro files, you should read [this](http://wiki.ros.org/urdf/Tutorials/Using%20Xacro%20to%20Clean%20Up%20a%20URDF%20File) tutorial first.
+Notice that this is an **.sdf** file. If you aren't familiar with SDF files, you should read [this](http://sdformat.org/tutorials?tut=spec_world&cat=specification&) tutorial first.
 
-Let's go through this file and make some changes. First, notice the next two lines within the **<world>** tag:
+Let's go through this file and make some changes. Open `sydney_regatta_custom` with your favorite editor. First, notice the next two lines within the **<world>** tag:
 ```
-<xacro:include filename="$(find vrx_gazebo)/worlds/sydneyregatta.xacro" />
-    <xacro:sydneyregatta />
+<include>
+  <pose> 0 0 0.2 0 0 0 </pose>
+  <uri>https://fuel.gazebosim.org/1.0/openrobotics/models/sydney_regatta</uri>
+</include>
 ```
-The first line imports the *sydneyregatta* macro defined in vrx_gazebo. The second line calls the `sydneyregatta` macro, which sets up an empty Sydney Regatta environment (only water, sky, and coastline). You will likely want to include these lines in your world files unless you are simulating a location other than Sydney Regatta.
+This block sets up an empty Sydney Regatta environment (only water, sky, and coastline) downloading it from [Fuel](https://app.gazebosim.org/) . 
 
 The remainder of the file is simply adding different environmental elements, such as waves and wind.
 
-Let's add a few buoys into the world to make some obstacles to avoid. Put these lines before **</world>** tag:
+Let's add a buoy into the world to make an obstacle to avoid. Put these lines before **</world>** tag:
 ```
-    <include>
-      <!-- Small buoy found in vrx_gazebo -->
-      <uri>model://polyform_a3</uri>
-      <!-- X Y Z roll pitch yaw, relative to center of gazebo world (a point out in the water) -->
-      <pose>-10 2 0 0 0 0</pose>
-    </include>
-    <include>
-      <uri>model://polyform_a7</uri>
-      <pose>-15 8 0 0 0 0</pose>
-    </include>
-    <include>
-      <uri>model://mb_marker_buoy_red</uri>
-      <pose>-12.5 -3 0 0 0 0</pose>
-    </include>
+<include>
+  <name>mb_round_buoy_orange_custom</name>
+  <pose>-520 180 0 0 1.57 0</pose>
+  <uri>https://fuel.gazebosim.org/1.0/openrobotics/models/mb_round_buoy_orange</uri>
+
+  <plugin name="vrx::PolyhedraBuoyancyDrag"
+          filename="libPolyhedraBuoyancyDrag.so">
+    <fluid_density>1000</fluid_density>
+    <fluid_level>0.0</fluid_level>
+    <linear_drag>25.0</linear_drag>
+    <angular_drag>2.0</angular_drag>
+    <buoyancy name="collision_outer">
+      <link_name>link</link_name>
+      <pose>0 0 0 0 0 0</pose>
+      <geometry>
+        <sphere>
+          <radius>0.25</radius>
+      </sphere>
+      </geometry>
+    </buoyancy>
+    <wavefield>
+      <size>1000 1000</size>
+      <cell_count>50 50></cell_count>
+      <wave>
+        <model>PMS</model>
+        <period>5.0</period>
+        <number>3</number>
+        <scale>1.1</scale>
+        <gain>0.3</gain>
+        <direction>1 0</direction>
+        <angle>0.4</angle>
+        <tau>2.0</tau>
+        <amplitude>0.0</amplitude>
+        <steepness>0.0</steepness>
+      </wave>
+    </wavefield>
+  </plugin>
+</include>
 ```
 
 ### Running vrx_gazebo with a custom world
 Now that you have created a new world file, you can launch the simulation again with this world:
 
-First, generate the compiled XML from the xacro file using:
+First, update the `GZ_SIM_RESOURCE_PATH` environment variable to let Gazebo know that there's a new directory containing world files:
 ```
-rosrun xacro xacro example_course.world.xacro > my_world.world
+export GZ_SIM_RESOURCE_PATH=/home/caguero/example_vrx_package:$GZ_SIM_RESOURCE_PATH
 ```
 Next, run the simulation with a custom world argument:
 ```
-roslaunch vrx_gazebo sydneyregatta.launch world:=`pwd`/my_world.world
+ros2 launch vrx_gz competition.launch.py world:=sydney_regatta_custom
 ```
-If everything went well, you should see three new objects added into Gazebo:
+If everything went well, you should see a new orange buoy added into Gazebo:
 
-
-
-![customobjects.png](images/vrx_custom_worlds.png)

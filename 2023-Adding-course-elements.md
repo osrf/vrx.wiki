@@ -79,5 +79,5 @@ Next, run the simulation with a custom world argument:
 ```
 ros2 launch vrx_gz competition.launch.py world:=sydney_regatta_custom
 ```
-If everything went well, you should see a new orange buoy added into Gazebo:
+If everything went well, you should see a new orange buoy added into Gazebo.
 

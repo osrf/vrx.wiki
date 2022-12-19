@@ -38,4 +38,7 @@ See Installation instructions for:
 
     Note: Make sure to set the `GZ_VERSION` to `garden`. This is needed for building the `ros_gz` package.
 
-
+1. Install dependencies
+    ```
+    sudo apt install python3-sdformat13
+    ```

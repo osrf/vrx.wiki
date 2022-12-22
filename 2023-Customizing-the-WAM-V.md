@@ -203,7 +203,6 @@ This means that `prefix` is a required parameter, and that `position` and `orien
 
 # Examples
 
-```
 ### Example Non-compliant Yaml Thruster Configuration File
 ```
 engine:

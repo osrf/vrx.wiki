@@ -87,78 +87,26 @@ In addition, this script also makes sure that the requested thruster and compone
     
 ![Screenshot from 2022-12-22 21-46-04](https://user-images.githubusercontent.com/1440739/209224471-b712b95e-b7be-4ba6-8583-cc170cc246c8.png)
 
-## Example 2: How to Further Customize Your WAM-V
-
-Next, let's customize the WAM-V further.
-
-* Scroll down this tutorial and copy the contents of **Example Compliant Yaml Thruster Configuration File 2**. Next, paste those contents into the `thruster_config.yaml` file, replacing all previous text. Note the addition of the third thruster.
-
-    ```
-       $ gedit ~/my_wamv/thruster_config.yaml
-    ```
-
-* Scroll down this tutorial and copy the contents of **Example Compliant Yaml Component Configuration File 2**. Next, paste those contents into the `component_config.yaml` file, replacing all previous text. Note the removal of the cameras.
-
-    ```
-       $ gedit ~/my_wamv/component_config.yaml
-    ```
-
-* Next, we need to run `generate_wamv.launch` again to use these new yamls files to create a new urdf file.
-
-    ```
-       $ roslaunch vrx_gazebo generate_wamv.launch thruster_yaml:=$HOME/my_wamv/thruster_config.yaml  component_yaml:=$HOME/my_wamv/component_config.yaml wamv_target:=$HOME/my_wamv/my_wamv_2.urdf
-    ```
-
-* See the following confirmation message in the terminal with no errors present 
-
-```
-[INFO] [1566846607.783282]: 
-Using /home/tylerlum/my_wamv/thruster_config.yaml as the thruster configuration yaml file
-
-[INFO] [1566846607.792693]: 
-Using /home/tylerlum/my_wamv/component_config.yaml as the component configuration yaml file
-
-xacro: in-order processing became default in ROS Melodic. You can drop the option.
-
-WAM-V urdf file sucessfully generated. File location: /home/tylerlum/my_wamv/my_wamv_2.urdf
-================================================================================REQUIRED process [wamv_config/wamv_generator-2] has died!
-process has finished cleanly
-log file: /home/tylerlum/.ros/log/1db4cc0a-c835-11e9-a434-dcfb48e97aeb/wamv_config-wamv_generator-2*.log
-Initiating shutdown!
-================================================================================
-
-```
-
-* Launch the example world with your WAM-V:
-
-    ```
-       $ roslaunch vrx_gazebo sydneyregatta.launch urdf:=$HOME/my_wamv/my_wamv_2.urdf
-    ```
-
-* Look at the WAM-V in the Sydney Regatta Centre. It should have your new thruster and component configurations. If everything went correctly and you used the example thruster and component configuration yaml files below, you should see the desired components and you can click View => Transparent to see the desired thrusters. Please note the missing cameras and additional thruster.
-
-![Desired_Configuration_2.jpg](images/442187015-Desired_Configuration_2.jpg)
-
-## Example 3: Non-compliance
+## Example 2: Non-compliance
 Next, let's see how compliance works.
 
-* Scroll down this tutorial and copy the contents of **Example Non-compliant Yaml Thruster Configuration File**. Next, paste those contents into the `thruster_config.yaml` file, replacing all previous text. Note the addition of the third thruster in a non-compliant position.
+* Scroll down this tutorial and copy the contents of **Example Non-compliant Yaml Thruster Configuration File**. Next, paste those contents into the `example_thruster_config.yaml` file, replacing all previous text. Note the addition of the third thruster in a non-compliant position.
 
     ```
-       $ gedit ~/my_wamv/thruster_config.yaml
+       $ gedit ~/my_wamv/example_thruster_config.yaml
     ```
 
 
 * Scroll down this tutorial and copy the contents of **Example Non-compliant Yaml Component Configuration File**. Next, paste those contents into the `component_config.yaml` file, replacing all previous text. Note the addition of 5 cameras.
 
     ```
-       $ gedit ~/my_wamv/component_config.yaml
+       $ gedit ~/my_wamv/example_component_config.yaml
     ```
 
 * Next, we need to run `generate_wamv.launch` again to use these new yamls files to create a new urdf file.
 
     ```
-       $ roslaunch vrx_gazebo generate_wamv.launch thruster_yaml:=$HOME/my_wamv/thruster_config.yaml  component_yaml:=$HOME/my_wamv/component_config.yaml wamv_target:=$HOME/my_wamv/my_wamv_3.urdf
+       $ ros2 launch vrx_gazebo generate_wamv.launch.py component_yaml:=`pwd`/example_component_config.yaml thruster_yaml:=`pwd`/example_thruster_config.yaml wamv_target:=`pwd`/wamv_target_2.urdf wamv_locked:=False
     ```
 
 * See the following messages in the terminal

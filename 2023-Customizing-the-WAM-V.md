@@ -13,8 +13,7 @@ In addition, this script also makes sure that the requested thruster and compone
     ros2 launch vrx_gz competition.launch.py world:=sydney_regatta
     ```
 
-* Look at the WAM-V in the Sydney Regatta Centre. It currently has the default thruster configuration and component configuration for `sydneyregatta.launch` (as of December, 2022, the default configuration is the H thruster configuration, three cameras, one laser, one ball shooter, one GPS and one IMU). In Gazebo, click View => Transparent to see the thrusters.
-
+* Look at the WAM-V in the Sydney Regatta Centre. It currently has the default thruster configuration and component configuration for `sydneyregatta.launch` (as of December, 2022, the default configuration is the H thruster configuration, three cameras, one laser, one ball shooter, one GPS and one IMU).
     
     ![Screenshot from 2022-12-22 21-39-08](https://user-images.githubusercontent.com/1440739/209224230-708b97cc-e00d-4f2d-8dce-e8c91cd534b3.png)
 
@@ -24,23 +23,24 @@ In addition, this script also makes sure that the requested thruster and compone
 
     ```
     mkdir ~/my_wamv
+    cd ~/my_wamv
     ```
 
-* Scroll down this tutorial and copy the contents of **Example Compliant Yaml Thruster Configuration File 1**. Next, paste those contents into a new file.
+* Copy the file **vrx_urdf/vrx_gazebo/config/wamv_config/example_component_config.yaml**.
 
     ```
-    gedit ~/my_wamv/thruster_config.yaml
+    cp <VRX_WS>/vrx_urdf/vrx_gazebo/config/wamv_config/example_component_config.yaml .
     ```
 
-    Later, we will edit this file to customize your WAM-V.
+    Later, you can edit this file to customize further your WAM-V.
 
-* Scroll down this tutorial and copy the contents of **Example Compliant Yaml Component Configuration File 1**. Next, paste those contents into a new file.
+* Copy the file **vrx_urdf/vrx_gazebo/config/wamv_config/example_thruster_config.yaml**.
 
     ```
-    gedit ~/my_wamv/component_config.yaml
+    cp <VRX_WS>/vrx_urdf/vrx_gazebo/config/wamv_config/example_thruster_config.yaml .
     ```
 
-    Later, we will edit this file to customize your WAM-V.
+    Later, you can edit this file to customize further your WAM-V.
 
 * Run the script to generate your WAM-V's URDF with these newly specified thrusters and components. Note: on most systems, `$HOME` is `/home/<username>`. If this is not the case, you can change all uses of `$HOME` to `/home/<username>`.
 

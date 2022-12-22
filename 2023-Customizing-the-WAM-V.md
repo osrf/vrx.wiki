@@ -112,32 +112,32 @@ Next, let's see how compliance works.
 * See the following messages in the terminal
 
 ```
-Using /home/tylerlum/my_wamv/thruster_config.yaml as the thruster configuration yaml file
-
-[ERROR] [1566846830.001315]: engine second_right is out of bounds
-[ERROR] [1566846830.001882]: engine second_right is at xyz=(-2.373776, -1.027135, 0.318237), it must fit in at least one of the following boxes with remaining space:
-[ERROR] [1566846830.002445]:   <Box name:thruster_compliance_port_aft x:[-1.75, -2.75] y:[1.5,0.5] z:[0.6,-0.6]                remaining_space:0>
-[ERROR] [1566846830.002985]:   <Box name:thruster_compliance_star_for x:[1.5, 0.5] y:[-0.5,-1.5] z:[0.6,-0.6]                remaining_space:1>
-[ERROR] [1566846830.003573]:   <Box name:thruster_compliance_port_for x:[1.5, 0.5] y:[1.5,0.5] z:[0.6,-0.6]                remaining_space:1>
-[ERROR] [1566846830.004085]:   <Box name:thruster_compliance_star_aft x:[-1.75, -2.75] y:[-0.5,-1.5] z:[0.6,-0.6]                remaining_space:0>
-[ERROR] [1566846830.004618]:   <Box name:thruster_compliance_middle x:[1.5, -1.0] y:[0.5,-0.5] z:[0.6,-0.6]                remaining_space:1>
-[INFO] [1566846830.006693]: 
-Using /home/tylerlum/my_wamv/component_config.yaml as the component configuration yaml file
-
-[ERROR] [1566846830.013150]: Too many wamv_camera requested
-[ERROR] [1566846830.013670]:   maximum of 3 wamv_camera allowed
-xacro: in-order processing became default in ROS Melodic. You can drop the option.
-
-[ERROR] [1566846830.477420]: 
-This component/thruster configuration is NOT compliant with the (current) VRX constraints. A urdf file will be created, but please note that the above errors must be fixed for this to be a valid configuration for the VRX competition.
-
-WAM-V urdf file sucessfully generated. File location: /home/tylerlum/my_wamv/my_wamv_3.urdf
-================================================================================REQUIRED process [wamv_config/wamv_generator-2] has died!
-process has finished cleanly
-log file: /home/tylerlum/.ros/log/a223962e-c835-11e9-a434-dcfb48e97aeb/wamv_config-wamv_generator-2*.log
-Initiating shutdown!
-================================================================================
-
+[INFO] [launch]: All log files can be found below /home/caguero/.ros/log/2022-12-22-22-35-39-966859-cold-3067211
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [generate_wamv.py-1]: process started with pid [3067212]
+[generate_wamv.py-1] [INFO] [1671744940.180974378] [configure_wamv]: 
+[generate_wamv.py-1] Using /home/caguero/my_wamv/example_thruster_config.yaml as the thruster configuration yaml file
+[generate_wamv.py-1] 
+[generate_wamv.py-1] [INFO] [1671744940.181217251] [configure_wamv]: 
+[generate_wamv.py-1] Trying to open /home/caguero/my_wamv/example_thruster_config.xacro 
+[generate_wamv.py-1] 
+[generate_wamv.py-1] [ERROR] [1671744940.184488473] [compliance]: engine second_right is out of bounds
+[generate_wamv.py-1] [ERROR] [1671744940.184698986] [compliance]: engine second_right is at xyz=(-2.373776, -1.027135, 0.318237), it must fit in at least one of the following boxes with remaining space:
+[generate_wamv.py-1] [ERROR] [1671744940.184906448] [compliance]:   <Box name:thruster_compliance_port_aft x:[-1.75, -2.75] y:[1.5,0.5] z:[0.6,-0.6]                remaining_space:0>
+[generate_wamv.py-1] [ERROR] [1671744940.185110821] [compliance]:   <Box name:thruster_compliance_star_aft x:[-1.75, -2.75] y:[-0.5,-1.5] z:[0.6,-0.6]                remaining_space:0>
+[generate_wamv.py-1] [ERROR] [1671744940.185323194] [compliance]:   <Box name:thruster_compliance_port_for x:[1.75, 0.75] y:[1.5,0.5] z:[0.6,-0.6]                remaining_space:1>
+[generate_wamv.py-1] [ERROR] [1671744940.185535786] [compliance]:   <Box name:thruster_compliance_star_for x:[1.75, 0.75] y:[-0.5,-1.5] z:[0.6,-0.6]                remaining_space:1>
+[generate_wamv.py-1] [ERROR] [1671744940.185748079] [compliance]:   <Box name:thruster_compliance_middle x:[1.5, -1.0] y:[0.5,-0.5] z:[0.6,-0.6]                remaining_space:1>
+[generate_wamv.py-1] [INFO] [1671744940.186929714] [configure_wamv]: 
+[generate_wamv.py-1] Using /home/caguero/my_wamv/example_component_config.yaml as the component configuration yaml file
+[generate_wamv.py-1] 
+[generate_wamv.py-1] [ERROR] [1671744940.191308478] [compliance]: Too many wamv_camera requested
+[generate_wamv.py-1] [ERROR] [1671744940.191511711] [compliance]:   maximum of 3 wamv_camera allowed
+[generate_wamv.py-1] [ERROR] [1671744940.370982269] [configure_wamv]: 
+[generate_wamv.py-1] This component/thruster configuration is NOT compliant with the (current) VRX constraints. A urdf file will be created, but please note that the above errors must be fixed for this to be a valid configuration for the VRX competition.
+[generate_wamv.py-1] 
+[generate_wamv.py-1] WAM-V urdf file sucessfully generated. File location: /home/caguero/my_wamv/wamv_target_2.urdf
+[INFO] [generate_wamv.py-1]: process has finished cleanly [pid 3067212]
 ```
 
 The URDF file is still created, but these error messages show why your configuration is not compliant. There are too many cameras and two thrusters that are too close together (more details about this in the Compliance section).
@@ -145,43 +145,31 @@ The URDF file is still created, but these error messages show why your configura
 Next, launch the example world with your WAM-V:
 
 ```
-$ roslaunch vrx_gazebo sydneyregatta.launch urdf:=$HOME/my_wamv/my_wamv_3.urdf
+$ ros2 launch vrx_gz competition.launch.py world:=sydney_regatta urdf:=`pwd`/wamv_target_2.urdf
 ```
 
 Look at the WAM-V in the Sydney Regatta Centre. It should have your new thruster and component configurations. If everything went correctly and you used the example thruster and component configuration yaml files below, you should see the desired components and thrusters. Please note the multiple cameras.
 
-![Five Cameras.png](images/4030317114-Five%20Cameras.png)
+![Screenshot from 2022-12-22 22-38-51](https://user-images.githubusercontent.com/1440739/209230756-d521e4e3-3b3e-484e-b8a0-fb0446bee0b9.png)
+
 
 # Compliance
 
-As of July 15, 2021 there are 3 main compliance rules
+As of December, 2022 there are 3 main compliance rules
 
-* All components must be contained within one of the component bounding boxes (details [here](https://github.com/osrf/vrx/blob/master/vrx_gazebo/config/wamv_config/component_compliance/bounding_boxes.yaml)). The image below shows the position of the bounding boxes as of July 15, 2021.
+* All components must be contained within one of the component bounding boxes (details [here](https://github.com/osrf/vrx/blob/gazebosim/vrx_urdf/vrx_gazebo/config/wamv_config/component_compliance/bounding_boxes.yaml)). The image below shows the position of the bounding boxes as of July 15, 2021.
 
 ![Sensor_Bounding_Boxes.png](images/944675456-Sensor_Bounding_Boxes.png)
 
-*  All thrusters must be contained within one of the thruster bounding boxes (details [here](https://github.com/osrf/vrx/blob/master/vrx_gazebo/config/wamv_config/thruster_compliance/bounding_boxes.yaml)). The image below shows the position of the bounding boxes as of July 15, 2021.
+*  All thrusters must be contained within one of the thruster bounding boxes (details [here](https://github.com/osrf/vrx/blob/gazebosim/vrx_urdf/vrx_gazebo/config/wamv_config/thruster_compliance/bounding_boxes.yaml)). The image below shows the position of the bounding boxes as of July 15, 2021.
 
 ![Thruster_Bounding_Boxes.png](images/3942344441-Thruster_Bounding_Boxes.png)
 
-* The number of each component and thruster in the configuration must be within the limit defined [here for components](https://github.com/osrf/vrx/blob/master/vrx_gazebo/config/wamv_config/component_compliance/numeric.yaml) and [here for thrusters](https://github.com/osrf/vrx/blob/master/vrx_gazebo/config/wamv_config/thruster_compliance/numeric.yaml). 
+* The number of each component and thruster in the configuration must be within the limit defined [here for components](https://github.com/osrf/vrx/blob/gazebosim/vrx_urdf/vrx_gazebo/config/wamv_config/component_compliance/numeric.yaml) and [here for thrusters](https://github.com/osrf/vrx/blob/gazebosim/vrx_urdf/vrx_gazebo/config/wamv_config/thruster_compliance/numeric.yaml). 
 
-* For thrusters, there can only be one thruster in each bounding box. This is to prevent teams from stacking thrusters together in one location, which is physically infeasible.
+* For thrusters, there can only be one thruster in each bounding box. This is to prevent stacking thrusters together in one location, which is physically infeasible.
 
-Please note that if you call `generate_wamv.launch` on non-compliant configuration YAML files, red error messages will be printed but the URDF file will still be created and be able to be used as usual. However, it is not a valid configuration for the VRX competition. 
-
-Please note that the compliance tests from `compliance.py` is a first test. It is not extensive and may be updated. If your configuration does not pass the test, it is probably not a valid configuration for the VRX competition. If your configuration does pass the test, it is probably a valid configuration for the VRX competition, but please keep your designs to physically feasible solutions. See the VRX Technical Guide for specifics on the constraints for the VRX competition, available at the [Documentation Wiki](https://github.com/osrf/vrx/wiki/documentation).
-
-If you have any issues or concerns with how compliance works, please create an issue [here](https://github.com/osrf/vrx/issues) and we will help to resolve the issue.
-
-# Details of Implementation
-`generate_wamv.launch` is a simple script that takes in thruster and component configurations YAML files as inputs and outputs a urdf file to be used in simulation. It also checks to see if the thrusters and components are in compliance as defined by `compliance.py`.
-
-It operates by generating macro calls specified by the user-generated YAML configuration files. It currently checks for compliance by ensuring that all components and thrusters are in a valid bounding box region and that there are a valid number of each item. 
-	
-If the thruster/component configuration passes, the script creates two xacro files. One is a thruster xacro file in the same directory as the thruster yaml file with the same file name, but with a .xacro extension. The second is a component xacro file in the same directory as the component yaml file with the same file name, but with a .xacro extension. 
-
-Next, it calls a xacro command to generate the urdf at `wamv_target` using [this file](https://github.com/osrf/vrx/blob/master/wamv_gazebo/urdf/wamv_gazebo.urdf.xacro).
+Please note that if you call `generate_wamv.launch` on non-compliant configuration YAML files, error messages will be printed but the URDF file will still be created and be able to be used as usual. However, it is not a valid configuration for a VRX competition. 
 
 # Important Cases
 
@@ -191,21 +179,21 @@ Next, it calls a xacro command to generate the urdf at `wamv_target` using [this
 
 ## Supported Thrusters and Components
 
-Supported thrusters and components can be seen in [allowed thrusters](https://github.com/osrf/vrx/blob/master/vrx_gazebo/config/wamv_config/thruster_compliance/numeric.yaml) and [allowed components](https://github.com/osrf/vrx/blob/master/vrx_gazebo/config/wamv_config/component_compliance/numeric.yaml) (currently as of July 15, 2021 we have only one thruster type).
+Supported thrusters and components can be seen in [allowed thrusters](https://github.com/osrf/vrx/blob/gazebosim/vrx_urdf/vrx_gazebo/config/wamv_config/thruster_compliance/numeric.yaml) and [allowed components](https://github.com/osrf/vrx/blob/gazebosim/vrx_urdf/vrx_gazebo/config/wamv_config/component_compliance/numeric.yaml) (currently as of December, 2022 we have only one thruster type).
 
 ## Thrusters and Components Default and Required Parameters
 
-All components and thrusters have numerous parameters. As of August 2021, these include `name`, `prefix`, `position`, `orientation`, `x`, `y`, `z`, `R`, `P`, `Y`, `post_Y`, depending on the component or thruster. You can view the parameters for components [here](https://github.com/osrf/vrx/blob/master/wamv_gazebo/urdf/components/) and the parameters for thrusters [here](https://github.com/osrf/vrx/blob/master/wamv_description/urdf/thrusters/). 
+All components and thrusters have numerous parameters. As of December 2022, these include `name`, `prefix`, `position`, `orientation`, `x`, `y`, `z`, `R`, `P`, `Y`, `post_Y`, depending on the component or thruster. You can view the parameters for components [here](https://github.com/osrf/vrx/tree/gazebosim/vrx_urdf/wamv_gazebo/urdf/components) and the parameters for thrusters [here](https://github.com/osrf/vrx/tree/gazebosim/vrx_urdf/wamv_description/urdf/thrusters). 
 
-As of Aug 2019, you can click on `wamv_camera.xacro` and you will see:
+As of Dec 2022, you can click on `wamv_camera.xacro` and you will see:
 
 ```
-<xacro:macro name="wamv_camera" params="name x:=0.5 y:=0 z:=1.5 R:=0 P:=0 Y:=0 post_Y:=0">
+<xacro:macro name="wamv_camera" params="name x:=0.5 y:=0 z:=1.5 post_z_from:=1.2965 R:=0 P:=0 Y:=0 post_Y:=0 visualize:=False">
 ```
 
 This means that `name` is a required parameter, and the others all have defaults. 
 
-As of Aug 2021, you can click on `engine.xacro` and you will see:
+As of Dec 2022, you can click on `engine.xacro` and you will see:
 
 ```
 <xacro:macro name="engine" params="prefix position:='0 0 0' orientation:='0 0 0'">
@@ -213,34 +201,8 @@ As of Aug 2021, you can click on `engine.xacro` and you will see:
 
 This means that `prefix` is a required parameter, and that `position` and `orientation` have defaults.
 
-`position`, `orientation`, and `xyzRPY` define the exact pose of the component/thruster you want with respect to the WAM-V. `post_Y` is only for components and simply changes the angle at which the post is sitting underneath the given component.
-
 # Examples
 
-### Example Compliant Yaml Thruster Configuration File 1 
-```
-engine:
-  - prefix: "left"
-    position: "-2.373776 1.027135 0.318237"
-    orientation: "0.0 0.0 0.0"
-  - prefix: "right"
-    position: "-2.373776 -1.027135 0.318237"
-    orientation: "0.0 0.0 0.0"
-```
-### Example Compliant Yaml Thruster Configuration File 2 
-```
-engine:
-  - prefix: "left"
-    position: "-2.373776 1.027135 0.318237"
-    orientation: "0.0 0.0 0.0"
-  - prefix: "right"
-    position: "-2.373776 -1.027135 0.318237"
-    orientation: "0.0 0.0 0.0"
-
-  # Adding new thruster
-  - prefix: "middle"
-    position: "0 0 0.318237"
-    orientation: "0.0 0.0 0.0"
 ```
 ### Example Non-compliant Yaml Thruster Configuration File
 ```
@@ -258,62 +220,6 @@ engine:
     orientation: "0.0 0.0 0.0"
 ```
 
-### Example Compliant Yaml Component Configuration File 1
-```
-wamv_camera:
-    - name: front_left_camera
-      x: 0.75
-      y: 0.1
-      P: ${radians(15)}
-    - name: front_right_camera
-      x: 0.75
-      y: -0.1
-      P: ${radians(15)}
-    - name: middle_right_camera
-      x: 0.75
-      y: 0.3
-      P: ${radians(15)}
-wamv_gps:
-    - name: gps_wamv
-      x: -0.85
-wamv_imu:
-    - name: imu_wamv
-      y: -0.2
-lidar:
-    - name: lidar_wamv
-      type: 16_beam
-      P: ${radians(8)}
-wamv_ball_shooter:
-    - name: ball_shooter
-      x: 0.55
-      y: -0.3
-      z: 1.3
-      pitch: ${radians(-20)}
-      yaw: 0
-```
-
-### Example Compliant Yaml Component Configuration File 2
-```
-# Removed all cameras
-
-wamv_gps:
-    - name: gps_wamv
-      x: -0.85
-wamv_imu:
-    - name: imu_wamv
-      y: -0.2
-lidar:
-    - name: lidar_wamv
-      type: 16_beam
-      P: ${radians(8)}
-wamv_ball_shooter:
-    - name: ball_shooter
-      x: 0.55
-      y: -0.3
-      z: 1.3
-      pitch: ${radians(-20)}
-      yaw: 0
-```
 
 ### Example Non-compliant Yaml Component Configuration File
 ```

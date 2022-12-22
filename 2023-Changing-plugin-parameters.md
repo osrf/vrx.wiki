@@ -14,8 +14,29 @@ This tutorial describes the organization of the base parameter files in this rep
 | Propulsion characteristics (linear or nonlinear mapping and force limits) | vrx_urdf/wamv_gazebo/urdf/thruster_layouts/wamv_gazebo_thruster_config.xacro | Nonlinear mapping is based on experimental results from FAU https://doi.org/10.1016/j.oceaneng.2016.09.037 |
 | Wind parameters of WAM-V | All world files under vrz_gz/worlds | Windage coefficients from same FAU report https://doi.org/10.1016/j.oceaneng.2016.09.037 |
 
-## Examples
-These tutorials walk through examples for changing parameters of major environmental factors.
-### [Changing the Wind](https://github.com/osrf/vrx/wiki/changing_wind_params_tutorial)
-### [Changing the Wave Field](https://github.com/osrf/vrx/wiki/changing_wave_params_tutorial)
-### [Changing Fog and Ambient Lighting](https://github.com/osrf/vrx/wiki/changing_visual_params_tutorial)
+## Example
+
+Change to the `vrx_gz/scripts` directory:
+```
+cd <VRX_WS>/src/vrx_gz/scripts
+```
+
+Run the `update_sea_state_param.sh` script with the following parameters:
+```
+./update_sea_state_params.sh 0.8 5.0 "-20000 0 0"
+```
+
+This command will set the `wavefield/wave/gain` parameters to `0.8` (from the default `0.3`) and will enable some wind in the -X direction.
+
+Compile your workspace:
+```
+cd <VRX_WS>
+GZ_VERSION=garden colcon build --merge-install
+```
+
+Run the simulation:
+```
+ros2 launch vrx_gz competition.launch.py world:=sydney_regatta
+```
+
+You should observe your WAM-V slowly moving due to the wind and bigger waves impacting the WAM-V.

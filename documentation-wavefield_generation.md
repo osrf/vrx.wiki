@@ -6,15 +6,15 @@ Thanks to the contribution from @Rhys Mainwaring (see [PR #78](https://osrf-migr
 
 The `wave_gazebo/world_models/ocean_waves` model includes three plugins:
 
-  1. **WavefieldModelPlugin:ModelPlugin** 
-    * Includes instances of 
-        * WavefieldEntity:gazebo::physics::Base which includes an instance of
-            * WaveParameters (defined in Wavefield.hh) holds the current values to define the wave field (number, angle, scale, etc.)
-    * Subscribed Gazebo Topics:
-        * ~/request ([gazebo::msgs::Request](https://github.com/osrf/gazebo/blob/master/gazebo/msgs/request.proto))  Responds with a Param_V of all of the wave parameters (number, angle, scale, etc.)
-        * ~/wave ([gazebo::msgs::Param_V](https://github.com/osrf/gazebo/blob/master/gazebo/msgs/param_v.proto))  - Allows for setting the values of the WaveParameters instance via gazebo topic.  The WaveMsgPublisher utility is supplied to support.
-    * Published Gazebo Topics
-        * ~/response ([gazebo::msgs::Response](https://github.com/osrf/gazebo/blob/master/gazebo/msgs/response.proto))
+  1. **WavefieldModelPlugin:ModelPlugin**
+        * Includes instances of 
+            * WavefieldEntity:gazebo::physics::Base which includes an instance of
+                * WaveParameters (defined in Wavefield.hh) holds the current values to define the wave field (number, angle, scale, etc.)
+        * Subscribed Gazebo Topics:
+            * ~/request ([gazebo::msgs::Request](https://github.com/osrf/gazebo/blob/master/gazebo/msgs/request.proto))  Responds with a Param_V of all of the wave parameters (number, angle, scale, etc.)
+            * ~/wave ([gazebo::msgs::Param_V](https://github.com/osrf/gazebo/blob/master/gazebo/msgs/param_v.proto))  - Allows for setting the values of the WaveParameters instance via gazebo topic.  The WaveMsgPublisher utility is supplied to support.
+        * Published Gazebo Topics
+            * ~/response ([gazebo::msgs::Response](https://github.com/osrf/gazebo/blob/master/gazebo/msgs/response.proto))
   1. **WavefieldVisualPlugin:VisualPlugin**  
      * On initialization, requests wave parameters from the WavefieldModelPlugin via Gazebo ~/request message.
      * During the visual plugin update, uses rendering API to set wave parameters to OpenGL shader GernstnerWaves.vert. 

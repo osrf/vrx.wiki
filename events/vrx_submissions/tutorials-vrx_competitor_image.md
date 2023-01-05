@@ -7,7 +7,7 @@ A brief explanation of Docker images and containers, and how they relate to the 
 
 ## [Creating a Competitor Image](https://github.com/osrf/vrx/wiki/tutorials-vrx_make_competitor_image)
 <details>
-<summary>This sequences of tutorials explains how to create and interact with a competitor image.</summary>
+<summary>This sequence of tutorials explains how to create and interact with a competitor image.</summary>
 
 ### Tutorials in this sequence:
 * [Image Creation Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_make_competitor_image)

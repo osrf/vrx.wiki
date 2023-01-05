@@ -1,21 +1,27 @@
-# Virtual RobotX (VRX) Competition 2022
-This Wiki provides technical documentation and tutorials for participants in the VRX Competition 2022.
-* For programmatic information (schedule, registration, rules, technical guide, etc.) see the [VRX website](https://www.robotx.org/vrx-2022).
-* For competition-related questions and discussion, see the [VRX Competition 2022 forum](https://robonationforum.vbulletin.net/forum/robotx/-2022-virtual-robotx-competition).
-* For general information about the VRX Simulation Platform, see the [VRX simulation platform overview](https://github.com/osrf/vrx/wiki/platform_overview).
+# Welcome to the VRX Wiki
+This Wiki provides technical documentation and tutorials for the VRX Simulation Environment, as well as virtual events and competitions that the VRX environment supports.
 
-## [How to Participate](https://github.com/osrf/vrx/wiki/vrx_2022-overview)
-An overview of the three phases of the competition, including how to prepare for and submit solutions to each phase.
-## [Tutorials](https://github.com/osrf/vrx/wiki/tutorials)
-A set of tutorials to help you get started with VRX.
-## [Documentation](https://github.com/osrf/vrx/wiki/documentation)
-VRX documents, system requirements and theory of operation for Gazebo plugins. 
+## The VRX Simulation Environment
+As of Release 2.0, the VRX Simulation Environment now runs with Gazebo Sim and Ros 2 by default. This is the recommended starting point for new users, and the tutorials linked below assume this configuration.
 
-## Additional Resources
- * [The VRX issue tracker](https://github.com/osrf/vrx/issues) for submitting and following bugs, feature requests and enhancements
- * [VRX Software Changelog](https://github.com/osrf/vrx/blob/master/Changelog.md) for brief history of VRX development.
- * [Maritime RobotX Website (General information)](https://www.robotx.org/)
- * [Past Events](event_list) for archived Wiki pages related to previous events involving the VRX simulation platform.
+## VRX Classic
+Users who wish to maintain compatibility with Gazebo Classic and ROS 1 may do so by building against the `gazebo_classic` branch of this repository. 
+* [Click here to access the Wiki pages for VRX Classic.](https://github.com/osrf/vrx/wiki/VRX-Classic-Home)
+* **Important**: We will be transitioning the gazebo_classic branch from an officially supported branch to a community supported branch by Spring 2023.
+
+## Tutorials
+<details>
+<summary>How to use the VRX Simulation Environment.</summary>
+
+* [Install VRX](https://github.com/osrf/vrx/wiki/2023-installation.md)
+* [Run VRX](https://github.com/osrf/vrx/wiki/2023-running_vrx.md)
+* [Drive the WAM-V](https://github.com/osrf/vrx/wiki/2023-Teleop.md)
+* [Customize the WAM-V](https://github.com/osrf/vrx/wiki/2023-Customizing-the-WAM-V.md)
+* [Add Course Elements](https://github.com/osrf/vrx/wiki/2023-Adding-course-elements.md)
+* [Use the Acoustic Pinger](https://github.com/osrf/vrx/wiki/2023-Acoustic-pinger.md)
+* [Change Plugin Parameters](https://github.com/osrf/vrx/wiki/2023-Changing-plugin-parameters.md)
+
+</details>
 
 ## How to Cite
 

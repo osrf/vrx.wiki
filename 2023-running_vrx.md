@@ -4,7 +4,7 @@ This pages provides a description of the environment and demonstrates how to spa
 
 The entire Sydney International Regatta Centre, venue for the 2023 RobotX competition.
 
-![VRX](https://github.com/osrf/vrx/blob/master/images/sydney_regatta.png)
+![VRX](https://github.com/osrf/vrx/blob/main/images/sydney_regatta_gzsim.png)
 
 
 # Spawn Location

@@ -14,12 +14,12 @@ Users who wish to maintain compatibility with Gazebo Classic and ROS 1 may do so
 <summary>How to use the VRX Simulation Environment.</summary>
 
 * [Install VRX](https://github.com/osrf/vrx/wiki/2023-installation)
-* [Run VRX](https://github.com/osrf/vrx/wiki/2023-running_vrx.md)
-* [Drive the WAM-V](https://github.com/osrf/vrx/wiki/2023-Teleop.md)
-* [Customize the WAM-V](https://github.com/osrf/vrx/wiki/2023-Customizing-the-WAM-V.md)
-* [Add Course Elements](https://github.com/osrf/vrx/wiki/2023-Adding-course-elements.md)
-* [Use the Acoustic Pinger](https://github.com/osrf/vrx/wiki/2023-Acoustic-pinger.md)
-* [Change Plugin Parameters](https://github.com/osrf/vrx/wiki/2023-Changing-plugin-parameters.md)
+* [Run VRX](https://github.com/osrf/vrx/wiki/2023-running_vrx)
+* [Drive the WAM-V](https://github.com/osrf/vrx/wiki/2023-Teleop)
+* [Customize the WAM-V](https://github.com/osrf/vrx/wiki/2023-Customizing-the-WAM-V)
+* [Add Course Elements](https://github.com/osrf/vrx/wiki/2023-Adding-course-elements)
+* [Use the Acoustic Pinger](https://github.com/osrf/vrx/wiki/2023-Acoustic-pinger)
+* [Change Plugin Parameters](https://github.com/osrf/vrx/wiki/2023-Changing-plugin-parameters)
 
 </details>
 

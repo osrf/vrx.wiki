@@ -11,6 +11,6 @@ The entire Sydney International Regatta Centre, venue for the 2023 RobotX compet
 
 This can take some time due to size of the environment. The first time this world is launched, it will also download 3D models from the [vrx collection on Fuel](https://app.ignitionrobotics.org/OpenRobotics/fuel/collections/vrx)
 
-    ```sh
-    ros2 launch vrx_gz competition.launch.py world:=sydney_regatta
-    ```
+```sh
+ros2 launch vrx_gz competition.launch.py world:=sydney_regatta
+```

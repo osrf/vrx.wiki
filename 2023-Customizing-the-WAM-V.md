@@ -50,9 +50,9 @@ In addition, this script also makes sure that the requested thruster and compone
 
     Parameters Explained:
 
-    * `thruster_yaml`: input, the full path of the thruster YAML configuration file. If not given, uses the [default thruster yaml](https://github.com/osrf/vrx/blob/gazebosim/vrx_urdf/vrx_gazebo/config/wamv_config/example_thruster_config.yaml)
+    * `thruster_yaml`: input, the full path of the thruster YAML configuration file. If not given, uses the [default thruster yaml](https://github.com/osrf/vrx/blob/main/vrx_urdf/vrx_gazebo/config/wamv_config/example_thruster_config.yaml)
 
-    * `component_yaml`: input, the full path of the component YAML configuration file. If not given, uses the [default component yaml](https://github.com/osrf/vrx/blob/gazebosim/vrx_urdf/vrx_gazebo/config/wamv_config/example_component_config.yaml)
+    * `component_yaml`: input, the full path of the component YAML configuration file. If not given, uses the [default component yaml](https://github.com/osrf/vrx/blob/main/vrx_urdf/vrx_gazebo/config/wamv_config/example_component_config.yaml)
 
     * `wamv_target`: output, the full path to the WAM-V URDF, which will be generated
 
@@ -157,15 +157,15 @@ Look at the WAM-V in the Sydney Regatta Centre. It should have your new thruster
 
 As of December, 2022 there are 3 main compliance rules
 
-* All components must be contained within one of the component bounding boxes (details [here](https://github.com/osrf/vrx/blob/gazebosim/vrx_urdf/vrx_gazebo/config/wamv_config/component_compliance/bounding_boxes.yaml)). The image below shows the position of the bounding boxes as of July 15, 2021.
+* All components must be contained within one of the component bounding boxes (details [here](https://github.com/osrf/vrx/blob/main/vrx_urdf/vrx_gazebo/config/wamv_config/component_compliance/bounding_boxes.yaml)). The image below shows the position of the bounding boxes as of July 15, 2021.
 
 ![Sensor_Bounding_Boxes.png](images/944675456-Sensor_Bounding_Boxes.png)
 
-*  All thrusters must be contained within one of the thruster bounding boxes (details [here](https://github.com/osrf/vrx/blob/gazebosim/vrx_urdf/vrx_gazebo/config/wamv_config/thruster_compliance/bounding_boxes.yaml)). The image below shows the position of the bounding boxes as of July 15, 2021.
+*  All thrusters must be contained within one of the thruster bounding boxes (details [here](https://github.com/osrf/vrx/blob/main/vrx_urdf/vrx_gazebo/config/wamv_config/thruster_compliance/bounding_boxes.yaml)). The image below shows the position of the bounding boxes as of July 15, 2021.
 
 ![Thruster_Bounding_Boxes.png](images/3942344441-Thruster_Bounding_Boxes.png)
 
-* The number of each component and thruster in the configuration must be within the limit defined [here for components](https://github.com/osrf/vrx/blob/gazebosim/vrx_urdf/vrx_gazebo/config/wamv_config/component_compliance/numeric.yaml) and [here for thrusters](https://github.com/osrf/vrx/blob/gazebosim/vrx_urdf/vrx_gazebo/config/wamv_config/thruster_compliance/numeric.yaml). 
+* The number of each component and thruster in the configuration must be within the limit defined [here for components](https://github.com/osrf/vrx/blob/main/vrx_urdf/vrx_gazebo/config/wamv_config/component_compliance/numeric.yaml) and [here for thrusters](https://github.com/osrf/vrx/blob/main/vrx_urdf/vrx_gazebo/config/wamv_config/thruster_compliance/numeric.yaml). 
 
 * For thrusters, there can only be one thruster in each bounding box. This is to prevent stacking thrusters together in one location, which is physically infeasible.
 
@@ -179,11 +179,11 @@ Please note that if you call `generate_wamv.launch` on non-compliant configurati
 
 ## Supported Thrusters and Components
 
-Supported thrusters and components can be seen in [allowed thrusters](https://github.com/osrf/vrx/blob/gazebosim/vrx_urdf/vrx_gazebo/config/wamv_config/thruster_compliance/numeric.yaml) and [allowed components](https://github.com/osrf/vrx/blob/gazebosim/vrx_urdf/vrx_gazebo/config/wamv_config/component_compliance/numeric.yaml) (currently as of December, 2022 we have only one thruster type).
+Supported thrusters and components can be seen in [allowed thrusters](https://github.com/osrf/vrx/blob/main/vrx_urdf/vrx_gazebo/config/wamv_config/thruster_compliance/numeric.yaml) and [allowed components](https://github.com/osrf/vrx/blob/main/vrx_urdf/vrx_gazebo/config/wamv_config/component_compliance/numeric.yaml) (currently as of December, 2022 we have only one thruster type).
 
 ## Thrusters and Components Default and Required Parameters
 
-All components and thrusters have numerous parameters. As of December 2022, these include `name`, `prefix`, `position`, `orientation`, `x`, `y`, `z`, `R`, `P`, `Y`, `post_Y`, depending on the component or thruster. You can view the parameters for components [here](https://github.com/osrf/vrx/tree/gazebosim/vrx_urdf/wamv_gazebo/urdf/components) and the parameters for thrusters [here](https://github.com/osrf/vrx/tree/gazebosim/vrx_urdf/wamv_description/urdf/thrusters). 
+All components and thrusters have numerous parameters. As of December 2022, these include `name`, `prefix`, `position`, `orientation`, `x`, `y`, `z`, `R`, `P`, `Y`, `post_Y`, depending on the component or thruster. You can view the parameters for components [here](https://github.com/osrf/vrx/tree/main/vrx_urdf/wamv_gazebo/urdf/components) and the parameters for thrusters [here](https://github.com/osrf/vrx/tree/main/vrx_urdf/wamv_description/urdf/thrusters). 
 
 As of Dec 2022, you can click on `wamv_camera.xacro` and you will see:
 

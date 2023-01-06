@@ -46,5 +46,5 @@ You can activate the ball shooter with the `A` button.
 
 ### Notes for Logitech F310:
 If you are using the default configuration:
-* Make sure the [Mode light](http://support.logitech.com/en_my/article/21691?product=a0qi00000069ueWAAQ) is unlit.
+* Make sure the Mode light is unlit.
 * The switch on the bottom of the controller must be set to "D", not "X".

@@ -1,6 +1,6 @@
 ## Installation
 
-### Prerequsite
+### Prerequisite
 
 * Platform: Ubuntu 22.04 (Jammy)
 * Gazebo Garden

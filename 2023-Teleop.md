@@ -36,7 +36,7 @@ The gamepad drives the left and right thrusters directly - similar to a [differe
 * the left stick up/down axis (axis 1) is mapped to the left thruster forward/reverse,
 * the right stick up/down axis (axis 3) is mapped to the right thruster forward/reverse,
 * the left stick left/right axis (axis 2) is mapped to rotating the left thruster clockwise/counter-clockwise,
-* the right stick left/right axis (axis 4) is mapped to rotating the right thruster clockwise/counter-clockwise,\.
+* the right stick left/right axis (axis 4) is mapped to rotating the right thruster clockwise/counter-clockwise.
   
 Therefore, pushing both sticks forward should cause the WAM-V to drive forward.
 

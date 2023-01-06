@@ -23,7 +23,7 @@ To enable teleoperation using a gamepad, run:
 ros2 launch vrx_gz usv_joy_teleop.py
 ```
 
-The gamepad drives the left and right thrusters directly - similar to a [differential drive wheeled robot](http://planning.cs.uiuc.edu/node659.html).
+The gamepad drives the left and right thrusters directly - similar to a [differential drive wheeled robot](https://en.wikipedia.org/wiki/Differential_wheeled_robot).
 
 You should press the `LB` button while commanding the WAM-V (dead man's switch).
 The left stick up/down axis is mapped to the left thruster forward/reverse,

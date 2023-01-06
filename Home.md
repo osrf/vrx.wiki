@@ -13,7 +13,7 @@ Users who wish to maintain compatibility with Gazebo Classic and ROS 1 may do so
 <details>
 <summary>How to use the VRX Simulation Environment.</summary>
 
-* [Install VRX](https://github.com/osrf/vrx/wiki/2023-installation.md)
+* [Install VRX](https://github.com/osrf/vrx/wiki/2023-installation)
 * [Run VRX](https://github.com/osrf/vrx/wiki/2023-running_vrx.md)
 * [Drive the WAM-V](https://github.com/osrf/vrx/wiki/2023-Teleop.md)
 * [Customize the WAM-V](https://github.com/osrf/vrx/wiki/2023-Customizing-the-WAM-V.md)

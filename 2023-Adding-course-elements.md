@@ -68,7 +68,7 @@ Let's add a buoy into the world to make an obstacle to avoid. Put these lines be
 </include>
 ```
 
-### Running vrx_gazebo with a custom world
+### Running vrx with a custom world
 Now that you have created a new world file, you can launch the simulation again with this world:
 
 First, update the `GZ_SIM_RESOURCE_PATH` environment variable to let Gazebo know that there's a new directory containing world files:

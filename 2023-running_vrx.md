@@ -6,6 +6,14 @@ The entire Sydney International Regatta Centre, venue for the 2023 RobotX compet
 
 ![VRX](https://github.com/osrf/vrx/blob/main/images/sydney_regatta_gzsim.png)
 
+# Set `PYTHONPATH` environment variable
+```
+export PYTHONPATH=$PYTHONPATH:<YOUR_GAZEBO_WS>/install/lib/python
+```
+Here's an example:
+```
+export PYTHONPATH=$PYTHONPATH:/home/caguero/garden_ws/install/lib/python
+```
 
 # Spawn Location
 

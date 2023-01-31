@@ -19,7 +19,7 @@ See Installation instructions for:
     ```
     mkdir -p ~/vrx_ws/src
     cd ~/vrx_ws/src
-    git clone https://github.com/osrf/vrx.git -b gazebosim
+    git clone https://github.com/osrf/vrx.git
     ```
 
 1. Clone the `ros_gz` repository and check out the `humble` branch

@@ -26,7 +26,7 @@ Run the `update_sea_state_param.sh` script with the following parameters:
 ./update_sea_state_params.sh 0.8 5.0 "-20000 0 0"
 ```
 
-This command will set the `wavefield/wave/gain` parameters to `0.8` (from the default `0.3`) and will enable some wind in the -X direction.
+This command will set the `<wavefield><wave><gain>` parameters to `0.8` (from the default `0.3`) and will enable some wind in the -X direction.
 
 Compile your workspace:
 ```

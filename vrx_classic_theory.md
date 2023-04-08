@@ -2,7 +2,7 @@
 
 ## Current Models
 
-The most up to date description of the environmental model and vehicle model used in VRX Classic can be found in our paper [Toward Maritime Robotic Simulation in Gazebo](https://wiki.nps.edu/display/BB/Publications?preview=/1173263776/1173263778/PID6131719.pdf)
+The most up to date description of the environmental model and vehicle model used in VRX Classic can be found in our paper [Toward Maritime Robotic Simulation in Gazebo](https://wiki.nps.edu/display/BB/Publications?preview=/1173263776/1173263778/PID6131719.pdf).
 
 ## Previous Models
 

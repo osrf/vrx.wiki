@@ -6,7 +6,7 @@
 
 ## VRX Simulation Platform Information
 1. [System Requirements](https://github.com/osrf/vrx/wiki/system_requirements)
-2. [Gazebo Plugins](https://github.com/osrf/vrx/wiki/vrx_theory): Description of environmental and model plugins used in VRX
+2. [Gazebo Plugins](https://github.com/osrf/vrx/wiki/vrx_classic_theory): Description of environmental and model plugins used in VRX
 3. [VRX conventions](https://github.com/osrf/vrx/wiki/frame_conventions): Coordinate conventions used in VRX, etc.
 
 ## How to cite VRX

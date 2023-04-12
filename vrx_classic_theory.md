@@ -1,10 +1,6 @@
 # Theory of Operation for VRX Classic
 
-## Current Models
-
 The most up to date description of the environmental model and vehicle model used in VRX Classic can be found in our paper [Toward Maritime Robotic Simulation in Gazebo](https://wiki.nps.edu/display/BB/Publications?preview=/1173263776/1173263778/PID6131719.pdf).
-
-## Previous Models
 
 The models used in earlier versions of the simulation are captured in the following documents:
 * https://github.com/bsb808/robotx_docs/blob/master/theoryofoperation/theory_of_operation.pdf

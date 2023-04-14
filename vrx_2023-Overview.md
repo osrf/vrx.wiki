@@ -22,13 +22,13 @@ The main event. Teams submit their finished solutions and receive scores and fin
 
 ## Test your solution
 * Before you submit, [validate your solution](https://github.com/osrf/vrx/wiki/vrx_2022-validation)\* to make sure it passes simple sanity checks.
-* As you develop your solution, we strongly recommend you [evaluate it](https://github.com/osrf/vrx/wiki/vrx_2022-testing) by running a local copy of the VRX server to see your scores for various tasks.
+* As you develop your solution, we strongly recommend you [evaluate it](https://github.com/osrf/vrx/wiki/vrx_2022-testing)\* by running a local copy of the VRX server to see your scores for various tasks.
 
 ## Submit your solution
-* [Submission process](https://github.com/osrf/vrx/wiki/submission_process): 
+* [Submission process](https://github.com/osrf/vrx/wiki/submission_process)\*: 
 How to submit your solution for a phase.
 
 ## See how you did 
  * We will post results and lessons learned from each phase when they become available.
- * [Download logs](https://github.com/osrf/vrx/wiki/download_logs): 
+ * [Download logs](https://github.com/osrf/vrx/wiki/download_logs)\*: 
 How to download your log files after a phase has been completed.

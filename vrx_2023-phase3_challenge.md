@@ -17,7 +17,7 @@ For the evaluation of your Phase 3 submissions, the solutions will be run throug
 
 ## Submission process
 To submit an entry, you must do the following:
-* [Define compliant thruster and component configurations for your WAMV.](https://github.com/osrf/vrx/wiki/tutorials-thruster_component_config)
+* [Define compliant thruster and component configurations for your WAMV.](https://github.com/osrf/vrx/wiki/2023-Customizing-the-WAM-V)
 * Create a solution to one or more tasks.
 * [Create a Docker image containing your solution upload it to Docker Hub.](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image)
 * Create the required files described in the submission format section (below);

@@ -1,9 +1,9 @@
 # Phase 3 - VRX Challenge
-The process and content of the Phase 3 will be very similar to the [Phase 2: Dress Rehearsal](https://github.com/osrf/vrx/wiki/vrx_2022-phase2_dress_rehearsal).
+The process and content of the Phase 3 will be very similar to the [Phase 2: Dress Rehearsal](https://github.com/osrf/vrx/wiki/vrx_2023-phase2_dress_rehearsal).
 
 ## What to expect
 
-* The VRX 2022 Task Descriptions and Technical Guide, available at the [VRX 2022 Competition website](https://robotx.org/programs/vrx-competition-2022/), contain all the details about the tasks and about the environmental envelope expected in the unseen competition scenarios.
+* The VRX 2023 Task Descriptions and Technical Guide, available at the [VRX 2023 Competition website](https://robotx.org/programs/vrx-competition-2023/), contain all the details about the tasks and about the environmental envelope expected in the unseen competition scenarios.
 * Just as in Phase 2, team performance will be assessed by running the team submission on multiple trials of each task, where each trial instantiates a specific task scenario consistent with the general task description.
 * The submission process will be the same as Phase 2.
 

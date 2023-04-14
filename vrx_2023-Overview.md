@@ -1,7 +1,7 @@
 # How to Participate in VRX 2023
 The VRX 2023 Competition will be run using the VRX simulation environment, and will take place in three phases. This page provides a technical walkthrough of the steps required to participate in the competition. 
 
-#### Note
+#### Note:
 Links marked with a \* are still being updated for VRX 2023; thanks for your patience.
 
 ## Get Ready
@@ -21,7 +21,7 @@ A test run of the competition. Teams submit preliminary solutions and get to see
 The main event. Teams submit their finished solutions and receive scores and final rankings.
 
 ## Test your solution
-* Before you submit, [validate your solution](https://github.com/osrf/vrx/wiki/vrx_2022-validation) to make sure it passes simple sanity checks.
+* Before you submit, [validate your solution](https://github.com/osrf/vrx/wiki/vrx_2022-validation)<sup>\*</sup> to make sure it passes simple sanity checks.
 * As you develop your solution, we strongly recommend you [evaluate it](https://github.com/osrf/vrx/wiki/vrx_2022-testing) by running a local copy of the VRX server to see your scores for various tasks.
 
 ## Submit your solution

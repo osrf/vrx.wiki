@@ -5,7 +5,7 @@
 * [VRX 2022 Competition Technical Guide Version 1.1](https://robonation.org/app/uploads/sites/2/2021/11/VRX2022_Technical-Guide_v1.1.pdf)
 
 ## VRX Simulation Platform Information
-1. [System Requirements](https://github.com/osrf/vrx/wiki/system_requirements)
+1. [System Requirements](https://github.com/osrf/vrx/wiki/system_requirements_classic)
 2. [Gazebo Plugins](https://github.com/osrf/vrx/wiki/vrx_classic_theory): Description of environmental and model plugins used in VRX
 3. [VRX conventions](https://github.com/osrf/vrx/wiki/frame_conventions): Coordinate conventions used in VRX, etc.
 

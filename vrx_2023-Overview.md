@@ -1,5 +1,5 @@
 # How to Participate in VRX 2023
-The VRX 2023 Competition will be run using the VRX simulation environment, and will take place in three phases. This page provides a technical walkthrough of the steps required to participate in the competition. 
+The VRX 2023 Competition will be run using the VRX simulation environment, and will take place in three phases. This page provides a technical walkthrough of the steps required to participate in the competition. (Note: links marked with a \* are still being updated for VRX 2023; thanks for your patience.)
 
 ## Get Ready
 * Visit the [VRX Competition 2023 website](https://robotx.org/vrx-2023) to read about the competition tasks, rules, scoring and deadlines.

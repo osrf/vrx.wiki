@@ -1,18 +1,20 @@
-# System Requirements for Running VRX #
+# System Requirements for Running VRX Classic
 
 ## Recommended system setup
 
-### Hardware ###
+### Hardware
 
-In order to run VRX we recommend your computing hardware has:
+In order to run VRX we recommend the following minimum hardware:
 
 - Modern multi-core CPU, e.g. Intel Core i5
 - 8 Gb of RAM
-- Discrete Graphics Card, e.g. Nvidia GTX 650
+- Nvidia Graphics Card, e.g. Nvidia GTX 650
 
-The system will run without the GPU, but the Gazebo simulation will run much faster (should run in real-time) with access to a GPU.  Without a GPU the simulation is likely to run slower than real-time.
+Though other hardware configurations may be possible, we only offer official support for systems meeting the above specifications.
 
-### Software ###
+The system can be run without a dedicated GPU, but the Gazebo simulation will run much faster (should run in real-time) with access to a GPU.  Without a GPU the simulation is likely to run significantly slower than real-time.
+
+### Software
 
 The [system setup tutorials](https://github.com/osrf/vrx/wiki/tutorials) provide instructions for installing this environment directly on your host computer or by using a Docker container.
 

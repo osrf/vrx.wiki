@@ -26,9 +26,9 @@ We expect to receive a single file from each competitor:
 ## Important dates
 | Date                           | Description                            |
 |--------------------------------|----------------------------------------|
-| 2023, September 5, 23:59 PST   | Deadline for submitting your video     |
-| 2023, September 6, 23:59 PST   | Deadline for submitting a correction   |
-| 2023, September 7              | Results published                      |
+| 2023, September 4, 23:59 PST   | Deadline for submitting your video     |
+| 2023, September 5, 23:59 PST   | Deadline for submitting a correction   |
+| 2023, September 6              | Results published                      |
 
 Note on submitting a correction: We allocate an extra day in the schedule for fixing any problems related with the content of `video_link.txt` (e.g.: A typo writing the URL of the video). Teams are not allowed to modify the video after the initial video submission deadline.
 

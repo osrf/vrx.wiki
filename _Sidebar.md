@@ -1,6 +1,6 @@
 [Home](https://github.com/osrf/vrx/wiki)
 
-[VRX Competition 2022](https://github.com/osrf/vrx/wiki/vrx_2022-overview)
+[VRX Competition 2023](https://github.com/osrf/vrx/wiki/vrx_2023-overview)
 
 [Tutorials](https://github.com/osrf/vrx/wiki/tutorials)
 

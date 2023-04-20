@@ -1,4 +1,6 @@
-# Docking Details #
+**Note: This tutorial describes the docking process for VRX 2020. An update for VRX 2023 is coming soon.**
+
+# Docking Details
 
 Docking is a fundamental capability that is used for both Task 5 (Dock) and Task 6 (Scan-and-Dock) of VRX.  This tutorial is meant to describe some of the details of how docking is evaluated by the VRX software to help teams develop and debug.
 

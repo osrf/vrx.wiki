@@ -13,6 +13,11 @@ See Installation instructions for:
 
 
 ### Installation from Source
+1. Open a terminal and source your ROS 2 installation.
+
+   ```
+   source /opt/ros/humble/setup.bash
+   ```
 
 1. Create a colcon workspace and clone the vrx repository
 

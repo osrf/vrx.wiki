@@ -48,7 +48,7 @@ See Installation instructions for:
     sudo apt install python3-sdformat13
     ```
 
-### Source your environment.
+### Setting up your environment
 Now that you've built your environment, you will need to source the setup script before you can do anything with it. From the root of your workspace, run:
 ```
 . install/setup.bash

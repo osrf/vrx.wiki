@@ -53,4 +53,4 @@ Now that you've built your environment, you will need to source the setup script
 ```
 . install/setup.bash
 ``` 
-(Note that, in general, you always need to perform this step when working with ROS and ROS 2 workspaces. It's worth an extra reminder because forgetting to source the environment is one of the most common mistakes among new users.)
+(Note that, in general, you always need to perform this step when working with ROS and ROS 2 workspaces. Forgetting to source the environment is one of the most common mistakes among new users.)

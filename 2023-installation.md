@@ -49,8 +49,8 @@ See Installation instructions for:
     ```
 
 ### Source your environment.
-Now that you've built your environment, you will need to source the setup script before you can use it. From the root of your workspace, run:
+Now that you've built your environment, you will need to source the setup script before you can do anything with it. From the root of your workspace, run:
 ```
 . install/setup.bash
 ``` 
-(Note that, in general, you always need to perform this step when working with ROS and ROS 2 workspaces. Forgetting to source the environment is one of the most common mistakes among new users.)
+Note that, in general, you always need to perform this step when working with ROS and ROS 2 workspaces. Forgetting to source the environment is one of the most common mistakes among new users. If you're new to ROS 2 workspaces, you may find [this tutorial](https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools/Configuring-ROS2-Environment.html) helpful.

@@ -47,3 +47,10 @@ See Installation instructions for:
     ```
     sudo apt install python3-sdformat13
     ```
+
+### Source your environment.
+Now that you've built your environment, you will need to source the setup script before you can use it. From the root of your workspace, run:
+```
+. install/setup.bash
+``` 
+(Note that, in general, you always need to perform this step when working with ROS and ROS 2 workspaces. It's worth an extra reminder because forgetting to source the environment is one of the most common mistakes among new users.)

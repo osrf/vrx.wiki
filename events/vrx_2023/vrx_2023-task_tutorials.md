@@ -13,7 +13,7 @@ After launch, e.g., `ros2 launch vrx_gz competition.launch.py world:=sydney_rega
 shore, as shown:
 
 TODO: Update image for 2023
-![Initial position of WAM-V for VRX 2023](images/vrx_2022_initial.png)
+![Initial position of WAM-V for VRX 2023](images/vrx_2023_initial.png)
 
 Additional course elements will vary from task to task.
 

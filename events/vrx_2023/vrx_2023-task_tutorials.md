@@ -12,7 +12,6 @@ For each of the individual tasks in the 2023 VRX competition we provide examples
 After launch, e.g., `ros2 launch vrx_gz competition.launch.py world:=sydney_regatta`, all examples given below should begin with the wamv floating on the water near the
 shore, as shown:
 
-TODO: Update image for 2023
 ![Initial position of WAM-V for VRX 2023](images/vrx_2023_initial.png)
 
 Additional course elements will vary from task to task.

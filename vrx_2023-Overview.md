@@ -30,5 +30,5 @@ How to submit your solution for a phase.
 
 ## See how you did 
  * We will post results and lessons learned from each phase when they become available.
- * [Download logs](https://github.com/osrf/vrx/wiki/download_logs)\*: 
+ * [Download logs](https://github.com/osrf/vrx/wiki/download_logs): 
 How to download your log files after a phase has been completed.

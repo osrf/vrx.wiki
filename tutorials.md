@@ -20,8 +20,11 @@ Tutorials for modifying the VRX environment or the WAM-V platform.
 Diagnosing and fixing common problems with VRX.
 
 ## Tutorials for Specific VRX Events
+### [VRX Competition 2022](https://github.com/osrf/vrx/wiki/vrx_2023-task_tutorials)
+A breakdown of tasks for the upcoming VRX Competition.
+
 ### [VRX Competition 2022](https://github.com/osrf/vrx/wiki/vrx_2022-task_tutorials)
-A breakdown of tasks for the upcoming VRX Competition. 
+Archived tutorials for tasks from VRX 2022. 
 
 ### [RobotX Interactive Forum 2019](https://github.com/osrf/vrx/wiki/rxi_2019-overview)
 Overview and walk through of the hackathon challenge hosted in Singapore 2019.

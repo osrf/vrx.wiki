@@ -8,7 +8,7 @@ We recommend following the tutorials in numerical order as each one builds off t
 
 ### Getting Started
 <details>
-<summary>How to install and run VRX.</summary>
+<summary>### How to install and run VRX.</summary>
 * [Install VRX](https://github.com/osrf/vrx/wiki/2023-installation)
 * [Run VRX](https://github.com/osrf/vrx/wiki/2023-running_vrx)
 </details>

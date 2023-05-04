@@ -7,14 +7,15 @@ We recommend following the tutorials in numerical order as each one builds off t
 ## Introduction to the VRX Simulation Environment
 
 <details>
-<summary>Getting Started</summary>
+<summary>Getting Started with VRX</summary>
+
 * [Install VRX](https://github.com/osrf/vrx/wiki/2023-installation)
 * [Run VRX](https://github.com/osrf/vrx/wiki/2023-running_vrx)
 </details>
 
-### Getting Around
 <details>
-<summary>Using the VRX Environment</summary>
+<summary>Getting Around the VRX Environment</summary>
+
 * [Drive the WAM-V](https://github.com/osrf/vrx/wiki/2023-Teleop)
 * Thruster Articulation
 * [Add Course Elements](https://github.com/osrf/vrx/wiki/2023-Adding-course-elements)
@@ -22,21 +23,21 @@ We recommend following the tutorials in numerical order as each one builds off t
 * Visualize with Rviz
 </details>
 
-### Customize the WAMV (Beginner)
 <details>
-<summary></summary>
+<summary>Customizing the WAMV (Beginner) </summary>
+
 * [Customize Thruster and Component Configuration](https://github.com/osrf/vrx/wiki/2023-Customizing-the-WAM-V)
 </details>
 
-### Customize the WAMV (Intermediate)
 <details>
-<summary></summary>
+<summary>Customizing the WAMV (Intermediate) </summary>
+
 * Customize Dynamics and Propulsion Characteristics
 </details>
 
-### Customize the Environment
 <details>
-<summary></summary>
+<summary>Customizing Environmental Factors</summary>
+
 * [Change Plugin Parameters](https://github.com/osrf/vrx/wiki/2023-Changing-plugin-parameters)
 </details>
 

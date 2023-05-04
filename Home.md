@@ -9,19 +9,8 @@ Users who wish to maintain compatibility with Gazebo Classic and ROS 1 may do so
 * [Click here to access the Wiki pages for VRX Classic.](https://github.com/osrf/vrx/wiki/VRX-Classic-Home)
 * **Important**: We will be transitioning the `gazebo_classic` branch from an officially supported branch to a community supported branch by Spring 2023.
 
-## Tutorials
-<details>
-<summary>How to use the VRX Simulation Environment.</summary>
-
-* [Install VRX](https://github.com/osrf/vrx/wiki/2023-installation)
-* [Run VRX](https://github.com/osrf/vrx/wiki/2023-running_vrx)
-* [Drive the WAM-V](https://github.com/osrf/vrx/wiki/2023-Teleop)
-* [Customize the WAM-V](https://github.com/osrf/vrx/wiki/2023-Customizing-the-WAM-V)
-* [Add Course Elements](https://github.com/osrf/vrx/wiki/2023-Adding-course-elements)
-* [Use the Acoustic Pinger](https://github.com/osrf/vrx/wiki/2023-Acoustic-pinger)
-* [Change Plugin Parameters](https://github.com/osrf/vrx/wiki/2023-Changing-plugin-parameters)
-
-</details>
+## [Tutorials](https://github.com/osrf/vrx/wiki/tutorials)
+How to use the VRX Simulation Environment.
 
 ## How to Cite
 

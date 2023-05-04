@@ -8,14 +8,14 @@ We recommend following the tutorials in numerical order as each one builds off t
 
 ### Getting Started
 <details>
-<summary></summary>
+<summary>How to install and run VRX.</summary>
 * [Install VRX](https://github.com/osrf/vrx/wiki/2023-installation)
 * [Run VRX](https://github.com/osrf/vrx/wiki/2023-running_vrx)
 </details>
 
 ### Getting Around
 <details>
-<summary></summary>
+<summary>Using the VRX Environment</summary>
 * [Drive the WAM-V](https://github.com/osrf/vrx/wiki/2023-Teleop)
 * Thruster Articulation
 * [Add Course Elements](https://github.com/osrf/vrx/wiki/2023-Adding-course-elements)

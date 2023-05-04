@@ -4,20 +4,25 @@ We recommend following the tutorials in numerical order as each one builds off t
 
 ## Introduction to the VRX Simulation Environment
 
-### [System Setup](https://github.com/osrf/vrx/wiki/system_setup_tutorials)
-Guides for configuring your personal PC and installing software for VRX.  
+### Getting Started
+* [Install VRX](https://github.com/osrf/vrx/wiki/2023-installation)
+* [Run VRX](https://github.com/osrf/vrx/wiki/2023-running_vrx)
 
-### [Example Environments](https://github.com/osrf/vrx/wiki/environments_tutorials)
-These tutorials illustrate bringing up example environments within Gazebo as a starting point for development.
+### Getting Around
+* [Drive the WAM-V](https://github.com/osrf/vrx/wiki/2023-Teleop)
+* Thruster Articulation
+* [Add Course Elements](https://github.com/osrf/vrx/wiki/2023-Adding-course-elements)
+* [Use the Acoustic Pinger](https://github.com/osrf/vrx/wiki/2023-Acoustic-pinger)
+* Visualize with Rviz
 
-### [VRX Interfaces](https://github.com/osrf/vrx/wiki/vrx_api_tutorials)
-How to connect to the VRX API for tasks like driving and interacting with components, such as sensors and the ball shooter.
+### Customize the WAMV (Beginner)
+* [Customize Thruster and Component Configuration](https://github.com/osrf/vrx/wiki/2023-Customizing-the-WAM-V)
 
-### [Customizing VRX](https://github.com/osrf/vrx/wiki/customizing_vrx_tutorials)
-Tutorials for modifying the VRX environment or the WAM-V platform.
+### Customize the WAMV (Intermediate)
+* Customize Dynamics and Propulsion Characteristics*
 
-### [Troubleshooting](https://github.com/osrf/vrx/wiki/Troubleshooting)
-Diagnosing and fixing common problems with VRX.
+### Customize the Environment
+* [Change Plugin Parameters](https://github.com/osrf/vrx/wiki/2023-Changing-plugin-parameters)
 
 ## Tutorials for Specific VRX Events
 ### [VRX Competition 2023](https://github.com/osrf/vrx/wiki/vrx_2023-task_tutorials)

@@ -1,3 +1,5 @@
+[Note: Under construction. Thanks for your patience as we update these tutorials for VRX 2.0.0+. Tutorials listed below without links are not yet finished.]
+
 # Tutorials
 
 We recommend following the tutorials in numerical order as each one builds off the last. At the end of these tutorials you will be familiar with Gazebo, ROS, and how to use VRX. 

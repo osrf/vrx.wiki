@@ -12,9 +12,6 @@ Users who wish to maintain compatibility with Gazebo Classic and ROS 1 may do so
 * [Click here to access the Wiki pages for VRX Classic.](https://github.com/osrf/vrx/wiki/VRX-Classic-Home)
 * **Important**: We will be transitioning the `gazebo_classic` branch from an officially supported branch to a community supported branch by Spring 2023.
 
-> **Note**
-> This is a note
-
 ## How to Cite
 
 If you use the VRX simulation in your work, please cite our summary publication, "Toward Maritime Robotic Simulation in Gazebo".

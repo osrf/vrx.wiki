@@ -11,4 +11,4 @@ Clone the vrx source repository:
 git clone https://github.com/osrf/vrx -b gazebo_classic
 ```
 
-## Next: [Build the VRX Simulation Platform](https://github.com/osrf/vrx/wiki/vrx_build_test_tutorial)
+## Next: [Build the VRX Simulation Platform](https://github.com/osrf/vrx/wiki/vrx_classic_build_test_tutorial)

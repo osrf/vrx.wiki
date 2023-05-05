@@ -19,5 +19,5 @@ Set up a Docker container with the necessary dependencies.
 ## Step 2: [Create your Workspace and Get the Code](https://github.com/osrf/vrx/wiki/vrx_create_workspace)
 Set up a simple ROS workspace and get a copy of the VRX Simulation Environment source code.
 
-## Step 3: [Build the VRX Simulation Platform](https://github.com/osrf/vrx/wiki/vrx_build_test_tutorial)
+## Step 3: [Build the VRX Simulation Platform](https://github.com/osrf/vrx/wiki/vrx_classic_build_test_tutorial)
 After completing either Option A or B above, follow this tutorial to build and run the VRX software itself.

@@ -4,7 +4,7 @@ We recommend following the tutorials in numerical order as each one builds off t
 
 ## Introduction to the VRX Simulation Environment
 
-### [System Setup](https://github.com/osrf/vrx/wiki/system_setup_tutorials)
+### [System Setup](https://github.com/osrf/vrx/wiki/vrx_classic_system_setup_tutorials)
 Guides for configuring your personal PC and installing software for VRX.  
 
 ### [Example Environments](https://github.com/osrf/vrx/wiki/vrx_classic_environments_tutorials)

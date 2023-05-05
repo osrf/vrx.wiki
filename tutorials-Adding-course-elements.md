@@ -2,7 +2,7 @@
 The vrx_gazebo package has a basic RobotX course with water, sky, coastline, and some of the challenges in fixed positions. It is easy to create your own static course or even add new challenges into a running simulation.
 
 ## Prerequisites
-This guide assumes you already have installed ROS and the vrx packages as covered in the [setup instructions](https://github.com/osrf/vrx/wiki/system_setup_tutorials).
+This guide assumes you already have installed ROS and the vrx packages as covered in the [setup instructions](https://github.com/osrf/vrx/wiki/vrx_classic_system_setup_tutorials).
 
 ***
 ## Creating a world file

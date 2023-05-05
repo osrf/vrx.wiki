@@ -8,7 +8,7 @@ Follow-on tutorials describe how to customize this base for particular vehicle a
 
 # Setup
 
-Please make sure you've followed the [System Setup Tutorial](https://github.com/osrf/vrx/wiki/system_setup_tutorials) and installed the VRX simulation platform before running this tutorial.
+Please make sure you've followed the [System Setup Tutorial](https://github.com/osrf/vrx/wiki/vrx_classic_system_setup_tutorials) and installed the VRX simulation platform before running this tutorial.
 
 # Run instructions
 

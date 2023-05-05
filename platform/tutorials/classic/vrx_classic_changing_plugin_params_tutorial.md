@@ -19,6 +19,6 @@ This tutorial describes the organization of the base parameter files in this rep
 
 ## Examples
 These tutorials walk through examples for changing parameters of major environmental factors.
-### [Changing the Wind](https://github.com/osrf/vrx/wiki/changing_wind_params_tutorial)
+### [Changing the Wind](https://github.com/osrf/vrx/wiki/vrx_classic_changing_wind_params_tutorial)
 ### [Changing the Wave Field](https://github.com/osrf/vrx/wiki/vrx_classic_changing_wave_params_tutorial)
 ### [Changing Fog and Ambient Lighting](https://github.com/osrf/vrx/wiki/vrx_classic_changing_visual_params_tutorial)

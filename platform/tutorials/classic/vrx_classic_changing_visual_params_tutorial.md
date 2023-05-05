@@ -33,5 +33,5 @@ For example, the scene block below adds fog to the environment:
 * To alter the fog and ambient lighting in Sand Island world, edit `vrx_2019/worlds/sandisland.xacro` instead.
 
 ## See also:
-### [Changing the Wind](https://github.com/osrf/vrx/wiki/changing_wind_params_tutorial)
+### [Changing the Wind](https://github.com/osrf/vrx/wiki/vrx_classic_changing_wind_params_tutorial)
 ### [Changing the Wave Field](https://github.com/osrf/vrx/wiki/vrx_classic_changing_wave_params_tutorial)

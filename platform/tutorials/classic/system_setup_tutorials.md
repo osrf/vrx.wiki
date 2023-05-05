@@ -9,7 +9,7 @@ Set up your host machine as your development environment.
 * This involves installing all dependencies directly on the host itself.
 * This is the simplest option provided you are willing to set up your machine to use the specific version of Ubuntu/ROS/Gazebo listed in the [System Requirements](https://github.com/osrf/vrx/wiki/system_requirements).
 
-### Option B: [Use a Docker Image](https://github.com/osrf/vrx/wiki/docker_install_tutorial)
+### Option B: [Use a Docker Image](https://github.com/osrf/vrx/wiki/vrx_classic_docker_install_tutorial)
 Set up a Docker container with the necessary dependencies. 
 * This involves installing Docker, then installing dependencies into a Docker image.
 * The image functions like a lightweight virtual machine that allows you to build and run VRX. 

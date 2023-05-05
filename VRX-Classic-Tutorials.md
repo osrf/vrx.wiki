@@ -13,7 +13,7 @@ These tutorials illustrate bringing up example environments within Gazebo as a s
 ### [VRX Interfaces](https://github.com/osrf/vrx/wiki/vrx_api_tutorials)
 How to connect to the VRX API for tasks like driving and interacting with components, such as sensors and the ball shooter.
 
-### [Customizing VRX](https://github.com/osrf/vrx/wiki/customizing_vrx_tutorials)
+### [Customizing VRX](https://github.com/osrf/vrx/wiki/vrx_classic_customizing_vrx_tutorials)
 Tutorials for modifying the VRX environment or the WAM-V platform.
 
 ### [Troubleshooting](https://github.com/osrf/vrx/wiki/Troubleshooting)

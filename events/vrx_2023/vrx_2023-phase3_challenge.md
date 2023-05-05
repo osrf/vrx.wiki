@@ -17,7 +17,7 @@ For the evaluation of your Phase 3 submissions, the solutions will be run throug
 
 ## Submission process
 To submit an entry, you must do the following:
-* [Define compliant thruster and component configurations for your WAMV.](https://github.com/osrf/vrx/wiki/2023-Customizing-the-WAM-V)
+* [Define compliant thruster and component configurations for your WAMV.](https://github.com/osrf/vrx/wiki/Customizing-the-WAM-V)
 * Create a solution to one or more tasks.
 * [Create a Docker image containing your solution upload it to Docker Hub.](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image)
 * Create the required files described in the submission format section (below);
@@ -27,8 +27,8 @@ To submit an entry, you must do the following:
 We expect to receive three files from each competitor prior to this event: 
 
 * `dockerhub_image.txt`: Contains the name of the image to be pulled from DockerHub. 
-* `thruster_config.yaml`: Defines the WAM-V thruster configuration ([see tutorial for examples](https://github.com/osrf/vrx/wiki/2023-Customizing-the-WAM-V)).
-* `component_config.yaml`: Defines the WAM-V component configuration ([see tutorial for examples](https://github.com/osrf/vrx/wiki/2023-Customizing-the-WAM-V)).
+* `thruster_config.yaml`: Defines the WAM-V thruster configuration ([see tutorial for examples](https://github.com/osrf/vrx/wiki/Customizing-the-WAM-V)).
+* `component_config.yaml`: Defines the WAM-V component configuration ([see tutorial for examples](https://github.com/osrf/vrx/wiki/Customizing-the-WAM-V)).
 
 **Important**: If you're using a private DockerHub repository, please grant access to the `virtualrobotx` DockerHub user. Otherwise we will not be able to evaluate your submission.
 

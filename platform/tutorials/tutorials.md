@@ -26,7 +26,7 @@ We recommend following the tutorials in numerical order as each one builds off t
 <details>
 <summary>Customizing the WAMV (Beginner) </summary>
 
-* [Customize Thruster and Component Configuration](https://github.com/osrf/vrx/wiki/2023-Customizing-the-WAM-V)
+* [Customize Thruster and Component Configuration](https://github.com/osrf/vrx/wiki/Customizing-the-WAM-V)
 </details>
 
 <details>

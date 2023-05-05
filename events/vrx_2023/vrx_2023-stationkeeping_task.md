@@ -36,4 +36,4 @@ ros2 topic echo /vrx/stationkeeping/mean_pose_error
 
 ### Notes:
 <!--* Further details on scoring can be found by exploring the `stationkeeping_scoring_plugin` found [here](https://github.com/osrf/vrx/blob/main/vrx_gz/src/StationkeepingScoringPlugin.hh). -->
-* To customize your WAM-V sensor and thruster configurations, see [this tutorial](https://github.com/osrf/vrx/wiki/2023-Customizing-the-WAM-V)
+* To customize your WAM-V sensor and thruster configurations, see [this tutorial](https://github.com/osrf/vrx/wiki/Customizing-the-WAM-V)

@@ -6,7 +6,7 @@ This Wiki provides technical documentation and tutorials for participants in the
 
 ## [How to Participate](https://github.com/osrf/vrx/wiki/vrx_2022-overview)
 An overview of the three phases of the competition, including how to prepare for and submit solutions to each phase.
-## [Tutorials](https://github.com/osrf/vrx/wiki/tutorials)
+## [Tutorials](https://github.com/osrf/vrx/wiki/VRX-Classic-Tutorials)
 A set of tutorials to help you get started with VRX.
 ## [Documentation](https://github.com/osrf/vrx/wiki/documentation)
 VRX documents, system requirements and theory of operation for Gazebo plugins. 

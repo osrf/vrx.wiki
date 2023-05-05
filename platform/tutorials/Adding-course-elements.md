@@ -2,7 +2,7 @@
 VRX has a basic set of worlds with water, sky, coastline, and some of the RobotX elements in fixed positions. It is easy to create your own static course or even add new elements into a running simulation.
 
 ## Prerequisites
-This guide assumes you already have installed ROS 2 and the vrx packages as covered in the [setup instructions](https://github.com/osrf/vrx/wiki/2023-installation).
+This guide assumes you already have installed ROS 2 and the vrx packages as covered in the [setup instructions](https://github.com/osrf/vrx/wiki/installation).
 
 ***
 ## Creating a world file

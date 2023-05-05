@@ -18,4 +18,4 @@ Once the port is complete:
 ### Status 
 * The new version is currently being developed in the [gazebosim branch](https://www.openrobotics.org/blog/2022/4/6/a-new-era-for-gazebo) of this repository.
 * Please be aware that this code is under active development. It may not work or may be missing key features. Support is extremely limited.
-* Users wishing to preview the ported version may follow the draft tutorials for [installing](https://github.com/osrf/vrx/wiki/2023-installation) and [running](https://github.com/osrf/vrx/wiki/2023-running_vrx) from the gazebosim branch. 
+* Users wishing to preview the ported version may follow the draft tutorials for [installing](https://github.com/osrf/vrx/wiki/installation) and [running](https://github.com/osrf/vrx/wiki/2023-running_vrx) from the gazebosim branch. 

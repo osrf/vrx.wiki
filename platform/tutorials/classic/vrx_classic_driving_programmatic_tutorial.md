@@ -46,10 +46,10 @@ Likewise, to control the thruster angle, you can run:
 rostopic pub --once /wamv/thrusters/right_thrust_angle std_msgs/Float32 "data: 1.57"
 ```
 * This will cause the right aft thruster to rotate 90 degrees in a counter-clockwise direction.
-* See the [thruster articulation tutorial](https://github.com/osrf/vrx/wiki/thruster_articulation_tutorial) for more details about configuring and controlling thruster angles.
+* See the [thruster articulation tutorial](https://github.com/osrf/vrx/wiki/vrx_classic_thruster_articulation_tutorial) for more details about configuring and controlling thruster angles.
 
 ## rqt_publisher
-* As described in the [thruster articulation tutorial](https://github.com/osrf/vrx/wiki/thruster_articulation_tutorial) it is possible to the `rqt_publisher` utility to publish thrust and articulation commands to the WAM-V propulsion system.  
+* As described in the [thruster articulation tutorial](https://github.com/osrf/vrx/wiki/vrx_classic_thruster_articulation_tutorial) it is possible to the `rqt_publisher` utility to publish thrust and articulation commands to the WAM-V propulsion system.  
 * This provides a convenient, very flexible graphical tool for testing commands.
 
 ## Generalizing programmatic control

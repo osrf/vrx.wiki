@@ -9,4 +9,4 @@ Example of a specific WAM-V and sensor configuration similar to what teams have 
 ### [Virtual Ocean Robotics Challenge (VORC)](ExampleVorc)
 Example of CoRA vessel in harbor environment. 
 
-### Next: [Using VRX Interfaces](https://github.com/osrf/vrx/wiki/vrx_api_tutorials)
+### Next: [Using VRX Interfaces](https://github.com/osrf/vrx/wiki/vrx_classic_api_tutorials)

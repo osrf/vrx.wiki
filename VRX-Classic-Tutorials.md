@@ -10,7 +10,7 @@ Guides for configuring your personal PC and installing software for VRX.
 ### [Example Environments](https://github.com/osrf/vrx/wiki/vrx_classic_environments_tutorials)
 These tutorials illustrate bringing up example environments within Gazebo as a starting point for development.
 
-### [VRX Interfaces](https://github.com/osrf/vrx/wiki/vrx_api_tutorials)
+### [VRX Interfaces](https://github.com/osrf/vrx/wiki/vrx_classic_api_tutorials)
 How to connect to the VRX API for tasks like driving and interacting with components, such as sensors and the ball shooter.
 
 ### [Customizing VRX](https://github.com/osrf/vrx/wiki/vrx_classic_customizing_vrx_tutorials)

@@ -7,7 +7,7 @@ We recommend following the tutorials in numerical order as each one builds off t
 ### [System Setup](https://github.com/osrf/vrx/wiki/system_setup_tutorials)
 Guides for configuring your personal PC and installing software for VRX.  
 
-### [Example Environments](https://github.com/osrf/vrx/wiki/environments_tutorials)
+### [Example Environments](https://github.com/osrf/vrx/wiki/vrx_classic_environments_tutorials)
 These tutorials illustrate bringing up example environments within Gazebo as a starting point for development.
 
 ### [VRX Interfaces](https://github.com/osrf/vrx/wiki/vrx_api_tutorials)

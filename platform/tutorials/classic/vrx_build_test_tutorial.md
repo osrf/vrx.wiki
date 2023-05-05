@@ -32,5 +32,5 @@ $ roslaunch vrx_gazebo vrx.launch
 * If everything is working properly, Gazebo should launch Sydney Regatta world with a simple environment.
 * If you encounter errors, try the [Troubleshooting](https://github.com/osrf/vrx/wiki/Troubleshooting) Setup and Install page.
 
-### Next: [Try Out Some Example Environments](https://github.com/osrf/vrx/wiki/environments_tutorials)
+### Next: [Try Out Some Example Environments](https://github.com/osrf/vrx/wiki/vrx_classic_environments_tutorials)
 

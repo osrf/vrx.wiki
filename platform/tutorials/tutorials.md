@@ -38,7 +38,7 @@ We recommend following the tutorials in numerical order as each one builds off t
 <details>
 <summary>Customizing Environmental Factors</summary>
 
-* [Change Plugin Parameters](https://github.com/osrf/vrx/wiki/2023-Changing-plugin-parameters)
+* [Change Plugin Parameters](https://github.com/osrf/vrx/wiki/Changing-plugin-parameters)
 </details>
 
 ## Tutorials for Specific VRX Events

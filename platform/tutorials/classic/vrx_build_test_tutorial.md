@@ -1,5 +1,5 @@
 # Build and Run the VRX Simulation Platform
-This tutorial assumes you have already followed either the [Host-based Install Tutorial](https://github.com/osrf/vrx/wiki/host_install_tutorial) or the [Docker Install Tutorial](https://github.com/osrf/vrx/wiki/vrx_classic_docker_install_tutorial).
+This tutorial assumes you have already followed either the [Host-based Install Tutorial](https://github.com/osrf/vrx/wiki/vrx_classic_host_install_tutorial) or the [Docker Install Tutorial](https://github.com/osrf/vrx/wiki/vrx_classic_docker_install_tutorial).
 
 ## Step 1: Build
 

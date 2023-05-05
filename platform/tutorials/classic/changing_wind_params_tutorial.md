@@ -56,4 +56,4 @@ For another example, see vrx_gazebo/worlds/wind_test.world.xacro
 
 ## See Also: 
 ### [Changing the Wave Field](https://github.com/osrf/vrx/wiki/changing_wave_params_tutorial)
-### [Changing Fog and Ambient Lighting](https://github.com/osrf/vrx/wiki/changing_visual_params_tutorial)
+### [Changing Fog and Ambient Lighting](https://github.com/osrf/vrx/wiki/vrx_classic_changing_visual_params_tutorial)

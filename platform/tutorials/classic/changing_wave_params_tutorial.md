@@ -62,4 +62,4 @@ We've posted a [video](https://vimeo.com/257586610) showing how we would test wi
 
 ## See also:
 ### [Changing the Wind](https://github.com/osrf/vrx/wiki/changing_wind_params_tutorial)
-### [Changing Fog and Ambient Lighting](https://github.com/osrf/vrx/wiki/changing_visual_params_tutorial)
+### [Changing Fog and Ambient Lighting](https://github.com/osrf/vrx/wiki/vrx_classic_changing_visual_params_tutorial)

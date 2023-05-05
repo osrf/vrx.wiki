@@ -7,7 +7,7 @@ Robust autonomous solutions require a physical design and algorithms that have b
 
 *  [Adding VRX course elements](https://github.com/osrf/vrx/wiki/tutorials-Adding%20course%20elements): How to create your own VRX course in Gazebo.
 * [Changing model and environmental parameters](https://github.com/osrf/vrx/wiki/vrx_classic_changing_plugin_params_tutorial): How to change model parameters (hydrodynamics, thrust, etc.) or environmental parameters (wind, waves, etc.) to customize the scenario under test.
-* [Creating a custom dock](https://github.com/osrf/vrx/wiki/create_docks_tutorial): How to create a floating dock (scan and dock) with user specified shape and dimensions.
+* [Creating a custom dock](https://github.com/osrf/vrx/wiki/vrx_classic_create_docks_tutorial): How to create a floating dock (scan and dock) with user specified shape and dimensions.
 
 ## USV Platform
 

@@ -11,7 +11,7 @@ We recommend following the tutorials in numerical order as each one builds off t
 <summary>How to install and run the VRX environment.</summary>
 
 * [Install VRX](https://github.com/osrf/vrx/wiki/installation_tutorial)
-* [Run VRX](https://github.com/osrf/vrx/wiki/running_vrx)
+* [Run VRX](https://github.com/osrf/vrx/wiki/running_vrx_tutorial)
 </details>
 
 ### Getting Around the VRX Environment

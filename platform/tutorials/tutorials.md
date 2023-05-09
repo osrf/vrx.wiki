@@ -6,12 +6,13 @@ We recommend following the tutorials in numerical order as each one builds off t
 
 ## Introduction to the VRX Simulation Environment
 
-### Getting Started with VRX
+### [Getting Started with VRX](https://github.com/osrf/vrx/wiki/getting_started_tutorial)
 <details>
 <summary>How to install and run the VRX environment.</summary>
 
-* [Install VRX](https://github.com/osrf/vrx/wiki/installation_tutorial)
-* [Run VRX](https://github.com/osrf/vrx/wiki/running_vrx_tutorial)
+* [Overview](https://github.com/osrf/vrx/wiki/getting_started_tutorial)
+* [Installing VRX](https://github.com/osrf/vrx/wiki/installation_tutorial)
+* [Running VRX](https://github.com/osrf/vrx/wiki/running_vrx_tutorial)
 </details>
 
 ### Getting Around the VRX Environment

@@ -54,3 +54,6 @@ Now that you've built your environment, you will need to source the setup script
 . install/setup.bash
 ``` 
 Note that, in general, you always need to perform this step when working with ROS and ROS 2 workspaces. Forgetting to source the environment is one of the most common mistakes among new users. If you're new to ROS 2 workspaces, you may find [this tutorial](https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools/Configuring-ROS2-Environment.html) helpful.
+
+|Back: [Getting Started Overview](https://github.com/osrf/vrx/wiki/tutorials-getting_started)|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Running VRX](https://github.com/osrf/vrx/wiki/running_vrx)|
+|:--|:-:|--:|  

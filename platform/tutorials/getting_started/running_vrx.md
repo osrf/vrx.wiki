@@ -1,4 +1,4 @@
-This pages provides a description of the environment and demonstrates how to spawn a USV in this world. It also assume that you have gone through the [installation tutorial](https://github.com/osrf/vrx/wiki/2023/installation) and are familiar with the basics of running the Gazebo simulator and ROS development tools.
+This pages provides a description of the environment and demonstrates how to spawn a USV in this world. It also assume that you have gone through the [installation_tutorial tutorial](https://github.com/osrf/vrx/wiki/2023/installation_tutorial) and are familiar with the basics of running the Gazebo simulator and ROS development tools.
 
 ## The Sydney Regatta environment
 

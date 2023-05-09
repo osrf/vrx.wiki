@@ -37,7 +37,7 @@ In preparation for developing an automated solution, we recommend using a gamepa
   `ros2 launch vrx_gz usv_joy_teleop.launch`
   
 
-For more guidance and information, check out the [Teleop tutorial](https://github.com/osrf/vrx/wiki/Teleop).
+For more guidance and information, check out the [Teleop tutorial](https://github.com/osrf/vrx/wiki/teleop_tutorial).
 
 TODO: Include tutorial on driving via programming
 

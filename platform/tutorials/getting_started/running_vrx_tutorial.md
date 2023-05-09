@@ -22,3 +22,7 @@ This can take some time due to size of the environment. The first time this worl
 ```sh
 ros2 launch vrx_gz competition.launch.py world:=sydney_regatta
 ```
+
+
+|Back: [Installing VRX](https://github.com/osrf/vrx/wiki/installation_tutorial)|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|
+|:--|--:|

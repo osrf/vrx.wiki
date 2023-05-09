@@ -22,18 +22,18 @@ We recommend following the tutorials in numerical order as each one builds off t
 * [Drive the WAM-V](https://github.com/osrf/vrx/wiki/Teleop)
 * Thruster Articulation
 * [Add Course Elements](https://github.com/osrf/vrx/wiki/Adding-course-elements)
-* [Use the Acoustic Pinger](https://github.com/osrf/vrx/wiki/Acoustic-pinger)
+* [Use the Acoustic Pinger](https://github.com/osrf/vrx/wiki/Acoustic-pinger_tutorial)
 * Visualize with Rviz
 </details>
 
-### Customizing the WAMV (Beginner) 
+### Customizing the WAM-V (Beginner) 
 <details>
 <summary>How to create your own thruster and component configurations.</summary>
 
 * [Customize Thruster and Component Configuration](https://github.com/osrf/vrx/wiki/Customizing-the-WAM-V)
 </details>
 
-### Customizing the WAMV (Intermediate) 
+### Customizing the WAM-V (Intermediate) 
 <details>
 <summary>How to specify custom dynamics and propulsion characterists (coming soon)</summary>
 

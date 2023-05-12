@@ -77,8 +77,8 @@ This file adds all the same components as the default WAM-V component configurat
 ros2 launch vrx_gazebo generate_wamv.launch.py component_yaml:=`pwd`/empty_component_config.yaml thruster_yaml:=`pwd`/example_thruster_config.yaml wamv_target:=`pwd`/wamv_target.urdf wamv_locked:=False
 ```
 * The WAM-V should now have components arranged in the locations given above. From the previous tutorial, it will also have 3 thrusters:
-    
-![Screenshot from 2022-12-22 21-46-04](https://user-images.githubusercontent.com/1440739/209224471-b712b95e-b7be-4ba6-8583-cc170cc246c8.png)
+
+![custom_compoent_2023](https://github.com/osrf/vrx/assets/8611855/eb7875ec-4545-4d07-a1db-53bdbbecd014)
 
 |Back: [Customizing the Thruster Configuration](https://github.com/osrf/vrx/wiki/custom_thrusters_tutorial)|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|
 |:--|--:|

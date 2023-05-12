@@ -6,7 +6,7 @@ All tutorials in this sequence assume you have already built and sourced the VRX
 ## Contents
 * [Using the Default WAM-V Configuration](https://github.com/osrf/vrx/wiki/default_wamv_tutorial.md)
 * [Creating an "Empty" WAM-V](https://github.com/osrf/vrx/wiki/empty_wamv_tutorial.md)
-* [How to Use `generate_wamv.launch.py`](https://github.com/osrf/vrx/wiki/generate_wamv_tutorial.md)
+* [`generate_wamv.launch.py`](https://github.com/osrf/vrx/wiki/generate_wamv_tutorial.md)
 * [Customizing the Thruster Configuration](https://github.com/osrf/vrx/wiki/custom_thrusters_tutorial.md)
 * [Customizing WAM-V Components](https://github.com/osrf/vrx/wiki/custom_components_tutorial.md)
 

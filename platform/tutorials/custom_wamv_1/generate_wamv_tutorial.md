@@ -1,4 +1,4 @@
-# How to Use `generate_wamv.launch.py`
+# `generate_wamv.launch.py`
 In the previous tutorial we created an empty WAM-V using the following lengthy command:
 ```
 ros2 launch vrx_gazebo generate_wamv.launch.py component_yaml:=`pwd`/empty_component_config.yaml thruster_yaml:=`pwd`/empty_thruster_config.yaml wamv_target:=`pwd`/wamv_target.urdf wamv_locked:=False

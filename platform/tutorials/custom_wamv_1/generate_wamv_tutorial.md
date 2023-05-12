@@ -14,3 +14,6 @@ The `generate_wamv.launch.py` script takes the following parameters:
 * `component_yaml`: input, the full path of the component YAML configuration file. If not given, uses the [default component yaml](https://github.com/osrf/vrx/blob/main/vrx_urdf/vrx_gazebo/config/wamv_config/example_component_config.yaml)\*
 * `wamv_target`: output, the full path to the WAM-V URDF, which will be generated
 * `wamv_locked`: input, a boolean determining whether the generated WAM-V should be locked in place. This feature is only used for the VRX competition and should be set to `False` in ordinary use.
+
+|Back: [Creating an "Empty" WAM-V](https://github.com/osrf/vrx/wiki/empty_wamv_tutorial)|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Customizing the Thruster Configuration](https://github.com/osrf/vrx/wiki/custom_thrusters_tutorial)|
+|:--|:-:|--:|

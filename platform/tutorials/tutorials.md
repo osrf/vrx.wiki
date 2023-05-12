@@ -27,11 +27,16 @@ We recommend following the tutorials in numerical order as each one builds off t
 * [Visualizing with Rviz](https://github.com/osrf/vrx/wiki/rviz_tutorial)\*
 </details>
 
-### Customizing the WAM-V (Beginner) 
+### [Customizing the WAM-V (Beginner)](https://github.com/osrf/vrx/wiki/customizing_wamv_beginner_tutorial)
 <details>
 <summary>How to create your own thruster and component configurations.</summary>
 
-* [Customize Thruster and Component Configuration](https://github.com/osrf/vrx/wiki/Customizing-the-WAM-V)
+* [Overview](https://github.com/osrf/vrx/wiki/customizing_wamv_beginner_tutorial)
+* [Using the Default WAM-V Configuration](https://github.com/osrf/vrx/wiki/default_wamv_tutorial.md)
+* [Creating an "Empty" WAM-V](https://github.com/osrf/vrx/wiki/empty_wamv_tutorial.md)
+* [How to Use `generate_wamv.launch.py`](https://github.com/osrf/vrx/wiki/generate_wamv_tutorial.md)
+* [Customizing the Thruster Configuration](https://github.com/osrf/vrx/wiki/custom_thrusters_tutorial.md)
+* [Customizing WAM-V Components](https://github.com/osrf/vrx/wiki/custom_components_tutorial.md)
 </details>
 
 ### Customizing the WAM-V (Intermediate) 

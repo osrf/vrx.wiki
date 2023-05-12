@@ -23,3 +23,5 @@ ros2 launch vrx_gazebo generate_wamv.launch.py component_yaml:=`pwd`/empty_compo
 ```
 * The WAM-V should now have three thrusters:
 
+|Back: [How to Use `generate_wamv.launch.py`](https://github.com/osrf/vrx/wiki/generate_wamv_tutorial)|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Customizing WAM-V Components](https://github.com/osrf/vrx/wiki/custom_components_tutorial)|
+|:--|:-:|--:|

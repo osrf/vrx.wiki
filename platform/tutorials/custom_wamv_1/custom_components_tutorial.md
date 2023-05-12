@@ -80,4 +80,5 @@ ros2 launch vrx_gazebo generate_wamv.launch.py component_yaml:=`pwd`/empty_compo
     
 ![Screenshot from 2022-12-22 21-46-04](https://user-images.githubusercontent.com/1440739/209224471-b712b95e-b7be-4ba6-8583-cc170cc246c8.png)
 
-
+|Back: [Customizing the Thruster Configuration](https://github.com/osrf/vrx/wiki/custom_thrusters_tutorial)|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|
+|:--|--:|

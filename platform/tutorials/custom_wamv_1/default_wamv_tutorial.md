@@ -9,3 +9,5 @@ This should launch the Sydney Regatta world and spawn a WAM-V with components an
 
 ![Screenshot from 2022-12-22 21-39-08](https://user-images.githubusercontent.com/1440739/209224230-708b97cc-e00d-4f2d-8dce-e8c91cd534b3.png)
 
+|Back: [Sequence Overview](https://github.com/osrf/vrx/wiki/customizing_wamv_beginner_tutorial)|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Creating an "Empty" WAM-V](https://github.com/osrf/vrx/wiki/empty_wamv_tutorial)|
+|:--|:-:|--:|

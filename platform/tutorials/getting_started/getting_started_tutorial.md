@@ -10,4 +10,3 @@ The following tutorials are included in this sequence:
 
 |Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Installing VRX](https://github.com/osrf/vrx/wiki/installation_tutorial)|
 |:--|--:|
-

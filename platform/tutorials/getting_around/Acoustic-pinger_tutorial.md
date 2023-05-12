@@ -87,3 +87,5 @@ z: 0"
 
 Try this command while echoing your pinger data and see how the range value changes drastically.
 
+|Back: [Adding Course Elements](https://github.com/osrf/vrx/wiki/Adding-course-elements_tutorial) |Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Visualizing with Rviz](https://github.com/osrf/vrx/wiki/rviz_tutorial)|
+|:--|:-:|--:|

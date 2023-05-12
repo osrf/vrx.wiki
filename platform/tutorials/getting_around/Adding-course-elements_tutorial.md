@@ -81,3 +81,5 @@ ros2 launch vrx_gz competition.launch.py world:=sydney_regatta_custom
 ```
 If everything went well, you should see a new orange buoy added into Gazebo.
 
+|Back: [Thruster Articulation](https://github.com/osrf/vrx/wiki/thruster_articulation_tutorial) |Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Using the Acoustic Pinger](https://github.com/osrf/vrx/wiki/Acoustic-pinger_tutorial)|
+|:--|:-:|--:|

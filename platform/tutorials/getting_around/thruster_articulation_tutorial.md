@@ -69,3 +69,6 @@ The parameters relevant to thruster_articulation are:
 * `<enableAngle>`: If true, thruster articulation will be enabled. 
 * `<angleTopic>`: The topic name that the thruster will subscribe to if `<enableAngle>` is true. If `<enableAngle>` is false, the thruster will not subcribe to `<angleTopic>` and will remain fixed in its angle with respect to the vehicle. 
 * `<maxAngle>`: The absolute value of the maximum thruster angle (in radians). If a value with a larger absolute value is published, it will be clipped to be in either the range [-maxAngle, maxAngle] or [-pi, pi], whichever is smaller.
+
+|Back: [Driving the WAM-V](https://github.com/osrf/vrx/wiki/teleop_tutorial) |Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Adding Course Elements](https://github.com/osrf/vrx/wiki/Adding-course-elements_tutorial)|
+|:--|:-:|--:|

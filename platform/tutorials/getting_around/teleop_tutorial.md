@@ -42,9 +42,10 @@ Therefore, pushing both sticks forward should cause the WAM-V to drive forward.
 
 You can activate the ball shooter with the `A` button.
 
-
-
 ### Notes for Logitech F310:
 If you are using the default configuration:
 * Make sure the Mode light is unlit.
 * The switch on the bottom of the controller must be set to "D", not "X".
+
+|Back: [Sequence Overview](https://github.com/osrf/vrx/wiki/getting_around_tutorial) |Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Thruster Articulation](https://github.com/osrf/vrx/wiki/thruster_articulation_tutorial)|
+|:--|:-:|--:|

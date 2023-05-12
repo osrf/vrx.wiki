@@ -15,10 +15,11 @@ We recommend following the tutorials in numerical order as each one builds off t
 * [Running VRX](https://github.com/osrf/vrx/wiki/running_vrx_tutorial)
 </details>
 
-### Getting Around the VRX Environment
+### [Getting Around the VRX Environment](https://github.com/osrf/vrx/wiki/getting_around_tutorial)
 <details>
 <summary>Some simple tutorials for interacting with VRX.</summary>
 
+* [Overview](https://github.com/osrf/vrx/wiki/getting_around_tutorial)
 * [Driving the WAM-V](https://github.com/osrf/vrx/wiki/teleop_tutorial)
 * [Thruster Articulation](https://github.com/osrf/vrx/wiki/thruster_articulation_tutorial)\*
 * [Adding Course Elements](https://github.com/osrf/vrx/wiki/Adding-course-elements_tutorial)

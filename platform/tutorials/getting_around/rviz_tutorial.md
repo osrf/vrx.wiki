@@ -22,3 +22,6 @@ RViz should open and display the WAM-V and a camera! Try [driving around](https:
 
 ## Customizing RViz
 The example launch file above runs RViz with a preconfigured set of topics. You can add, remove, and edit topics and more from within the RViz GUI to better visualize your robot.
+
+|Back: [Using the Acoustic Pinger](https://github.com/osrf/vrx/wiki/Acoustic-pinger_tutorial) |Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|
+|:--|--:|

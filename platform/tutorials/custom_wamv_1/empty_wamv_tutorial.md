@@ -43,5 +43,7 @@ Now let's replace the default configuration with an "empty" WAM-V that we can ad
     ```
 * You should now see that your WAM-V has no thrusters or components:
 
+![empty_wamv_2023](https://github.com/osrf/vrx/assets/8611855/1ca8dd05-38f1-4fa0-aa4d-969f8515391a)
+
 |Back: [Using the Default WAM-V Configuration](https://github.com/osrf/vrx/wiki/default_wamv_tutorial)|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [How to Use `generate_wamv.launch.py`](https://github.com/osrf/vrx/wiki/generate_wamv_tutorial)|
 |:--|:-:|--:|

@@ -19,11 +19,11 @@ We recommend following the tutorials in numerical order as each one builds off t
 <details>
 <summary>Some simple tutorials for interacting with VRX.</summary>
 
-* [Drive the WAM-V](https://github.com/osrf/vrx/wiki/teleop_tutorial)
+* [Driving the WAM-V](https://github.com/osrf/vrx/wiki/teleop_tutorial)
 * [Thruster Articulation](https://github.com/osrf/vrx/wiki/thruster_articulation_tutorial)\*
-* [Add Course Elements](https://github.com/osrf/vrx/wiki/Adding-course-elements_tutorial)
-* [Use the Acoustic Pinger](https://github.com/osrf/vrx/wiki/Acoustic-pinger_tutorial)
-* [Visualize with Rviz](https://github.com/osrf/vrx/wiki/rviz_tutorial)\*
+* [Adding Course Elements](https://github.com/osrf/vrx/wiki/Adding-course-elements_tutorial)
+* [Using the Acoustic Pinger](https://github.com/osrf/vrx/wiki/Acoustic-pinger_tutorial)
+* [Visualizing with Rviz](https://github.com/osrf/vrx/wiki/rviz_tutorial)\*
 </details>
 
 ### Customizing the WAM-V (Beginner) 

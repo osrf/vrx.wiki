@@ -7,7 +7,7 @@ ros2 launch vrx_gz competition.launch.py world:=sydney_regatta
 ```
 This should launch the Sydney Regatta world and spawn a WAM-V with components and thrusters closely resembling what is shown here:  
 
-![Screenshot from 2022-12-22 21-39-08](https://user-images.githubusercontent.com/1440739/209224230-708b97cc-e00d-4f2d-8dce-e8c91cd534b3.png)
+![default_wamv_2023](https://github.com/osrf/vrx/assets/8611855/6cece4a7-e943-4301-86fd-d7e2d092ab01)
 
 |Back: [Sequence Overview](https://github.com/osrf/vrx/wiki/customizing_wamv_beginner_tutorial)|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Creating an "Empty" WAM-V](https://github.com/osrf/vrx/wiki/empty_wamv_tutorial)|
 |:--|:-:|--:|

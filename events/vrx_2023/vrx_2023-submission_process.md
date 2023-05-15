@@ -19,7 +19,7 @@ cd vrx-events
 ```
 
 ### 3. Add your submission files
-Navigate to the event where you plan to participate (e.g.: `2022/phase2_dress_rehearsal`) and create a directory with your team name:
+Navigate to the event where you plan to participate (e.g.: `2023/phase2_dress_rehearsal`) and create a directory with your team name:
 ```
 cd <year>/<event>
 mkdir <teamname>
@@ -32,15 +32,15 @@ cd <teamname>
 ### 4. Test your submission (Phases 2 and 3 only)
 
 Before submitting your pull request we recommend that you validate your submission and evaluate it to verify that it works as expected. See the following tutorials for a walk through of this process:
-* [How to validate your submission](https://github.com/osrf/vrx/wiki/vrx_2022-validation).
-* [How to run a trial and score yourself](https://github.com/osrf/vrx/wiki/vrx_2022-testing).
+* [How to validate your submission](https://github.com/osrf/vrx/wiki/vrx_2023-validation).
+* [How to run a trial and score yourself](https://github.com/osrf/vrx/wiki/vrx_2023-testing).
 
 
 ### 5. Submit your pull request
 
 1. In preparation for your pull request, create a branch in your repository that will keep track of the files you want to submit, e.g.:
     ```
-    git checkout -b 2022_rehearsal_team_osrf
+    git checkout -b 2023_rehearsal_team_osrf
     ```
 
 1. Use the add command to tell git you want to add the files you just copied to the new branch you created:
@@ -57,18 +57,21 @@ Before submitting your pull request we recommend that you validate your submissi
 
 1. Commit changes to your local git repository:
     ```
-    git commit -m "Team OSRF submission for 2022/rehearsal event."
+    git commit -m "Team OSRF submission for 2023/rehearsal event."
     ```
     * The `-m "TEXT"` argument provides a commit message/comment. This is required.
 
 1. Push the local changes to your remote (online) repository.
     ```
-    git push -u origin 2022_rehearsal_team_osrf
+    git push -u origin 2023_rehearsal_team_osrf
     ```
 
-1. Open a pull request for `vrx-events` on this link: `https://github.com/<yourname>/vrx-events/pulls/new`
-    * Make sure to select your branch on the left box and target your pull request against the `osrf/vrx-events` repository to the `master` branch.
-    * Be sure to include the year, name of the event and your team name in the title. E.g.: 2022/rehearsal/team_osrf
+1. Open a pull request for `vrx-events`.
+    * Navigate to your online pull request page at the following link: `https://github.com/<yourname>/vrx-events/pulls/new`
+    * Click "New Pull Request".
+    * Check the left two boxes to make sure your pull request is targeted at the `osrf/vrx-events` repository `master` branch.
+    * The two boxes on the right should specify the branch of your fork where you added your submission files. 
+    * Be sure to include the year, name of the event and your team name in the title. E.g.: 2023 rehearsal team_osrf
     * We're going to assume that your solution works for all the tasks. If that's not the case, please let us know in the description. For example: _"This submission tackles tasks #1, #2 and #3 but it won't work for tasks #4, #5 or #6"_. This information is very useful for us because we'll run an initial evaluation of your submission before approving your pull request. If we observe that your WAM-V isn't moving, we'll reply in your pull request to confirm if that's expected or you have some issue in the Docker image unless you warned us before in the description.
     * Click on the `Create pull request` button and wait for your pull request to be approved and merged.
 

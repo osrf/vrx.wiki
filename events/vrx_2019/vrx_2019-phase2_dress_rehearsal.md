@@ -25,7 +25,7 @@ We expect to receive three files from each competitor prior to this event:
 * `thruster_config.yaml`: Defines the WAM-V thruster configuration.
 * `sensor_config.yaml`: Defines the WAM-V sensor configuration.
 
-See the [submission process section](https://github.com//osrf/vrx/wiki-submission_process) in the wiki for instructions about how to submit these files.
+See the [submission process section](https://github.com//osrf/vrx/wiki-vrx_2022-submission_process) in the wiki for instructions about how to submit these files.
 
 Once you submit the pull request, the VRX technical team will do two things before merging (accepting) the submission:
 

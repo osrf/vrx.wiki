@@ -21,7 +21,7 @@ To submit an entry, you must do the following:
 * Create a solution to one or more tasks.
 * [Create a Docker image containing your solution upload it to Docker Hub.](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image)
 * Create the required files described in the submission format section (below);
-* Follow the instructions in the [submission process tutorial](https://github.com/osrf/vrx/wiki/submission_process)\* to submit these files.
+* Follow the instructions in the [submission process tutorial](https://github.com/osrf/vrx/wiki/vrx_2022-submission_process)\* to submit these files.
 
 ### Submission format
 We expect to receive three files from each competitor prior to this event: 

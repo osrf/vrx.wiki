@@ -32,7 +32,7 @@ A set of tutorials to help you get started with VRX.
 
  * **November 22, 23:59 PST**, [Phase 3 - VRX Challenge](https://github.com/osrf/vrx/wiki/vrx_2019-phase3_competition): Details of how the VRX Finals will run.
 
- * [Submission process](https://github.com/osrf/vrx/wiki/submission_process)
+ * [Submission process](https://github.com/osrf/vrx/wiki/vrx_2022-submission_process)
 How to submit your solution for an event.
 
  * [Download logs](https://github.com/osrf/vrx/wiki/download_logs)

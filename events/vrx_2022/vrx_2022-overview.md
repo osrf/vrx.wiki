@@ -29,7 +29,7 @@ The main event. Teams submit their finished solutions and receive scores and fin
 * As you develop your solution, we strongly recommend you [evaluate it](https://github.com/osrf/vrx/wiki/vrx_2022-testing) by running a local copy of the VRX server to see your scores for various tasks.
 
 ## Submit your solution
-* [Submission process](https://github.com/osrf/vrx/wiki/submission_process)
+* [Submission process](https://github.com/osrf/vrx/wiki/vrx_2022-submission_process)
 How to submit your solution for a phase.
 
 ## See how you did 

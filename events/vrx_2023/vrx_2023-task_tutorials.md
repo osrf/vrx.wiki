@@ -4,7 +4,7 @@ For each of the individual tasks in the 2023 VRX competition we provide examples
 
 ### Notes
 * Detailed descriptions of each task, its application interface (API) and scoring is included in the Task Descriptions and Technical Guide, available on the [VRX 2023 website](https://robotx.org/programs/vrx-2023/).
-* For instructions on how to participate in each phase of the VRX 2022 competition, please see the [VRX 2023 Overview](https://github.com/osrf/vrx/wiki/vrx_2023-overview).
+* For instructions on how to participate in each phase of the VRX 2023 competition, please see the [VRX 2023 Overview](https://github.com/osrf/vrx/wiki/vrx_2023-overview).
 
 ## General Instructions: ##
 

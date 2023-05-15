@@ -32,11 +32,11 @@ We recommend following the tutorials in numerical order as each one builds off t
 <summary>How to create your own thruster and component configurations.</summary>
 
 * [Overview](https://github.com/osrf/vrx/wiki/customizing_wamv_beginner_tutorial)
-* [Using the Default WAM-V Configuration](https://github.com/osrf/vrx/wiki/default_wamv_tutorial.md)
-* [Creating an "Empty" WAM-V](https://github.com/osrf/vrx/wiki/empty_wamv_tutorial.md)
-* [`generate_wamv.launch.py`](https://github.com/osrf/vrx/wiki/generate_wamv_tutorial.md)
-* [Customizing the Thruster Configuration](https://github.com/osrf/vrx/wiki/custom_thrusters_tutorial.md)
-* [Customizing WAM-V Components](https://github.com/osrf/vrx/wiki/custom_components_tutorial.md)
+* [Using the Default WAM-V Configuration](https://github.com/osrf/vrx/wiki/default_wamv_tutorial)
+* [Creating an "Empty" WAM-V](https://github.com/osrf/vrx/wiki/empty_wamv_tutorial)
+* [`generate_wamv.launch.py`](https://github.com/osrf/vrx/wiki/generate_wamv_tutorial)
+* [Customizing the Thruster Configuration](https://github.com/osrf/vrx/wiki/custom_thrusters_tutorial)
+* [Customizing WAM-V Components](https://github.com/osrf/vrx/wiki/custom_components_tutorial)
 </details>
 
 ### Customizing the WAM-V (Intermediate) 

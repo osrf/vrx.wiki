@@ -1,6 +1,6 @@
 # Task 1: Station Keeping
-![](images/stationkeeping_2022.png)
-TODO: update image
+![](images/stationkeeping_2023.png)
+
 ## Summary
 Navigate to the goal pose and hold station. The best solutions will minimize the difference between the goal pose and the actual pose of the vehicle over the duration of the task.
 

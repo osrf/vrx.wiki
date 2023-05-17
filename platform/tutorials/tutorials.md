@@ -43,7 +43,7 @@ We recommend following the tutorials in numerical order as each one builds off t
 <details>
 <summary>How to specify custom dynamics and propulsion characterists (coming soon)</summary>
 
-* 
+* [WAM-V Hydrodynamics and Propulsion Characteristics](https://github.com/osrf/vrx/wiki/env_params_tutorial)
 </details>
 
 ### [Customizing Environmental Factors](https://github.com/osrf/vrx/wiki/env_params_tutorial)

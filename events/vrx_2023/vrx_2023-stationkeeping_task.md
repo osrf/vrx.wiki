@@ -1,6 +1,6 @@
 # Task 1: Station Keeping
-![](images/stationkeeping_2022.png)
-TODO: update image
+![](images/stationkeeping_2023.png)
+
 ## Summary
 Navigate to the goal pose and hold station. The best solutions will minimize the difference between the goal pose and the actual pose of the vehicle over the duration of the task.
 
@@ -12,7 +12,7 @@ ros2 launch vrx_gz competition.launch.py world:=practice_2022_stationkeeping0_ta
 
 ### Step 2: Subscribe to relevant topics
 * After starting the example, subscribe to the task-specific topics provided by the station-keeping scoring plugin.
-    * To view the station-keeping goal (given as a [msgs/Pose](https://github.com/gazebosim/gz-msgs/blob/gz-msgs9/proto/gz/msgs/pose.proto) message):
+    * To view the station-keeping goal (given as a [geometry_msgs/msg/PoseStamped](https://docs.ros2.org/foxy/api/geometry_msgs/msg/PoseStamped.html) message):
 ```
 ros2 topic echo /vrx/stationkeeping/goal
 ```

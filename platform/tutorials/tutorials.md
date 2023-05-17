@@ -46,11 +46,11 @@ We recommend following the tutorials in numerical order as each one builds off t
 * 
 </details>
 
-### Customizing Environmental Factors
+### [Customizing Environmental Factors](https://github.com/osrf/vrx/wiki/env_params_tutorial)
 <details>
 <summary>How to specify wind and wave behavior, fog and ambient light.</summary>
 
-* [Change Plugin Parameters](https://github.com/osrf/vrx/wiki/Changing-plugin-parameters)
+* [Customizing Environmental Parameters](https://github.com/osrf/vrx/wiki/env_params_tutorial)
 </details>
 
 ## Tutorials for Specific VRX Events

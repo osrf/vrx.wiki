@@ -1,8 +1,6 @@
 # Task 4: Acoustic Perception
 ![](images/acoustic_perception_2023.png)
 
-TODO: NEW TUTORIAL
-
 ## Summary
 An underwater acoustic beacon broadcasts range, bearing and elevation indicating its position relative to the USV, with noise.  The objective of the task is to navigate to the beacon (within 1 m) as quickly as possible. 
 

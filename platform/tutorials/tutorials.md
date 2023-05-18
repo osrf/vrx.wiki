@@ -1,4 +1,4 @@
-[Note: Under construction. Thanks for your patience as we update these tutorials for VRX 2.0.0+. Tutorial sequences marked with asterisk are still under development.]
+[Note: Under construction. Thanks for your patience as we update these tutorials for VRX 2.0.0+. Tutorials and sequences marked with asterisk are still under development.]
 
 # Tutorials
 

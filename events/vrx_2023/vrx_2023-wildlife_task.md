@@ -1,6 +1,6 @@
 # Task 5: Wildlife Encounter and Avoid 
 TODO: Update all
-![](images/wildlife_2022.png)
+![](images/wildlife_2023.png)
 
 ## Summary
 This task requires the system to track a heterogeneous set of moving animals representing animal life and plan an appropriate action according to the animal type. The system should plan and traverse a path that
@@ -12,28 +12,29 @@ This task requires the system to track a heterogeneous set of moving animals rep
 
 ### Step 1: Launch the example
 ```
-roslaunch vrx_gazebo wildlife.launch
+ros2 launch vrx_gz competition.launch.py world:=wildlife_task
 ```
 
 ### Step 2: Subscribe to relevant topics
 The following ROS topics contain information relevant to this task:
 ```
 /vrx/task/info
-/vrx/wildlife/animals/poses
+/vrx/wildlife/animalX/pose
 ```
+with a separate pose topic for each animal in the world.
 
 For the timeout counter and your current score, subscribe to the `/vrx/task/info` topic:
 
 ```
-rostopic echo /vrx/task/info
+ros2 topic echo /vrx/task/info
 ```
 
-To receive the location of each animal in spherical coordinates, subscribe to the `/vrx/wildlife/animals/poses` topic:
+To receive the location of each animal in spherical coordinates, subscribe to the `/vrx/wildlife/animalX/pose` topics of interest:
 
 ```
-rostopic echo /vrx/wildlife/animals/poses
+ros2 topic echo /vrx/wildlife/animal0/pose
 ```
-
+for the first animal, and replacing "X" with sequential integers for each additional animal.
 
 ### Step 3: Complete the task
 * Always stay 10 meters away from the crocodiles!
@@ -45,9 +46,10 @@ rostopic echo /vrx/wildlife/animals/poses
 * If you hit an animal with the WAM-V, your current circumnavigation status is reset.
 * The task finishes when all circumnavigable animals have been circumnavigated or the task timeouts.
 * Your time bonus is always applied at the end of the task.
-* For debugging purposes you can launch the simulation with `roslaunch vrx_gazebo wildlife.launch extra_gazebo_args:="--verbose"` and you will see the completion percentage when you start circumnavigating an animal:
+* For debugging purposes you can check the completion percentage in the console when you start circumnavigating an animal:
  
 ```
-[Dbg] [wildlife_scoring_plugin.cc:191] [WildlifeScoringPlugin::Buoy] turtle_buoy::link Virtual gate crossed 
-counterclockwise! (25% completed)
+[ruby $(which gz) sim-1] [Dbg] [WildlifeScoringPlugin.cc:329] platypus::link Transition from NEVER_ENGAGED to ENGAGED
+[ruby $(which gz) sim-1] [Dbg] [WildlifeScoringPlugin.cc:389] platypus::link Virtual gate incorrectly crossed counterclockwise! (0% completed)
+
 ```

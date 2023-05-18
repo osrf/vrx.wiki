@@ -9,13 +9,12 @@ An underwater acoustic beacon broadcasts range, bearing and elevation indicating
 ### Step 1: Launch the example
 ```
 ros2 launch vrx_gz competition.launch.py world:=acoustic_perception_task
-
 ```
 
 ### Step 2: Subscribe to the relevant topics 
 
 - The acoustic beacon advertises the range, bearing and elevation from the WAM-V.  Subscribe to its topic (given as a [ros_gz_interfaces::msg::
-ParamVec](https://github.com/gazebosim/ros_gz/blob/ros2/ros_gz_interfaces/msg/ParamVec.msg) message)via: 
+ParamVec](https://github.com/gazebosim/ros_gz/blob/ros2/ros_gz_interfaces/msg/ParamVec.msg) message) via: 
 ```
 ros2 topic echo /wamv/pingers/pinger/range_bearing
 ```

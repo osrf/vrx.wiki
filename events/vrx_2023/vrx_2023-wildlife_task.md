@@ -1,5 +1,5 @@
 # Task 5: Wildlife Encounter and Avoid 
-TODO: Update all
+
 ![](images/wildlife_2023.png)
 
 ## Summary

@@ -8,7 +8,7 @@ In this task, the vehicle remains in a fixed location and markers will appear in
 
 ### Step 1: Launch the example
 ```
-ros2 launch vrx_gz competition.launch.py world:=practice_2022_perception0_task
+ros2 launch vrx_gz competition.launch.py world:=perception_task
 ```
 
 ### Step 2: Subscribe to the relevant topics and view images

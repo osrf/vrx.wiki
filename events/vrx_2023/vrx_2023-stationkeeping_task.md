@@ -7,7 +7,7 @@ Navigate to the goal pose and hold station. The best solutions will minimize the
 ## How to Run
 ### Step 1: Launch the example
 ```
-ros2 launch vrx_gz competition.launch.py world:=practice_2022_stationkeeping0_task
+ros2 launch vrx_gz competition.launch.py world:=stationkeeping_task
 ```
 
 ### Step 2: Subscribe to relevant topics
@@ -34,6 +34,6 @@ ros2 topic echo /vrx/stationkeeping/pose_error
 ros2 topic echo /vrx/stationkeeping/mean_pose_error
 ```
 
-### Notes:
+<!-- ### Notes: -->
 <!--* Further details on scoring can be found by exploring the `stationkeeping_scoring_plugin` found [here](https://github.com/osrf/vrx/blob/main/vrx_gz/src/StationkeepingScoringPlugin.hh). -->
-* To customize your WAM-V sensor and thruster configurations, see [this tutorial](https://github.com/osrf/vrx/wiki/Customizing-the-WAM-V)
+<!-- * To customize your WAM-V sensor and thruster configurations, see [this tutorial](https://github.com/osrf/vrx/wiki/Customizing-the-WAM-V) -->

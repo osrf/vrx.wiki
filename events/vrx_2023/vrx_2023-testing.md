@@ -60,7 +60,7 @@ In this step you will set up your platform and specify which task you want to ev
    ```
    cd ~/vrx_ws/src/vrx-docker
    mkdir -p generated/task_generated/$TASK/worlds
-   cp ~/vrx_ws/src/vrx/vrx_gazebo/worlds/2022_practice/$TASK*.world generated/task_generated/$TASK/worlds/
+   cp ~/vrx_ws/src/vrx/vrx_gz/worlds/2022_practice/practice_2022_$TASK*.sdf generated/task_generated/$TASK/worlds/
    ```
 1. Define a TRIAL variable to indicate which of the task worlds you would like to run (options are 0,1,2).
    ```bash

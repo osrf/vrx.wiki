@@ -1,4 +1,4 @@
-[Note: Under construction. Thanks for your patience as we update these tutorials for VRX 2.0.0+. Tutorials listed below without links are not yet finished.]
+[Note: Under construction. Thanks for your patience as we update these tutorials for VRX 2.0.0+. Tutorial sequences marked with asterisk are still under development.]
 
 # Tutorials
 
@@ -39,18 +39,18 @@ We recommend following the tutorials in numerical order as each one builds off t
 * [Customizing WAM-V Components](https://github.com/osrf/vrx/wiki/custom_components_tutorial)
 </details>
 
-### Customizing the WAM-V (Intermediate) 
+### [Customizing the WAM-V (Intermediate)](https://github.com/osrf/vrx/wiki/env_params_tutorial)\*
 <details>
 <summary>How to specify custom dynamics and propulsion characterists (coming soon)</summary>
 
-* 
+* [WAM-V Hydrodynamics and Propulsion Characteristics](https://github.com/osrf/vrx/wiki/env_params_tutorial)
 </details>
 
-### Customizing Environmental Factors
+### [Customizing Environmental Factors](https://github.com/osrf/vrx/wiki/env_params_tutorial)\*
 <details>
 <summary>How to specify wind and wave behavior, fog and ambient light.</summary>
 
-* [Change Plugin Parameters](https://github.com/osrf/vrx/wiki/Changing-plugin-parameters)
+* [Customizing Environmental Parameters](https://github.com/osrf/vrx/wiki/env_params_tutorial)
 </details>
 
 ## Tutorials for Specific VRX Events

@@ -1,6 +1,5 @@
 # Task 8: Scan and Dock and Deliver 
 
-TODO: Update all
 
 ![](images/scan_dock_2023.png)
 

@@ -42,7 +42,7 @@ To see the effect of publishing various values to the thruster topics, double cl
 #### Example: Exceeding Max Angle 
 * Reset all values back to 0 to turn off the thrusters and return them to their original position.
 * Now change the left and right `thrust` values back to 2 and change the left and right thruster angles to -10.
-* We have set the maximum thruster angle to &#177 pi (&#177 3.14), so `-10` will be clipped to `${-pi}` or `-3.14`.
+* We have set the maximum thruster angle to $\pm$ pi ($\pm$ 3.14), so `-10` will be clipped to `${-pi}` or `-3.14`.
 * This will cause the left and right thrusters to rotate -180 degrees (-pi radians) in the clockwise (negative) direction, as shown below. 
 
 ![rqt Publisher Angle Clip Demo](images/rqt_pub_pos_clip.png)

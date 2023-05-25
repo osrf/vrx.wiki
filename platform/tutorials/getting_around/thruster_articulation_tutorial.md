@@ -49,9 +49,6 @@ To see the effect of publishing various values to the thruster topics, double cl
 
 The WAM-V should now move backwards.
 
-<!-- #### Note:
-
-The thruster angle is controlled by a pre-tuned PID controller at the rotating joint. It does not move the angle immediately to the position being subscribed to, but uses a PID controller to send force commands to the joint to reach the desired angle quickly and accurately. The PID constants can be tuned for different desired use. -->
 
 ## Teleop_tutorial control of thruster articulation
 * Limited control of the thruster angles is also supported using gamepad control. Read the [Teleop Tutorial](https://github.com/osrf/vrx/wiki/teleop_tutorial) for more information.

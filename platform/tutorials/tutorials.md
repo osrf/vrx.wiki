@@ -57,7 +57,12 @@ We recommend following the tutorials in numerical order as each one builds off t
 
 ### VRX Competition 2023
 
-#### [How to Participate]
+#### [How to Participate](https://github.com/osrf/vrx/wiki/vrx_2023-participation_overview)
+<details>
+<summary>A breakdown of phases of VRX Competition and submission guidelines.</summary>
+
+</details>
+
 
 #### [How to Practice](https://github.com/osrf/vrx/wiki/vrx_2023-task_tutorials)
 <details>

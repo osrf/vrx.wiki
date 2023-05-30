@@ -59,15 +59,30 @@ We recommend following the tutorials in numerical order as each one builds off t
 
 #### [How to Participate](https://github.com/osrf/vrx/wiki/vrx_2023-participation_overview)
 <details>
-<summary>A breakdown of phases of VRX Competition and submission guidelines.</summary>
+<summary>An explanation of the phases of VRX Competition and submission guidelines.</summary>
 
+* [Overview](https://github.com/osrf/vrx/wiki/vrx_2023-participation_overview)
+* [Phase 1: Hello World](https://github.com/osrf/vrx/wiki/vrx_2023-phase1_hello_world)
+* [Phase 2: Dress Rehearsal](https://github.com/osrf/vrx/wiki/vrx_2023-phase2_dress_rehearsal)
+* [Phase 3: VRX Challenge](https://github.com/osrf/vrx/wiki/vrx_2023-phase3_challenge)
+* [Submission Process](https://github.com/osrf/vrx/wiki/vrx_2023-submission_process)
+* [Validation](https://github.com/osrf/vrx/wiki/vrx_2023-validation)
+* [Testing](https://github.com/osrf/vrx/wiki/vrx_2023-testing)
 </details>
-
 
 #### [How to Practice](https://github.com/osrf/vrx/wiki/vrx_2023-task_tutorials)
 <details>
-<summary>A breakdown of tasks for the upcoming VRX Competition.</summary>
+<summary>A breakdown of tasks for the VRX 2023 Competition.</summary>
 
+* [Overview](https://github.com/osrf/vrx/wiki/vrx_2023-task_tutorials.md)
+* [Task 1: Stationkeeping](https://github.com/osrf/vrx/wiki/vrx_2023-stationkeeping_task.md)
+* [Task 2: Wayfinding](https://github.com/osrf/vrx/wiki/vrx_2023-wayfinding_task.md)
+* [Task 3: Perception](https://github.com/osrf/vrx/wiki/vrx_2023-perception_task.md)
+* [Task 4: Acoustic Perception](https://github.com/osrf/vrx/wiki/vrx_2023-acoustic_perception_task.md)
+* [Task 8: Wildlife Encounter and Avoid](https://github.com/osrf/vrx/wiki/vrx_2023-wildlife_task.md)
+* [Task 5: Acoustic Tracking](https://github.com/osrf/vrx/wiki/vrx_2023-acoustic_tracking_task.md)
+* [Task 6: Follow the Path](https://github.com/osrf/vrx/wiki/vrx_2023-follow_the_path_task.md)
+* [Task 7: Scan, Dock and Deliver](https://github.com/osrf/vrx/wiki/vrx_2023-scan_dock_deliver_task.md)
 </details>
 
 ### [VRX Competition 2022](https://github.com/osrf/vrx/wiki/vrx_2022-task_tutorials)

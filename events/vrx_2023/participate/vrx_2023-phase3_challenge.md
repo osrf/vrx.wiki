@@ -68,3 +68,6 @@ As a rule, late submissions will not be accepted. All teams must submit the requ
 Some features of docker require extra command line arguments. If your team would like to specify an extra command line argument when executing your submitted docker image, please let the VRX Technical Team know as soon as possible by creating a new issue in the issue tracker. We will deal with these requests on a case by case basis.  We will make every effort to be as flexible as we can with the team solutions while providing a fair competition for all.  
 
 We do not expect many teams to want or need the flexibility to add additional command line arguments, but in cases were it can allow teams to innovate without giving them a competitive advantage, we want to work to make that happen.
+
+|Back: [Phase 2: Dress Rehearsal](https://github.com/osrf/vrx/wiki/vrx_2023-phase2_dress_rehearsal)|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Submission Process](https://github.com/osrf/vrx/wiki/vrx_2023-submission_process)|
+|:--|:-:|--:|

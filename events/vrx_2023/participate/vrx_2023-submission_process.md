@@ -76,3 +76,6 @@ Before submitting your pull request we recommend that you validate your submissi
     * Click on the `Create pull request` button and wait for your pull request to be approved and merged.
 
 ![vrx_2023_submission](https://github.com/osrf/vrx/assets/8611855/2230a2a2-23c8-4327-a45b-001003fa1622)
+
+|Back: [Phase 3: VRX Challenge](https://github.com/osrf/vrx/wiki/vrx_2023-phase3_challenge)|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Validation](https://github.com/osrf/vrx/wiki/vrx_2023-validation)|
+|:--|:-:|--:|

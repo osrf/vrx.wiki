@@ -48,7 +48,7 @@ of launching your environment and subscribing to any available task-specific mes
 
 TODO: Update placeholders with full tutorials
 
-### Task 1: [Station Keeping](https://github.com/osrf/vrx/wiki/vrx_2023-stationkeeping_task)
+### Task 1: [Stationkeeping](https://github.com/osrf/vrx/wiki/vrx_2023-stationkeeping_task)
 
 ### Task 2: [Wayfinding](https://github.com/osrf/vrx/wiki/vrx_2023-wayfinding_task)
 
@@ -64,3 +64,5 @@ TODO: Update placeholders with full tutorials
 
 ### Task 8: [Scan and Dock and Deliver](https://github.com/osrf/vrx/wiki/vrx_2023-scan_dock_deliver_task)
 
+|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Stationkeeping](https://github.com/osrf/vrx/wiki/vrx_2023-stationkeeping_task)|
+|:--|--:|

@@ -53,3 +53,6 @@ for the first animal, and replacing "X" with sequential integers for each additi
 [ruby $(which gz) sim-1] [Dbg] [WildlifeScoringPlugin.cc:389] platypus::link Virtual gate incorrectly crossed counterclockwise! (0% completed)
 
 ```
+
+|Back: [Acoustic Perception](https://github.com/osrf/vrx/wiki/vrx_2023-acoustic_perception_task)|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Follow the Path](https://github.com/osrf/vrx/wiki/vrx_2023-follow_the_path_task)|
+|:--|:-:|--:|

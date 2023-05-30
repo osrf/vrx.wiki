@@ -38,3 +38,6 @@ ros2 topic echo /vrx/wayfinding/mean_error
 ```
 <!-- ### Notes
 * You are encouraged to explore the scoring code, `wayfinding_scoring_plugin`, found [here](https://github.com/osrf/vrx/blob/master/vrx_gazebo/include/vrx_gazebo/wayfinding_scoring_plugin.hh). -->
+
+|Back: [Stationkeeping](https://github.com/osrf/vrx/wiki/vrx_2023-stationkeeping_task)|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Perception](https://github.com/osrf/vrx/wiki/vrx_2023-perception_task)|
+|:--|:-:|--:|

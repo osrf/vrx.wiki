@@ -29,3 +29,6 @@ ros2 topic echo /vrx/task/info
 ros2 launch vrx_gz usv_joy_teleop.launch
 ```
 The goal pose at every timestep is calculated as the vertical projection from the acoustic beacon to the surface of the water.  Your score is incremented based on the distance between the WAM-V and the current goal pose - which will move, as the the beacon is moving.  Collisions with obstacles will result in a score penalty.
+
+|Back: [Follow the Path](https://github.com/osrf/vrx/wiki/vrx_2023-follow_the_path_task)|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Scan and Dock and Deliver](https://github.com/osrf/vrx/wiki/vrx_2023-scan_dock_deliver_task)|
+|:--|:-:|--:|

@@ -29,3 +29,6 @@ ros2 topic echo /vrx/task/info
 ros2 launch vrx_gz usv_joy_teleop.launch
 ```
 The overall performance for each run is scored based on the time it takes for the WAM-V to reach the beacon location.
+
+|Back: [Perception](https://github.com/osrf/vrx/wiki/vrx_2023-perception_task)|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Wildlife Encounter and Avoid](https://github.com/osrf/vrx/wiki/vrx_2023-wildlife_task)|
+|:--|:-:|--:|

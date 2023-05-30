@@ -34,3 +34,5 @@ ros2 topic echo /vrx/task/info
 - Only the first submission for each trial will be considered
 <!-- - Further details on scoring can be found by exploring the `perception_scoring_plugin` found [here](https://github.com/osrf/vrx/blob/master/vrx_gazebo/include/vrx_gazebo/perception_scoring_plugin.hh). -->
 
+|Back: [Wayfinding](https://github.com/osrf/vrx/wiki/vrx_2023-wayfinding_task)|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Acoustic Perception](https://github.com/osrf/vrx/wiki/vrx_2023-acoustic_perception_task)|
+|:--|:-:|--:|

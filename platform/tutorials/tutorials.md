@@ -77,10 +77,10 @@ We recommend following the tutorials in numerical order as each one builds off t
 * [Task 2: Wayfinding](https://github.com/osrf/vrx/wiki/vrx_2023-wayfinding_task)
 * [Task 3: Perception](https://github.com/osrf/vrx/wiki/vrx_2023-perception_task)
 * [Task 4: Acoustic Perception](https://github.com/osrf/vrx/wiki/vrx_2023-acoustic_perception_task)
-* [Task 8: Wildlife Encounter and Avoid](https://github.com/osrf/vrx/wiki/vrx_2023-wildlife_task)
-* [Task 5: Acoustic Tracking](https://github.com/osrf/vrx/wiki/vrx_2023-acoustic_tracking_task)
+* [Task 5: Wildlife Encounter and Avoid](https://github.com/osrf/vrx/wiki/vrx_2023-wildlife_task)
 * [Task 6: Follow the Path](https://github.com/osrf/vrx/wiki/vrx_2023-follow_the_path_task)
-* [Task 7: Scan, Dock and Deliver](https://github.com/osrf/vrx/wiki/vrx_2023-scan_dock_deliver_task)
+* [Task 7: Acoustic Tracking](https://github.com/osrf/vrx/wiki/vrx_2023-acoustic_tracking_task)
+* [Task 8: Scan, Dock and Deliver](https://github.com/osrf/vrx/wiki/vrx_2023-scan_dock_deliver_task)
 </details>
 
 ### [Package Your Submission with Docker](https://github.com/osrf/vrx/wiki/vrx_competitor_image)

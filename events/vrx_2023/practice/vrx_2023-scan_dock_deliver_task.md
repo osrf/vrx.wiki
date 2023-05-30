@@ -68,3 +68,6 @@ The following ROS topics and services are used in this task:
 [Msg] Successfully docked in [bay2]. Awarding 15 points.
 [Msg] Docked in correct dock [bay2]. Awarding 20 more points.
 ``` -->
+
+|Back: [Acoustic Tracking](https://github.com/osrf/vrx/wiki/vrx_2023-acoustic_tracking_task)|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|
+|:--|--:|

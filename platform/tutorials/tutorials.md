@@ -72,18 +72,18 @@ We recommend following the tutorials in numerical order as each one builds off t
 <details>
 <summary>A breakdown of tasks for the VRX 2023 Competition.</summary>
 
-* [Overview](https://github.com/osrf/vrx/wiki/vrx_2023-task_tutorials.md)
-* [Task 1: Stationkeeping](https://github.com/osrf/vrx/wiki/vrx_2023-stationkeeping_task.md)
-* [Task 2: Wayfinding](https://github.com/osrf/vrx/wiki/vrx_2023-wayfinding_task.md)
-* [Task 3: Perception](https://github.com/osrf/vrx/wiki/vrx_2023-perception_task.md)
-* [Task 4: Acoustic Perception](https://github.com/osrf/vrx/wiki/vrx_2023-acoustic_perception_task.md)
-* [Task 8: Wildlife Encounter and Avoid](https://github.com/osrf/vrx/wiki/vrx_2023-wildlife_task.md)
-* [Task 5: Acoustic Tracking](https://github.com/osrf/vrx/wiki/vrx_2023-acoustic_tracking_task.md)
-* [Task 6: Follow the Path](https://github.com/osrf/vrx/wiki/vrx_2023-follow_the_path_task.md)
-* [Task 7: Scan, Dock and Deliver](https://github.com/osrf/vrx/wiki/vrx_2023-scan_dock_deliver_task.md)
+* [Overview](https://github.com/osrf/vrx/wiki/vrx_2023-task_tutorials)
+* [Task 1: Stationkeeping](https://github.com/osrf/vrx/wiki/vrx_2023-stationkeeping_task)
+* [Task 2: Wayfinding](https://github.com/osrf/vrx/wiki/vrx_2023-wayfinding_task)
+* [Task 3: Perception](https://github.com/osrf/vrx/wiki/vrx_2023-perception_task)
+* [Task 4: Acoustic Perception](https://github.com/osrf/vrx/wiki/vrx_2023-acoustic_perception_task)
+* [Task 8: Wildlife Encounter and Avoid](https://github.com/osrf/vrx/wiki/vrx_2023-wildlife_task)
+* [Task 5: Acoustic Tracking](https://github.com/osrf/vrx/wiki/vrx_2023-acoustic_tracking_task)
+* [Task 6: Follow the Path](https://github.com/osrf/vrx/wiki/vrx_2023-follow_the_path_task)
+* [Task 7: Scan, Dock and Deliver](https://github.com/osrf/vrx/wiki/vrx_2023-scan_dock_deliver_task)
 </details>
 
-### [Package Your Submission with Docker]
+### [Package Your Submission with Docker](https://github.com/osrf/vrx/wiki/vrx_competitor_image)
 <details>
 <summary>To participate in the VRX competition, teams must create a Docker image that runs their virtual autonomous system. The following sequences explain how to produce, interact with, and debug a competitor image.</summary>
 

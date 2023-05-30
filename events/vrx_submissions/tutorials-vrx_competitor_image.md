@@ -31,4 +31,4 @@ A brief explanation of Docker images and containers, and how they relate to the 
 </details>
 
 |Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Docker Orientation for VRX Competitors](https://github.com/osrf/vrx/wiki/vrx_2023-wildlife_task)|
-|:--|:-:|--:|
+|:--|--:|

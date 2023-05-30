@@ -12,5 +12,5 @@
 * Follow this link to create a Dockerhub account [here](https://hub.docker.com/signup) if you do not already have one.
 * Take note of your username.
 
-|Back: [Image Creation Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_make_competitor_image)|Top: [VRX Docker Image Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image)|Next: [Option 1: Interactive](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_interactive)|
+|Back: [Image Creation Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_make_competitor_image)|Up: [VRX Docker Image Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image)|Next: [Option 1: Interactive](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_interactive)|
 |:--|:-:|--:|  

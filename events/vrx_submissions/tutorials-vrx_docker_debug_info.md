@@ -89,5 +89,5 @@ These instructions assume you have modified your `run_trial.bash` script as desc
 * Since our Docker image represents the WAMV platform, this is analoguous to compiling software on the WAMV _after_ it has been placed in the water.
 * Although there may be some exceptional cases where building on the fly might make sense, generally the best practice is to build any required system software into the image during the image build process.
 
-|Back: [Troubleshooting Prerequisites](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_before_trouble) | Top: [VRX Docker Image Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image) | Next: [Examine a Running Container](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_examine)|
+|Back: [Troubleshooting Prerequisites](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_before_trouble) | Up: [VRX Docker Image Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image) | Next: [Examine a Running Container](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_examine)|
 |:--|:-:|--:|

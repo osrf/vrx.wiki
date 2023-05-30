@@ -192,5 +192,5 @@ We will now use the `docker build` command to create an image from the `Dockerfi
 * The solution is generally to make sure the same run command both sets up the environment and immediately calls the command that requires it.
 * For specific working examples, please see the minimal working examples provided in the [`vrx-repository`](https://github.com/osrf/vrx-docker/tree/master/mwes) and discussed in the next tutorial. 
 
-|Back: [Option 1: Interactive](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_interactive) |Top: [VRX Docker Image Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image)|Next: [Minimal Working Examples](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_mwes)|
+|Back: [Option 1: Interactive](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_interactive) |Up: [VRX Docker Image Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image)|Next: [Minimal Working Examples](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_mwes)|
 |:--|:-:|--:|

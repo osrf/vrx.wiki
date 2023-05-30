@@ -56,6 +56,5 @@ In this example we assume that, instead of the `vrx` repository, a team would li
 * This feature of the `COPY` command makes it particularly well-suited for a development workflow.
 * In contrast, if you were to clone a source repository directly into the image using the a `RUN` command, Docker would have no way to detect a change in the remote repository, and would always use a locally cached version unless you were to modify the `Dockerfile` itself or force a full rebuild with the `-no-cache` option. Consequently, this approach can cause your image to go out of sync with your latest changes and is usually not recommended.
 
-|Back: [Option 2: Scripted](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_scripted) |Top: [VRX Docker Image Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image)|Next: [Troubleshooting Trial Runs](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_troubleshooting)|
+|Back: [Option 2: Scripted](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_scripted) |Up: [VRX Docker Image Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image)|Next: [Troubleshooting Trial Runs](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_troubleshooting)|
 |:--|:-:|--:|
- 

@@ -45,5 +45,5 @@ the startup command so it launches an interactive bash session instead.
   ```
 * Once you are logged in, you can call your startup script manually to debug.
 
-|Back: [Examine a Running Container](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_examine) | Top: [VRX Docker Image Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image) | Next: [Run a Trial Manually](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_manual_trial)|
+|Back: [Examine a Running Container](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_examine) | Up: [VRX Docker Image Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image) | Next: [Run a Trial Manually](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_manual_trial)|
 |:--|:-:|--:|

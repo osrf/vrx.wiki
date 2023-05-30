@@ -76,5 +76,5 @@ will close at the end of the trial.
 * In addition, if the container is crashing or exiting early, there may not be time to log in and interact with it.
 * The next tutorial provides one way of working around these limitations, by launching the competitor image manually. 
 
-|Back: [Basic Debugging](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_debug_info) | Top: [VRX Docker Image Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image) | Next: [Run a Container Manually](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_manual_run)|
+|Back: [Basic Debugging](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_debug_info) | Up: [VRX Docker Image Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image) | Next: [Run a Container Manually](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_manual_run)|
 |:--|:-:|--:|

@@ -161,5 +161,5 @@ As you develop your image, you may need to add files from your host system. Ther
   ```
 * For full documentation of the `docker cp` command, see https://docs.docker.com/engine/reference/commandline/cp/
 
-|Back: [Image Creation Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_setup)|Top: [VRX Docker Image Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image)|Next: [Option 2: Scripted](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_scripted)|
+|Back: [Image Creation Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_setup)|Up: [VRX Docker Image Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image)|Next: [Option 2: Scripted](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_scripted)|
 |:--|:-:|--:|  

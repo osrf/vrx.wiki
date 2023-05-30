@@ -21,11 +21,11 @@ A test run of the competition. Teams submit preliminary solutions and get to see
 The main event. Teams submit their finished solutions and receive scores and final rankings.
 
 ## Test your solution
-* Before you submit, [validate your solution](https://github.com/osrf/vrx/wiki/vrx_2023-validation)\* to make sure it passes simple sanity checks.
+* Before you submit, [validate your solution](https://github.com/osrf/vrx/wiki/vrx_2023-validation) to make sure it passes simple sanity checks.
 * As you develop your solution, we strongly recommend you [evaluate it](https://github.com/osrf/vrx/wiki/vrx_2023-testing)\* by running a local copy of the VRX server to see your scores for various tasks.
 
 ## Submit your solution
-* [Submission process](https://github.com/osrf/vrx/wiki/vrx_2023-submission_process)\*: 
+* [Submission process](https://github.com/osrf/vrx/wiki/vrx_2023-submission_process): 
 How to submit your solution for a phase.
 
 ## See how you did 

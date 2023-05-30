@@ -54,8 +54,16 @@ We recommend following the tutorials in numerical order as each one builds off t
 </details>
 
 ## Tutorials for Specific VRX Events
-### [VRX Competition 2023](https://github.com/osrf/vrx/wiki/vrx_2023-task_tutorials)
-A breakdown of tasks for the upcoming VRX Competition.
+
+### VRX Competition 2023
+
+#### [How to Participate]
+
+#### [How to Practice](https://github.com/osrf/vrx/wiki/vrx_2023-task_tutorials)
+<details>
+<summary>A breakdown of tasks for the upcoming VRX Competition.</summary>
+
+</details>
 
 ### [VRX Competition 2022](https://github.com/osrf/vrx/wiki/vrx_2022-task_tutorials)
 Archived tutorials for tasks from VRX 2022. 

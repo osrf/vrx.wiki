@@ -58,7 +58,7 @@ TODO: Update placeholders with full tutorials
 
 ### Task 5: [Wildlife Encounter and Avoid](https://github.com/osrf/vrx/wiki/vrx_2023-wildlife_task)
 
-### Task 6: [Follow the Path](https://github.com/osrf/vrx/wiki/vrx_2022-gymkhana_task)
+### Task 6: [Follow the Path](https://github.com/osrf/vrx/wiki/vrx_2023-follow_the_path_task)
 
 ### Task 7: [Acoustic Tracking](https://github.com/osrf/vrx/wiki/vrx_2023-acoustic_tracking_task)
 

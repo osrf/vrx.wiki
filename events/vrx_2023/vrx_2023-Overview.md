@@ -8,6 +8,7 @@ Links marked with a \* are still being updated for VRX 2023; thanks for your pat
 * Visit the [VRX Competition 2023 website](https://robotx.org/vrx-2023) to read about the competition tasks, rules, scoring and deadlines.
 * Note that fee-waivers are available to any team who wishes to apply.
 * Follow the [VRX tutorials](https://github.com/osrf/vrx/wiki/) to learn how to install and use the VRX simulation platform.
+* Follow the [VRX 2023 Competition Task Tutorials](https://github.com/osrf/vrx/wiki/vrx_2023-task_tutorials) for a walk through of each task.
 
 ## Create your solutions
 Competitors must develop and submit solutions to each of the three phases of the competition. Follow the links below for details about each phase:

@@ -83,7 +83,7 @@ We recommend following the tutorials in numerical order as each one builds off t
 * [Task 8: Scan, Dock and Deliver](https://github.com/osrf/vrx/wiki/vrx_2023-scan_dock_deliver_task)
 </details>
 
-### [Package Your Submission with Docker](https://github.com/osrf/vrx/wiki/vrx_competitor_image)
+### [Package Your Submission with Docker](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image)
 <details>
 <summary>To participate in the VRX competition, teams must create a Docker image that runs their virtual autonomous system. The following sequences explain how to produce, interact with, and debug a competitor image.</summary>
 

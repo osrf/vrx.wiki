@@ -53,11 +53,10 @@ We recommend following the tutorials in numerical order as each one builds off t
 * [Customizing Environmental Parameters](https://github.com/osrf/vrx/wiki/env_params_tutorial)
 </details>
 
-## Tutorials for Specific VRX Events
 
-### VRX Competition 2023
+## VRX Competition 2023
 
-#### [How to Participate](https://github.com/osrf/vrx/wiki/vrx_2023-participation_overview)
+### [How to Participate](https://github.com/osrf/vrx/wiki/vrx_2023-participation_overview)
 <details>
 <summary>An explanation of the phases of VRX Competition and submission guidelines.</summary>
 
@@ -70,7 +69,7 @@ We recommend following the tutorials in numerical order as each one builds off t
 * [Testing](https://github.com/osrf/vrx/wiki/vrx_2023-testing)
 </details>
 
-#### [How to Practice](https://github.com/osrf/vrx/wiki/vrx_2023-task_tutorials)
+### [How to Practice](https://github.com/osrf/vrx/wiki/vrx_2023-task_tutorials)
 <details>
 <summary>A breakdown of tasks for the VRX 2023 Competition.</summary>
 
@@ -84,6 +83,8 @@ We recommend following the tutorials in numerical order as each one builds off t
 * [Task 6: Follow the Path](https://github.com/osrf/vrx/wiki/vrx_2023-follow_the_path_task.md)
 * [Task 7: Scan, Dock and Deliver](https://github.com/osrf/vrx/wiki/vrx_2023-scan_dock_deliver_task.md)
 </details>
+
+## Tutorials for Past VRX Events
 
 ### [VRX Competition 2022](https://github.com/osrf/vrx/wiki/vrx_2022-task_tutorials)
 Archived tutorials for tasks from VRX 2022. 

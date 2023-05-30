@@ -53,7 +53,6 @@ We recommend following the tutorials in numerical order as each one builds off t
 * [Customizing Environmental Parameters](https://github.com/osrf/vrx/wiki/env_params_tutorial)
 </details>
 
-
 ## VRX Competition 2023
 
 ### [How to Participate](https://github.com/osrf/vrx/wiki/vrx_2023-participation_overview)
@@ -82,6 +81,38 @@ We recommend following the tutorials in numerical order as each one builds off t
 * [Task 5: Acoustic Tracking](https://github.com/osrf/vrx/wiki/vrx_2023-acoustic_tracking_task.md)
 * [Task 6: Follow the Path](https://github.com/osrf/vrx/wiki/vrx_2023-follow_the_path_task.md)
 * [Task 7: Scan, Dock and Deliver](https://github.com/osrf/vrx/wiki/vrx_2023-scan_dock_deliver_task.md)
+</details>
+
+### [Package Your Submission with Docker]
+<details>
+<summary>To participate in the VRX competition, teams must create a Docker image that runs their virtual autonomous system. The following sequences explain how to produce, interact with, and debug a competitor image.</summary>
+
+#### [Docker Orientation for VRX Competitors](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_orientation)
+A brief explanation of Docker images and containers, and how they relate to the VRX competition.
+
+#### [Creating a Competitor Image](https://github.com/osrf/vrx/wiki/tutorials-vrx_make_competitor_image)
+<details>
+<summary>This sequence of tutorials explains how to create and interact with a competitor image.</summary>
+
+* [Image Creation Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_make_competitor_image)
+* [Preparation](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_setup)
+* [Interactive process using `docker commit`](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_interactive)
+* [Scripted process using a `Dockerfile`](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_scripted)
+* [Minimal Working Examples](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_mwes)
+</details>
+
+#### [Troubleshooting trial runs](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_troubleshooting)
+<details>
+<summary>This sequence of tutorials explains how to test and debug a competitor image.</summary>
+
+* [Troubleshooting Overview](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_troubleshooting)
+* [Troubleshooting Prerequisites](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_before_trouble)
+* [Get basic debugging information](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_debug_info)
+* [Examine a running container](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_examine)
+* [Run your container manually](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_manual_run)
+* [Run a trial manually](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_manual_trial)
+
+</details>
 </details>
 
 ## Tutorials for Past VRX Events

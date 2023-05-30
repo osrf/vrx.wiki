@@ -1,6 +1,6 @@
 # VRX Docker Image Overview
 
-To participate in the VRX competition, teams must create a Docker image that runs their virtual autonomous system. The sequences of tutorials linked below explains how to produce and interact with, and debug a competitor image. (Click the summary for each section to expand the details.)
+To participate in the VRX competition, teams must create a Docker image that runs their virtual autonomous system. The sequences of tutorials linked below explains how to produce and interact with, and debug a competitor image.
 
 ## [Docker Orientation for VRX Competitors](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_orientation)
 A brief explanation of Docker images and containers, and how they relate to the VRX competition.

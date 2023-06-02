@@ -7,7 +7,6 @@ Run the simulation with our custom WAM-V, set up to provide simulated odometry (
 
 ```
 ros2 launch vrx_gz competition.launch.py world:=sydney_regatta urdf:='/home/username/vrx_ws/src/vrx/vrx_urdf/wamv_gazebo/urdf/wamv_ground_truth.urdf'
-
 ```
 Leave this simulation running for the remainder of the tutorial. In the steps below, you will use the robot_state_publisher to make the simulated data available to RViz.
 
@@ -15,7 +14,6 @@ Leave this simulation running for the remainder of the tutorial. In the steps be
 To open RViz with a configuration made for the WAM-V, open a new terminal and run:
 ```
 ros2 launch vrx_gazebo rviz.launch.py
-
 ```
 
 RViz should open and display the WAM-V and a camera! Try [driving around](https://github.com/osrf/vrx/wiki/teleop_tutorial) to see the different sensor measurements in RViz.

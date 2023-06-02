@@ -21,7 +21,7 @@ ros2 launch vrx_gazebo rviz.launch.py
 RViz should open and display the WAM-V and a camera! Try [driving around](https://github.com/osrf/vrx/wiki/teleop_tutorial) to see the different sensor measurements in RViz.
 
 
-![rviz_video](images/rviz_vid.webm)
+![rviz_video](images/rviz_video.gif)
 
 ## Customizing RViz
 The example launch file above runs RViz with a preconfigured set of topics. You can add, remove, and edit topics and more from within the RViz GUI to better visualize your robot.

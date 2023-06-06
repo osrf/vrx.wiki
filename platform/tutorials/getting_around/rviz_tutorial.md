@@ -8,7 +8,10 @@ Run the simulation with our custom WAM-V, set up to provide simulated odometry (
 ```
 ros2 launch vrx_gz competition.launch.py world:=sydney_regatta urdf:='/home/username/vrx_ws/src/vrx/vrx_urdf/wamv_gazebo/urdf/wamv_ground_truth.urdf'
 ```
-Leave this simulation running for the remainder of the tutorial. In the steps below, you will use the robot_state_publisher to make the simulated data available to RViz.
+Leave this simulation running for the remainder of the tutorial. In the steps below, you will use the robot_state_publisher and joint_state_publisher to make the simulated data available to RViz.  If you do not already have the joint_state_publisher on your system, install it to allow RVIZ to see non-static joint states' transforms:
+```
+sudo apt-get install ros-humble-joint-state-publisher
+```
 
 ## Running RViz
 To open RViz with a configuration made for the WAM-V, open a new terminal and run:

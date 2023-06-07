@@ -39,9 +39,6 @@ In preparation for developing an automated solution, we recommend using a gamepa
 
 For more guidance and information, check out the [Teleop tutorial](https://github.com/osrf/vrx/wiki/teleop_tutorial).
 
-TODO: Include tutorial on driving via programming
-
-
 ## Individual Tasks ##
 The following quick start instructions walk you through the initial process
 of launching your environment and subscribing to any available task-specific messages.

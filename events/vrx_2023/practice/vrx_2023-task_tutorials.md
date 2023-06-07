@@ -43,8 +43,6 @@ For more guidance and information, check out the [Teleop tutorial](https://githu
 The following quick start instructions walk you through the initial process
 of launching your environment and subscribing to any available task-specific messages.
 
-TODO: Update placeholders with full tutorials
-
 ### Task 1: [Stationkeeping](https://github.com/osrf/vrx/wiki/vrx_2023-stationkeeping_task)
 
 ### Task 2: [Wayfinding](https://github.com/osrf/vrx/wiki/vrx_2023-wayfinding_task)

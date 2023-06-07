@@ -12,7 +12,7 @@ The VRX 2023 Task Descriptions and Technical Guide, available at the [VRX 2023 C
 
 To ensure that your system can adapt to previously-unseen scenarios, teams should test their system at least against all released sample tasks.
 
-To help you prepare, we will provide an updated Phase 2 Task Practice tutorial and practice worlds for VRX 2023. These are under development. However, the [Phase 2 Task Practice](https://github.com//osrf/vrx/wiki/vrx_2022-phase2_practice) tutorial and [example worlds](https://github.com/osrf/vrx/tree/main/vrx_gz/worlds/2023_practice) for VRX 2023 may provide a useful starting point. The example worlds provided will be representative of the task configurations and environmental conditions specified in the task documentation.
+To help you prepare, we will provide an updated Phase 2 Task Practice tutorial [Phase 2 Task Practice](https://github.com//osrf/vrx/wiki/vrx_2022-phase2_practice) tutorial and [example worlds](https://github.com/osrf/vrx/tree/main/vrx_gz/worlds/2023_practice) for VRX 2023. The example worlds provided are representative of the task configurations and environmental conditions specified in the task documentation.
 
 For the evaluation of your Phase 2 submissions, the solutions will be run through each of the example worlds, along with some new configurations that are not released prior to the Phase 2 deadline.  The objective of this approach is to allow teams to practice with some of the actual scenarios they will see in the Phase 2 competition, so that they can compare their local performance with the results from the phase.  We also introduce new, previously-unseen scenarios, to exercise the solutions' ability to deal with new configurations and conditions.
 

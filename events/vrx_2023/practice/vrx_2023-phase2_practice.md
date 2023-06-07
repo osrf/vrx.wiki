@@ -35,7 +35,7 @@ roslaunch vrx_gazebo vrx.launch verbose:=true \
 where you will want to change the value of the `TASK` and `TRIAL` variables to specify the world you want to run.  Also, note that the world files (e.g., `practice_2023_stationkeeping0_task.sdf`) are in the VRX workspace.  In the example above, the workspace is `${HOME}/vrx_ws`.  If your workspace is in another location, you will need to adjust the path.
 
 ## Practice World Details
-### [Task 1: Stationkeeping Practice Worlds](https://github.com/osrf/vrx/wiki/VRX-2022:-Task-1-Practice.md)
+### [Task 1: Stationkeeping Practice Worlds](https://github.com/osrf/vrx/wiki/VRX-2022:-Task-1-Practice)
 ### [Task 2: Wayfinding Practice Worlds](https://github.com/osrf/vrx/wiki/vrx_2022-task2_practice.md)
 ### [Task 3: Perception Practice Worlds](https://github.com/osrf/vrx/wiki/vrx_2022-task3_practice.md)
 ### [Task 4: Wildlife Practice Worlds](https://github.com/osrf/vrx/wiki/vrx_2022-task4_practice.md)

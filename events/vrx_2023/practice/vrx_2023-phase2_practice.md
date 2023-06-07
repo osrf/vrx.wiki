@@ -36,8 +36,8 @@ where you will want to change the value of the `TASK` and `TRIAL` variables to s
 
 ## Practice World Details
 ### [Task 1: Stationkeeping Practice Worlds](https://github.com/osrf/vrx/wiki/VRX-2022:-Task-1-Practice)
-### [Task 2: Wayfinding Practice Worlds](https://github.com/osrf/vrx/wiki/vrx_2022-task2_practice.md)
-### [Task 3: Perception Practice Worlds](https://github.com/osrf/vrx/wiki/vrx_2022-task3_practice.md)
-### [Task 4: Wildlife Practice Worlds](https://github.com/osrf/vrx/wiki/vrx_2022-task4_practice.md)
-### [Task 5: Gymkhana Practice Worlds](https://github.com/osrf/vrx/wiki/vrx_2022-task5_practice.md)
-### [Task 6: Scan and Dock and DeliverPractice Worlds](https://github.com/osrf/vrx/wiki/vrx_2022-task6_practice.md)
+### [Task 2: Wayfinding Practice Worlds](https://github.com/osrf/vrx/wiki/VRX-2022:-Task-2-Practice)
+### [Task 3: Perception Practice Worlds](https://github.com/osrf/vrx/wiki/VRX-2022:-Task-3-Practice)
+### [Task 4: Wildlife Practice Worlds](https://github.com/osrf/vrx/wiki/VRX-2022:-Task-4-Practice)
+### [Task 5: Gymkhana Practice Worlds](https://github.com/osrf/vrx/wiki/VRX-2022:-Task-5-Practice)
+### [Task 6: Scan and Dock and DeliverPractice Worlds](https://github.com/osrf/vrx/wiki/VRX-2022:-Task-6-Practice)

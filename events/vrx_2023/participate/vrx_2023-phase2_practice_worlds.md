@@ -33,3 +33,6 @@ roslaunch vrx_gazebo vrx.launch verbose:=true \
 	  world:=${HOME}/vrx_ws/src/vrx/vrx_gazebo/worlds/2023_practice/practice_2023_${TASK}${TRIAL}_task.sdf
 ```
 where you will want to change the value of the `TASK` and `TRIAL` variables to specify the world you want to run.  Also, note that the world files (e.g., `practice_2023_stationkeeping0_task.sdf`) are in the VRX workspace.  In the example above, the workspace is `${HOME}/vrx_ws`.  If your workspace is in another location, you will need to adjust the path.
+
+|Back: [Phase 2: Dress Rehearsal](https://github.com/osrf/vrx/wiki/vrx_2023-phase2_dress_rehearsal)|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Phase 3: VRX Challenge](https://github.com/osrf/vrx/wiki/vrx_2023-phase3_challenge)|
+|:--|:-:|--:|

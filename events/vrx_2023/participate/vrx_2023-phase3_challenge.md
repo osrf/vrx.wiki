@@ -69,5 +69,5 @@ Some features of docker require extra command line arguments. If your team would
 
 We do not expect many teams to want or need the flexibility to add additional command line arguments, but in cases were it can allow teams to innovate without giving them a competitive advantage, we want to work to make that happen.
 
-|Back: [Phase 2: Dress Rehearsal](https://github.com/osrf/vrx/wiki/vrx_2023-phase2_dress_rehearsal)|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Submission Process](https://github.com/osrf/vrx/wiki/vrx_2023-submission_process)|
+|Back: [Phase 2 Practice Worlds](https://github.com/osrf/vrx/wiki/vrx_2023-phase2_practice_worlds)|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Submission Process](https://github.com/osrf/vrx/wiki/vrx_2023-submission_process)|
 |:--|:-:|--:|

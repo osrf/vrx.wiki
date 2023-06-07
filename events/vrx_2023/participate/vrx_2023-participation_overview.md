@@ -17,6 +17,7 @@ The first VRX milestone. Teams submit a video demonstrating they are able to run
 
 ### [Phase 2: Dress Rehearsal](https://github.com/osrf/vrx/wiki/vrx_2023-phase2_dress_rehearsal) 
 A test run of the competition. Teams submit preliminary solutions and get to see how they currently rank against all other competitors. 
+* See the [Phase 2 Practice Worlds](https://github.com/osrf/vrx/wiki/vrx_2023-phase2_practice_worlds) tutorial for suggestions about practicing for phase 2.
 
 ### [Phase 3: VRX Challenge](https://github.com/osrf/vrx/wiki/vrx_2023-phase3_challenge)
 The main event. Teams submit their finished solutions and receive scores and final rankings.

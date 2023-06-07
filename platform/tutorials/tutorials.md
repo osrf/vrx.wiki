@@ -62,6 +62,7 @@ We recommend following the tutorials in numerical order as each one builds off t
 * [Overview](https://github.com/osrf/vrx/wiki/vrx_2023-participation_overview)
 * [Phase 1: Hello World](https://github.com/osrf/vrx/wiki/vrx_2023-phase1_hello_world)
 * [Phase 2: Dress Rehearsal](https://github.com/osrf/vrx/wiki/vrx_2023-phase2_dress_rehearsal)
+  * [Phase 2 Practice Worlds](https://github.com/osrf/vrx/wiki/vrx_2023-phase2_practice_worlds)
 * [Phase 3: VRX Challenge](https://github.com/osrf/vrx/wiki/vrx_2023-phase3_challenge)
 * [Submission Process](https://github.com/osrf/vrx/wiki/vrx_2023-submission_process)
 * [Validation](https://github.com/osrf/vrx/wiki/vrx_2023-validation)

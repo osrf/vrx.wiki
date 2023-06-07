@@ -13,7 +13,19 @@ See Installation instructions for:
 
 
 ### Installation from Source
-1. Open a terminal and source your ROS 2 installation.
+1. Install the Gazebo prerelease repository (for `ros_gz` binaries):
+   ```
+   sudo sh -c 'echo "deb http://packages.osrfoundation.org/gazebo/ubuntu-prerelease `lsb_release -cs` main" > /etc/apt/sources.list.d/gazebo-prerelease.list'
+   wget https://packages.osrfoundation.org/gazebo.key -O - | sudo apt-key add -
+   sudo apt update
+
+```
+1. Install additional dependencies:
+    ```
+    sudo apt install python3-sdformat13 ros-humble-ros-gzgarden xacro
+    ```
+
+1. Source your ROS 2 installation.
 
    ```
    source /opt/ros/humble/setup.bash
@@ -27,13 +39,6 @@ See Installation instructions for:
     git clone https://github.com/osrf/vrx.git
     ```
 
-1. Clone the `ros_gz` repository and check out the `humble` branch
-
-    ```
-    cd ~/vrx_ws/src
-    git clone https://github.com/gazebosim/ros_gz.git -b humble
-    ```
-
 1. Build the workspace
 
     ```
@@ -43,10 +48,6 @@ See Installation instructions for:
 
     Note: Make sure to set the `GZ_VERSION` to `garden`. This is needed for building the `ros_gz` package.
 
-1. Install dependencies
-    ```
-    sudo apt install python3-sdformat13
-    ```
 
 ### Setting up your environment
 Now that you've built your environment, you will need to source the setup script before you can do anything with it. From the root of your workspace, run:

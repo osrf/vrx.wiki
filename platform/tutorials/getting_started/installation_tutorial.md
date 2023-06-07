@@ -21,7 +21,7 @@ See Installation instructions for:
    ```
 1. Install additional dependencies:
     ```
-    sudo apt install python3-sdformat13 ros-humble-ros-gzgarden xacro
+    sudo apt install python3-sdformat13 ros-humble-ros-gzgarden ros-humble-xacro
     ```
 
 1. Source your ROS 2 installation.

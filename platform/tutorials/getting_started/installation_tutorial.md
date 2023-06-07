@@ -24,12 +24,6 @@ See Installation instructions for:
     sudo apt install python3-sdformat13 ros-humble-ros-gzgarden ros-humble-xacro
     ```
 
-1. Source your ROS 2 installation.
-
-   ```
-   source /opt/ros/humble/setup.bash
-   ```
-
 1. Create a colcon workspace and clone the vrx repository
 
     ```
@@ -37,6 +31,12 @@ See Installation instructions for:
     cd ~/vrx_ws/src
     git clone https://github.com/osrf/vrx.git
     ```
+
+1. Source your ROS 2 installation.
+
+   ```
+   source /opt/ros/humble/setup.bash
+   ```
 
 1. Build the workspace
 

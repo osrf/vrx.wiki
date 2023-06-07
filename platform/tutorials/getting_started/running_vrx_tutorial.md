@@ -6,15 +6,6 @@ The entire Sydney International Regatta Centre, venue for the 2023 RobotX compet
 
 ![VRX](https://github.com/osrf/vrx/blob/main/images/sydney_regatta_gzsim.png)
 
-## Set `PYTHONPATH` environment variable
-```
-export PYTHONPATH=$PYTHONPATH:<YOUR_GAZEBO_WS>/install/lib/python
-```
-Here's an example:
-```
-export PYTHONPATH=$PYTHONPATH:/home/caguero/garden_ws/install/lib/python
-```
-
 ## Spawn Location
 
 This can take some time due to size of the environment. The first time this world is launched, it will also download 3D models from the [vrx collection on Fuel](https://app.ignitionrobotics.org/OpenRobotics/fuel/collections/vrx)
@@ -22,7 +13,6 @@ This can take some time due to size of the environment. The first time this worl
 ```sh
 ros2 launch vrx_gz competition.launch.py world:=sydney_regatta
 ```
-
 
 |Back: [Installing VRX](https://github.com/osrf/vrx/wiki/installation_tutorial)|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|
 |:--|--:|

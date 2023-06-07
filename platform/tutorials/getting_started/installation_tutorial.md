@@ -42,11 +42,8 @@ See Installation instructions for:
 
     ```
     cd ~/vrx_ws
-    GZ_VERSION=garden colcon build --merge-install
+    colcon build --merge-install
     ```
-
-    Note: Make sure to set the `GZ_VERSION` to `garden`. This is needed for building the `ros_gz` package.
-
 
 ### Setting up your environment
 Now that you've built your environment, you will need to source the setup script before you can do anything with it. From the root of your workspace, run:

@@ -27,8 +27,7 @@ You should be able to run the individual examples as follows
 ```
 TASK=stationkeeping
 TRIAL=0
-ros2 launch vrx_gz competition.launch.py \
-	  world:=practice_2023_${TASK}${TRIAL}_task
+ros2 launch vrx_gz competition.launch.py world:=practice_2023_${TASK}${TRIAL}_task
 ```
 where you will want to change the value of the `TASK` and `TRIAL` variables to specify the world you want to run.
 

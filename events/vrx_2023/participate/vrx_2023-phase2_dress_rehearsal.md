@@ -19,7 +19,7 @@ For the evaluation of your Phase 2 submissions, the solutions will be run throug
 ## Submission process
 To submit an entry, you must do the following:
 * Create a solution to one or more tasks.
-* [Create a Docker image containing your solution upload it to Docker Hub.](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image)
+* [Create a Docker image containing your solution and upload it to Docker Hub.](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image)
 * Create the required files described in the submission format section (below);
 * Follow the instructions in the [submission process tutorial](https://github.com/osrf/vrx/wiki/vrx_2023-submission_process) to submit these files.
 

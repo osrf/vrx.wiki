@@ -20,7 +20,7 @@ We have generated three trials for each task that cover much of the allowable ta
 Our intention is to execute the evaluation of submissions to the Phase 2 challenge using very similar (but not exactly the same) trials of each task.  Each trial consists of worlds and models to define the instance of the task and the operating environment.
 
 ### Running Example Trials ###
-All examples are stored in the `vrx/vrx_gazebo/worlds/2023_practice` directory.
+All examples are stored in the `vrx/vrx_gz/worlds/2023_practice` directory.
 
 You should be able to run the individual examples as follows
 

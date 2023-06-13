@@ -1,5 +1,5 @@
 # Option 1: Build interactively using `docker commit`
-In this tutorial we begin by pulling a clean ROS Noetic Docker image. We then manually run desired commands in a terminal to setup the system, and use `docker commit` to make our changes permanent. 
+In this tutorial we begin by pulling a clean ROS 2 Humble Docker image. We then manually run desired commands in a terminal to setup the system, and use `docker commit` to make our changes permanent. 
 * This is one of two options for building a competitor image.
 * [The second option is described here](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_scripted).
 * This development process is more similar to the experience of developing directly on a machine, and thus has a lower barrier of entry for first-time Docker users.
@@ -11,12 +11,12 @@ Follow the steps below to get a minimal version of a competitor image up and run
 ### Step 1: Get a clean ROS Noetic Docker image
 * Open a terminal and execute the following:
   ```
-  docker run --name my_container -it ros:noetic-ros-base
+  docker run --name my_container -it ros:humble-ros-base-jammy
   ```
   The run command does several things:
-  * It will check whether the `ros:noetic-ros-base` image exists locally.
+  * It will check whether the `ros:humble-ros-base-jammy` image exists locally.
   * If not, it will download the image from DockerHub. (This may take a few minutes.)
-  * Once the download is complete, it will run the image and create a container, which we've called `my_container.
+  * Once the download is complete, it will run the image and create a container, which we've called `my_container`.
   * The `-it` options specify that we want an "interactive" session and a "terminal."
   * When the command is finished it will open an interactive Bash session for you to run commands.
   * Note that your terminal prompt will change to:
@@ -32,7 +32,7 @@ This Bash session is very barebones. It does not have a text editor yet, so we w
 * Proceed similarly to add any other development tools you need.
 
 ### Step 3: Edit the entrypoint script
-By default, the `ros:noetic-ros-base` image we started from is configured to look for and execute the `ros_entrypoint.sh` script when it is run. We will edit this script so it calls the `run_my_system.bash` script, which we will provide.
+By default, the `ros:humble-ros-base-jammy` image we started from is configured to look for and execute the `ros_entrypoint.sh` script when it is run. We will edit this script so it calls the `run_my_system.bash` script, which we will provide.
 * Use the text editor to edit `ros_entrypoint.sh`. For example:
   ```
   nano /ros_entrypoint.sh

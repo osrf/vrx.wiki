@@ -6,7 +6,7 @@ A single system must be designed to solve any of the VRX 2023 tasks.
 
 ## What to expect
 
-The VRX 2023 Task Descriptions and Technical Guide, available at the [VRX 2023 Competition website](https://robotx.org/programs/vrx-competition-2023/), contains all the details about the tasks and about the environmental envelope expected in the unseen competition scenarios.
+The VRX 2023 Task Descriptions and Technical Guide, available at the [VRX 2023 Competition website](https://robotx.org/programs/vrx-competition-2023/), contain all the details about the tasks and about the environmental envelope expected in the unseen competition scenarios.
 
 ## Preparing your system
 

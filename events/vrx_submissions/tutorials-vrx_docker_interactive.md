@@ -129,7 +129,7 @@ To do this:
   CONTAINER_ID=a0e1e92cb6a5
   USERNAME=virtualrobotx
   IMAGE_NAME=vrx-competitor-example
-  TAG=v2.2019
+  TAG=v2.2023
   docker commit -m "Start from ros-noetic-base and add run_my_system.bash" -a ${AUTHOR_NAME} ${CONTAINER_ID} ${USERNAME}/${IMAGE_NAME}:${TAG}
   ``` 
 

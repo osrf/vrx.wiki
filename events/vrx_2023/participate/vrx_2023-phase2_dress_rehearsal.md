@@ -41,7 +41,7 @@ Before submitting your pull request we recommend that you validate your submissi
 Once you submit the pull request, the VRX technical team will do two things before merging (accepting) the submission:
 
 1. Check that the WAM-V thruster and component configuration complies with the configuration constraints described in the VRX Technical Guide.
-2. Check that the DockerHub image is accessible by the virtualrobotx DockerHub user.
+2. Check that the DockerHub image is accessible by the `virtualrobotx` DockerHub user.
 
 Once those two requirements are met, the pull request will be merged and your submission is considered ready.
 

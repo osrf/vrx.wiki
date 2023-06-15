@@ -59,24 +59,16 @@ Now that we've told the entrypoint script to call `run_my_system.bash`, we need 
 * Copy the following text into the blank file:
   ```
   #!/bin/bash
-  
-  # Create ros master if not already started
-  rostopic list > /dev/null 2>&1
-  retVal=$?
-  if [ $retVal -ne 0 ]; then
-      roscore &
-      echo "Wait for 5s to allow rosmaster to start"
-      sleep 5s
-  else
-      echo "rosmaster already setup"
-  fi
-  
+
+  # Start ROS2 daemon for discovery  if not already started
+  ros2 topic list
+
   # Send forward command
   RATE=1
   CMD=2
   echo "Sending forward command"
-  rostopic pub /wamv/thrusters/left_thrust_cmd std_msgs/Float32 -r ${RATE} -- ${CMD} &
-  rostopic pub /wamv/thrusters/right_thrust_cmd std_msgs/Float32 -r ${RATE} -- ${CMD}
+  ros2 topic pub -r ${RATE} -p 20 /wamv/thrusters/left/thrust std_msgs/msg/Float64 "{data: ${CMD}}" &
+  ros2 topic pub -r ${RATE} -p 20 /wamv/thrusters/right/thrust std_msgs/msg/Float64  "{data: ${CMD}}"
   ```
 * Run `chmod +x /run_my_system.bash` to make it executable.
 
@@ -125,7 +117,7 @@ To do this:
   ```
 * For example:
   ```
-  AUTHOR_NAME=Michael McCarrin
+  AUTHOR_NAME=Michael_McCarrin
   CONTAINER_ID=a0e1e92cb6a5
   USERNAME=virtualrobotx
   IMAGE_NAME=vrx-competitor-example

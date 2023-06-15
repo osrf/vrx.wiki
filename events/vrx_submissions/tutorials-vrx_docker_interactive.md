@@ -8,7 +8,7 @@ In this tutorial we begin by pulling a clean ROS 2 Humble Docker image. We then 
 ## Build a Minimal Working Image
 Follow the steps below to get a minimal version of a competitor image up and running:
 
-### Step 1: Get a clean ROS Noetic Docker image
+### Step 1: Get a clean ROS Humble Docker image
 * Open a terminal and execute the following:
   ```
   docker run --name my_container -it ros:humble-ros-base-jammy
@@ -130,7 +130,7 @@ To do this:
   USERNAME=virtualrobotx
   IMAGE_NAME=vrx-competitor-example
   TAG=v2.2023
-  docker commit -m "Start from ros-noetic-base and add run_my_system.bash" -a ${AUTHOR_NAME} ${CONTAINER_ID} ${USERNAME}/${IMAGE_NAME}:${TAG}
+  docker commit -m "Start from ros-humble-base and add run_my_system.bash" -a ${AUTHOR_NAME} ${CONTAINER_ID} ${USERNAME}/${IMAGE_NAME}:${TAG}
   ``` 
 
 ### Step 7: Push your image to Dockerhub

@@ -13,12 +13,7 @@ See Installation instructions for:
 
 
 ### Installation from Source
-1. Install the Gazebo prerelease repository (for `ros_gz` binaries):
-   ```
-   sudo sh -c 'echo "deb http://packages.osrfoundation.org/gazebo/ubuntu-prerelease `lsb_release -cs` main" > /etc/apt/sources.list.d/gazebo-prerelease.list'
-   wget https://packages.osrfoundation.org/gazebo.key -O - | sudo apt-key add -
-   sudo apt update
-   ```
+
 1. Install additional dependencies:
     ```
     sudo apt install python3-sdformat13 ros-humble-ros-gzgarden ros-humble-xacro

@@ -8,7 +8,7 @@
 
 See Installation instructions for:
 
-* Gazebo Garden: https://gazebosim.org/docs/garden/install
+* Gazebo Garden: https://gazebosim.org/docs/garden/install_ubuntu
 * ROS 2 Humble: https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html
 
 

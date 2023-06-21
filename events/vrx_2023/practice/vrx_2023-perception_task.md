@@ -26,7 +26,7 @@ ros2 topic echo /vrx/task/info
 ### Step 3: Complete the task
 - Trials will begin. Identify the type and location of the markers that appear during each trial.
 
-- Publish landmark identification and localization solutions as a [geometry_msgs/msg/PoseStamped](https://docs.ros2.org/foxy/api/geometry_msgs/msg/PoseStamped.html) message to the `/vrx/perception/landmark` topic. (Example: `ros2 topic pub -1 /vrx/perception/landmark geometry_msgs/PoseStamped '{header: {stamp: now, frame_id: "red_mark"}, pose: {position: {x: -33.7227024, y: 150.67402097, z: 0.0}}}'`
+- Publish landmark identification and localization solutions as a [geometry_msgs/msg/PoseStamped](https://docs.ros2.org/foxy/api/geometry_msgs/msg/PoseStamped.html) message to the `/vrx/perception/landmark` topic. (Example: `ros2 topic pub -1 /vrx/perception/landmark geometry_msgs/PoseStamped '{header: {stamp: now, frame_id: "mb_marker_buoy_red"}, pose: {position: {x: -33.7227024, y: 150.67402097, z: 0.0}}}'`
 
 ### Notes:
 - Each trial will last for 5 seconds

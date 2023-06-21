@@ -68,7 +68,7 @@ Now that we've told the entrypoint script to call `run_my_system.bash`, we need 
   CMD=2
   echo "Sending forward command"
   ros2 topic pub -r ${RATE} -p 20 /wamv/thrusters/left/thrust std_msgs/msg/Float64 "{data: ${CMD}}" &
-  ros2 topic pub -r ${RATE} -p 20 /wamv/thrusters/right/thrust std_msgs/msg/Float64  "{data: ${CMD}}"
+  ros2 topic pub -r ${RATE} -p 20 /wamv/thrusters/right/thrust std_msgs/msg/Float64  "{data: ${CMD}}" &
   ```
 * Run `chmod +x /run_my_system.bash` to make it executable.
 
@@ -82,9 +82,9 @@ Now that we've told the entrypoint script to call `run_my_system.bash`, we need 
 * Hit enter to get back to a command prompt. 
 * Check that your script is publishing data as expected.
   ```
-  rostopic echo /wamv/thrusters/left_thrust_cmd
+  ros2 topic echo /wamv/thrusters/left/thrust
   ``` 
-* You should receive `/wamv/thrusters/left_thrust_cmd` data (which is set to 2.0 in the script).
+* You should receive `/wamv/thrusters/left/thrust` data (which is set to 2.0 in the script).
 
 ### Step 6: Save your changes locally
 * Everything you have done up until this point has altered the Docker *container*, which is running in system memory.

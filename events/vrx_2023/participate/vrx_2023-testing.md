@@ -6,7 +6,6 @@ This tutorial will allow you to verify that your submission is working as expect
 ## Dependencies 
 The steps below assume you have Docker installed and configured to work with your Nvidia graphics card.
 * If you have not yet set up Docker on your system, complete steps 1 and 2 of [this tutorial](https://github.com/Field-Robotics-Lab/dockwater/wiki/Install-Dependencies) before proceeding. Note that step 3 (installing Rocker) is not currently needed.
-* If you do not have an Nvidia card, you can still validate your submission by leaving out the `-n` option wherever it appears below. Note, however, that without an Nvidia card, the simulation is likely to run slower than real-time. 
 * In addition, currently you must _also_ have followed the [host-based install instructions](https://github.com/osrf/vrx/wiki/vrx_classic_host_install_tutorial) to install VRX on your host system.
     * Note: we are working to eliminate this dependency.
 
@@ -39,7 +38,7 @@ This step installs the necessary testing tools on your system. You should only n
 
 1. Build the vrx-server docker image (may take 30-60 minutes the first time):
     ```bash
-    ./vrx_server/build_image.bash -n
+    ./vrx_server/build_image.bash
     ```
 ## Step 2: Configure your test
 In this step you will set up your platform and specify which task you want to evaluate.
@@ -62,8 +61,8 @@ In this step you will set up your platform and specify which task you want to ev
    ```
    cd ~/vrx_ws/src/vrx-docker
    mkdir -p generated/task_generated/$TASK/worlds
-   cp -v ~/vrx_ws/src/vrx/vrx_gz/worlds/2022_practice/practice_2022_$TASK*.sdf generated/task_generated/$TASK/worlds/
-   ```
+   for world in ~/vrx_ws/src/vrx/vrx_gz/worlds/2023_practice/practice_2023_$TASK*.sdf; do suffix=${world##*2023_}; name=${suffix%_task.sdf}.sdf; cp -v ${world} generated/task_generated/$TASK/worlds/$name; done
+```
 1. Define a TRIAL variable to indicate which of the task worlds you would like to run (options are 0,1,2).
    ```bash
    TRIAL=0
@@ -73,7 +72,7 @@ In this step you will set up your platform and specify which task you want to ev
 This step will test your submission on the task and trial specified above:
 1. Execute the `run_trial.bash` script with your team, task and trial variables as arguments: 
     ```bash
-    ./run_trial.bash -n $TEAM $TASK $TRIAL
+    ./run_trial.bash $TEAM $TASK $TRIAL
     ```
     This command will run your submission image and the `vrx-server` image at the same time and generate multiple log files which are saved in the `vrx-docker/generated/logs` directory.
 
@@ -84,7 +83,7 @@ This step will test your submission on the task and trial specified above:
 
 1. See a replay of your system's performance on the task and verify that it behaved as you expected:
     ```bash
-    ./replay_trial.bash -n ghostship wayfinding 0
+    ./replay_trial.bash example_team wayfinding 0
     ```
 ## Troubleshooting
 If you have completed the steps above and playback of your trial shows that:

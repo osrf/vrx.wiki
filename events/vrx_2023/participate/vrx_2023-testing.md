@@ -63,6 +63,7 @@ In this step you will set up your platform and specify which task you want to ev
    mkdir -p generated/task_generated/$TASK/worlds
    for world in ~/vrx_ws/src/vrx/vrx_gz/worlds/2023_practice/practice_2023_$TASK*.sdf; do suffix=${world##*2023_}; name=${suffix%_task.sdf}.sdf; cp -v ${world} generated/task_generated/$TASK/worlds/$name; done
 ```
+
 1. Define a TRIAL variable to indicate which of the task worlds you would like to run (options are 0,1,2).
    ```bash
    TRIAL=0

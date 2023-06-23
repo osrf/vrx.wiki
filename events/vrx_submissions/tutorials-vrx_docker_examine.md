@@ -35,10 +35,10 @@ As in the previous tutorial, open two terminals before you begin:
   to `bashrc`.
   * This is not an error since you will not be using a login shell during 
   the competition.
-  * But, it means we have to it manually when debugging.
+  * But, it means we have to do it manually when debugging.
 * List rostopics:
   ```
-  rostopic list 
+  ros2 topic list 
   ```
   Make sure you can see the `/vrx/task/info` topic and any topics related 
   to the particular task you are running.

@@ -44,19 +44,19 @@ As in the previous tutorial, open two terminals before you begin:
   to the particular task you are running.
 * Check that you can read `/vrx/task/info`
   ```
-  rostopic echo /vrx/task/info 
+  ros2 topic echo /vrx/task/info 
   ```
 * If your WAMV is not moving, try sending a thrust command to verify the setup:
   ```
   RATE=1
-  CMD=2
-  rostopic pub /wamv/thrusters/left_thrust_cmd std_msgs/Float32 -r ${RATE} -- ${CMD} &
-  ```
+  CMD=2.0
+  ros2 topic pub /wamv/thrusters/right/thrust -r $RATE std_msgs/msg/Float64 data:\ $CMD  
+```
   * Check that the command is publishing data as expected:
   ```
-  rostopic echo /wamv/thrusters/left_thrust_cmd
+  ros2 topic echo /wamv/thrusters/right/thrust
   ``` 
-  * You should receive `/wamv/thrusters/left_thrust_cmd` data (which is set to 2.0 in the script).
+  * You should receive `/wamv/thrusters/right/thrust` data (which is set to 2.0 in the script).
   * You should be able to see the effect of this command when playing back the trial.
 * Check environment variables. For example:
   ```

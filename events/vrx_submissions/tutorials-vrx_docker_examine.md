@@ -51,7 +51,7 @@ As in the previous tutorial, open two terminals before you begin:
   RATE=1
   CMD=2.0
   ros2 topic pub /wamv/thrusters/right/thrust -r $RATE std_msgs/msg/Float64 data:\ $CMD  
-```
+  ```
   * Check that the command is publishing data as expected:
   ```
   ros2 topic echo /wamv/thrusters/right/thrust

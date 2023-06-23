@@ -28,7 +28,7 @@ As in the previous tutorial, open two terminals before you begin:
 ### Testing basic communication with the server
 * Source the `setup.bash` file, if necessary:
   ```
-  source /opt/ros/noetic/setup.bash
+  source /opt/ros/humble/setup.bash
   ```
   * Note that in many cases, competitor images may choose not to source 
   `setup.bash` by default in their login shell, by adding a source command

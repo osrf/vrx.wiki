@@ -30,7 +30,7 @@ This step installs the necessary testing tools on your system. You should only n
 
 1. Source your `bash.setup` file, change into the `vrx-docker` directory, and set the variable `TEAM` for later use:
     ```bash
-    source ~/vrx_ws/devel/setup.bash
+    source ~/vrx_ws/install/setup.bash
     cd vrx-docker
     TEAM=<your_team_name>
     ```

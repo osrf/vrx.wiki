@@ -84,7 +84,7 @@ This step will test your submission on the task and trial specified above:
 
 1. **Coming Soon**: See a replay of your system's performance on the task and verify that it behaved as you expected:
     ```bash
-    ./replay_trial.bash example_team wayfinding 0
+    ./replay_trial.bash $TEAM $TASK $TRIAL
     ```
 ## Troubleshooting
 If you have completed the steps above and playback of your trial shows that:

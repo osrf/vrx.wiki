@@ -65,7 +65,7 @@ wamv_ball_shooter:
       pitch: ${radians(-20)}
       yaw: 0.0
 wamv_pinger:
-    - name: pinger
+    - sensor_name: receiver
       position: 1.0 0 -1.0
 
 ```
@@ -74,7 +74,7 @@ This file adds all the same components as the default WAM-V component configurat
 * Run the `generate_wamv.launch.py` script to generate your WAM-V's URDF with these components.
 
 ```
-ros2 launch vrx_gazebo generate_wamv.launch.py component_yaml:=`pwd`/empty_component_config.yaml thruster_yaml:=`pwd`/example_thruster_config.yaml wamv_target:=`pwd`/wamv_target.urdf wamv_locked:=False
+ros2 launch vrx_gazebo generate_wamv.launch.py component_yaml:=`pwd`/example_component_config.yaml thruster_yaml:=`pwd`/example_thruster_config.yaml wamv_target:=`pwd`/wamv_target.urdf wamv_locked:=False
 ```
 * The WAM-V should now have components arranged in the locations given above. From the previous tutorial, it will also have 3 thrusters:
 

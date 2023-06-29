@@ -16,16 +16,16 @@ Follow the steps below to get a minimal version of a competitor image up and run
 * Create a file called `Dockerfile`, open it in a text editor, and copy in the following:
 
   ```
-FROM ros:humble-ros-base-jammy
+  FROM ros:humble-ros-base-jammy
 
-# Set up timezone
-ENV TZ=Etc/UTC
-RUN echo $TZ > /etc/timezone && \
-  ln -fs /usr/share/zoneinfo/$TZ /etc/localtime
+  # Set up timezone
+  ENV TZ=Etc/UTC
+  RUN echo $TZ > /etc/timezone && \
+    ln -fs /usr/share/zoneinfo/$TZ /etc/localtime
 
-# Install required utilities
-RUN apt update \
-&& apt install -y --no-install-recommends \
+  # Install required utilities
+  RUN apt update \
+  && apt install -y --no-install-recommends \
       build-essential \
       cmake \
       git \
@@ -36,28 +36,28 @@ RUN apt update \
       python3-vcstool \
       ruby \
       sudo \
-&& rm -rf /var/lib/apt/lists/* \
-&& apt clean -qq
+  && rm -rf /var/lib/apt/lists/* \
+  && apt clean -qq
 
-# Set up locale
-RUN sudo apt update && sudo apt install locales \
-&& sudo locale-gen en_US en_US.UTF-8 \
-&& sudo update-locale LC_ALL=en_US.UTF-8 LANG=en_US.UTF-8
+  # Set up locale
+  RUN sudo apt update && sudo apt install locales \
+  && sudo locale-gen en_US en_US.UTF-8 \
+  && sudo update-locale LC_ALL=en_US.UTF-8 LANG=en_US.UTF-8
 
-ARG ROSDIST=humble
+  ARG ROSDIST=humble
 
-# Install example ROS package
-RUN apt update \
-&& apt install -y --no-install-recommends \
+  # Install example ROS package
+  RUN apt update \
+  && apt install -y --no-install-recommends \
     ros-${ROSDIST}-actuator-msgs \
-&& rm -rf /var/lib/apt/lists/* \
-&& apt clean -qq
+  && rm -rf /var/lib/apt/lists/* \
+  && apt clean -qq
 
-# Copy over script to Docker container
-COPY ./run_my_system.bash /
+  # Copy over script to Docker container
+  COPY ./run_my_system.bash /
 
-# Use your ros_entrypoint
-COPY ./ros_entrypoint.sh /
+  # Use your ros_entrypoint
+  COPY ./ros_entrypoint.sh /
   ```
   This script does the following:
   * The `FROM` command tells Docker to begin from the `ros:humble-ros-base-jammy` image.

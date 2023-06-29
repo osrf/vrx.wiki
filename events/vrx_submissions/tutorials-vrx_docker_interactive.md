@@ -68,7 +68,7 @@ Now that we've told the entrypoint script to call `run_my_system.bash`, we need 
   CMD=2
   echo "Sending forward command"
   ros2 topic pub -r ${RATE} -p 20 /wamv/thrusters/left/thrust std_msgs/msg/Float64 "{data: ${CMD}}" &
-  ros2 topic pub -r ${RATE} -p 20 /wamv/thrusters/right/thrust std_msgs/msg/Float64  "{data: ${CMD}}" &
+  ros2 topic pub -r ${RATE} -p 20 /wamv/thrusters/right/thrust std_msgs/msg/Float64  "{data: ${CMD}}" 
   ```
 * Run `chmod +x /run_my_system.bash` to make it executable.
 

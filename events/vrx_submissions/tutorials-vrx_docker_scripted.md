@@ -16,41 +16,58 @@ Follow the steps below to get a minimal version of a competitor image up and run
 * Create a file called `Dockerfile`, open it in a text editor, and copy in the following:
 
   ```
-  FROM ros:noetic-ros-base
-  
-  # Install required utilities
-  RUN apt update \ 
-  && apt install -y --no-install-recommends \
-        build-essential \
-        dirmngr \
-        git \
-        gnupg2 \
-        python3-rosdep \
-        python3-rosinstall \
-        python3-vcstools \
-  && rm -rf /var/lib/apt/lists/*
- 
-  # Install ROS packages
-  RUN apt update \
-  && apt install -y --no-install-recommends \
-      ros-noetic-geographic-msgs \
-  && rm -rf /var/lib/apt/lists/*
-  
-  # Copy over script to Docker container
-  COPY ./run_my_system.bash /
-  
-  # Use your ros_entrypoint
-  COPY ./ros_entrypoint.sh /
+FROM ros:humble-ros-base-jammy
+
+# Set up timezone
+ENV TZ=Etc/UTC
+RUN echo $TZ > /etc/timezone && \
+  ln -fs /usr/share/zoneinfo/$TZ /etc/localtime
+
+# Install required utilities
+RUN apt update \
+&& apt install -y --no-install-recommends \
+      build-essential \
+      cmake \
+      git \
+      gnupg2 \
+      nano \
+      python3-dbg \
+      python3-setuptools \
+      python3-vcstool \
+      ruby \
+      sudo \
+&& rm -rf /var/lib/apt/lists/* \
+&& apt clean -qq
+
+# Set up locale
+RUN sudo apt update && sudo apt install locales \
+&& sudo locale-gen en_US en_US.UTF-8 \
+&& sudo update-locale LC_ALL=en_US.UTF-8 LANG=en_US.UTF-8
+
+ARG ROSDIST=humble
+
+# Install example ROS package
+RUN apt update \
+&& apt install -y --no-install-recommends \
+    ros-${ROSDIST}-actuator-msgs \
+&& rm -rf /var/lib/apt/lists/* \
+&& apt clean -qq
+
+# Copy over script to Docker container
+COPY ./run_my_system.bash /
+
+# Use your ros_entrypoint
+COPY ./ros_entrypoint.sh /
   ```
   This script does the following:
-  * The `FROM` command tells Docker to begin from the `ros:noetic-ros-base` image.
+  * The `FROM` command tells Docker to begin from the `ros:humble-ros-base-jammy` image.
   * The `RUN` command executes arbitrary commands as if running them on the command line. In this case, they execute `apt` to install utilities and ROS packages. We don't actually need these packages yet. They are included as an examples of packages that might be useful later. 
     * Note that a common pattern for `RUN` commands is to chain sequences of commands together using `&&` so each command is only run if the previous command succeeds. The reason for grouping commands together in this way is that environmental variables do not persist from one line of the `Dockerfile` to the next. Only changes that would be written to disk persist.
     * Conversely, we clear out temporary files after each call to `apt` to avoid written unneeded files to the disk and cluttering the image.
   * The `COPY` command copies files from the host file system into the specified location in the docker image. In this case, the two files referenced do not yet exist. We will create them in the next step.
 
 ### Step 2: Create scripts locally
-By default, the `ros:noetic-ros-base` image we started from is configured to look for and execute the `ros_entrypoint.sh` script when it is run. We will create this script and use it to call a custom script that will control our WAMV.
+By default, the `ros:humble-ros-base-jammy` image we started from is configured to look for and execute the `ros_entrypoint.sh` script when it is run. We will create this script and use it to call a custom script that will control our WAMV.
 * First, use a text editor to create a file called `ros_entrypoint.sh` and copy the following text into the file:
   ```
   #!/bin/bash
@@ -63,28 +80,20 @@ By default, the `ros:noetic-ros-base` image we started from is configured to loo
   ```
 * Run `chmod +x ros_entrypoint.sh` to make it executable.
 
-* Now use a text editor to create a file called `run_my_system.sh` and copy the following text into the file:
+* Now use a text editor to create a file called `run_my_system.bash` and copy the following text into the file:
 
   ```
   #!/bin/bash
-  
-  # Create ros master if not already started
-  rostopic list > /dev/null 2>&1
-  retVal=$?
-  if [ $retVal -ne 0 ]; then
-      roscore &
-      echo "Wait for 5s to allow rosmaster to start"
-      sleep 5s
-  else
-      echo "rosmaster already setup"
-  fi
-  
+
+  # Start ROS2 daemon for discovery  if not already started
+  ros2 topic list
+
   # Send forward command
   RATE=1
   CMD=2
   echo "Sending forward command"
-  rostopic pub /wamv/thrusters/left_thrust_cmd std_msgs/Float32 -r ${RATE} -- ${CMD} &
-  rostopic pub /wamv/thrusters/right_thrust_cmd std_msgs/Float32 -r ${RATE} -- ${CMD}
+  ros2 topic pub -r ${RATE} -p 20 /wamv/thrusters/left/thrust std_msgs/msg/Float64 "{data: ${CMD}}" &
+  ros2 topic pub -r ${RATE} -p 20 /wamv/thrusters/right/thrust std_msgs/msg/Float64  "{data: ${CMD}}" 
   ```
 * Run `chmod +x run_my_system.bash` to make it executable.
 
@@ -108,7 +117,7 @@ We will now use the `docker build` command to create an image from the `Dockerfi
   ```
   USERNAME=virtualrobotx
   IMAGE_NAME=vrx-competitor-example
-  TAG=v2.2019
+  TAG=v1.2023
   docker build --tag ${USERNAME}/${IMAGE_NAME}:${TAG} .
   ```
 
@@ -122,33 +131,15 @@ We will now use the `docker build` command to create an image from the `Dockerfi
   * The `-it` option specifies that we want an interactive terminal. This is useful for our current example because it allows us to see terminal output and kill the container with `CTRL+C` when we're finished. (Without this option we would need to use a `docker stop` command to close the container.)
 * You should see output that looks something like:
   ```
-  Wait for 5s to allow rosmaster to start
-  ... logging to /root/.ros/log/b5d45620-ac91-11ec-a3ef-0242ac110002/roslaunch-2e00994a7ad0-45.log
-  Checking log directory for disk usage. This may take a while.
-  Press Ctrl-C to interrupt
-  Done checking log file disk usage. Usage is <1GB.
-  
-  started roslaunch server http://2e00994a7ad0:45947/
-  ros_comm version 1.15.14
-  
-  
-  SUMMARY
-  ========
-  
-  PARAMETERS
-   * /rosdistro: noetic
-   * /rosversion: 1.15.14
-  
-  NODES
-  
-  auto-starting new master
-  process[master]: started with pid [54]
-  ROS_MASTER_URI=http://2e00994a7ad0:11311/
-  
-  setting /run_id to b5d45620-ac91-11ec-a3ef-0242ac110002
-  process[rosout-1]: started with pid [64]
-  started core service [/rosout]
+  /parameter_events
+  /rosout
   Sending forward command
+  publisher: beginning loop
+  publishing #1: std_msgs.msg.Float64(data=2.0)
+
+  publisher: beginning loop
+  publishing #1: std_msgs.msg.Float64(data=2.0)
+
   ```
 * To verify that the script is working as expected, open a new terminal and get the container ID:
   ```
@@ -162,10 +153,10 @@ We will now use the `docker build` command to create an image from the `Dockerfi
   Where `<container_id>` is the ID you just copied. This command will open an interactive bash session into the container.
 * In this session, check that your script is publishing data as expected.
   ```
-  source /opt/ros/noetic/setup.bash
-  rostopic echo /wamv/thrusters/left_thrust_cmd
+  source /opt/ros/humble/setup.bash
+  ros2 topic echo /wamv/thrusters/left/thrust
   ``` 
-* You should receive `/wamv/thrusters/left_thrust_cmd` data (which is set to 2.0 in the script).
+* You should receive `/wamv/thrusters/left/thrust` data (which is set to 2.0 in the script).
 * Switch back to your original terminal and hit `CTRL+C` to exit the container.
 * Note that this will also terminate your secondary bash session. 
 

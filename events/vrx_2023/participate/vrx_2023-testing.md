@@ -49,7 +49,6 @@ In this step you will set up your platform and specify which task you want to ev
     ```bash
     ./prepare_team_wamv.bash "$TEAM"
     ```
-    Note that this will produce a `REQUIRED process [wamv_config/wamv_generator-2] has died!` message, which is expected.
 
 1. Define a TASK variable to indicate the task you wish to test against. 
    ```bash

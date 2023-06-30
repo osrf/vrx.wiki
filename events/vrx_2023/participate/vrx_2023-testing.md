@@ -54,7 +54,7 @@ In this step you will set up your platform and specify which task you want to ev
    ```bash
    TASK=stationkeeping
    ```
-   Other valid options include `wayfinding`, `perception`, `wildlife`, `gymkhana`, and `scan_dock_deliver`.
+   Other valid options include `wayfinding`, `perception`, `acoustic_perception`,`wildlife`, `follow_path`, `acoustic_tracking`, and `scan_dock_deliver`.
 
 1. Get the practice worlds provided for your task: 
    ```

@@ -170,7 +170,7 @@ We will now use the `docker build` command to create an image from the `Dockerfi
 
 #### Optional: Make your repository private
 * If you want to keep your repository private, you can click on your repository, then click Settings, then Make Private.
-* To ensure we can access and evaluate your image, you can click Collaborators and add `virtualrobotx`.
+* To ensure we can access and evaluate your image, you **must** click Collaborators and add `virtualrobotx`.
 
 ## Developing your image further
 * Once you have a minimal image working, you can continue to develop it by adding commands to the `Dockerfile` and rebuilding.

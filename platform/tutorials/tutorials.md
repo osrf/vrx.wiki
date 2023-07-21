@@ -11,6 +11,9 @@ We recommend following the tutorials in numerical order as each one builds off t
 <summary>How to install and run the VRX environment.</summary>
 
 * [Overview](https://github.com/osrf/vrx/wiki/getting_started_tutorial)
+* [Choose Installation Method](https://github.com/osrf/vrx/wiki/installation_method_tutorial)
+* [Prepare Your System](https://github.com/osrf/vrx/wiki/preparing_system_tutorial)
+* [Alternative: Prepare Your Docker Container](https://github.com/osrf/vrx/wiki/docker_install_tutorial)
 * [Installing VRX](https://github.com/osrf/vrx/wiki/installation_tutorial)
 * [Running VRX](https://github.com/osrf/vrx/wiki/running_vrx_tutorial)
 </details>

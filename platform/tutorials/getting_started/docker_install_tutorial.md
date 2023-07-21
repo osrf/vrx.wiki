@@ -39,5 +39,5 @@ Once the image has been customized, the script will then launch a container that
 * If you are using Docker to prepare a submission to the VRX competition, please refer to the [VRX Docker Image Creation tutorial sequence](https://github.com/osrf/vrx/wiki/tutorials-vrx_make_competitor_image) 
 * We strongly recommend reading through the [Docker Overview](https://docs.docker.com/get-started/overview/) to familiarize yourself with Docker's concepts and architecture.
 
-|Back: [Preparing Your System](https://github.com/osrf/vrx/wiki/preparing_system_tutorial)|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Installing VRX](https://github.com/osrf/vrx/wiki/installation_tutorial)|
+|Back: [Choose Installation Method](https://github.com/osrf/vrx/wiki/installation_method_tutorial)|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Installing VRX](https://github.com/osrf/vrx/wiki/installation_tutorial)|
 |:--|:-:|--:|

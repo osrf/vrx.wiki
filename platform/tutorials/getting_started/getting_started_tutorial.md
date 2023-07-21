@@ -10,5 +10,5 @@ The following tutorials are included in this sequence:
 * [Installing VRX](https://github.com/osrf/vrx/wiki/installation_tutorial)
 * [Running VRX](https://github.com/osrf/vrx/wiki/running_vrx_tutorial)
 
-|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Preparing Your System](https://github.com/osrf/vrx/wiki/preparing_system_tutorial)|
+|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Choose Installation Method](https://github.com/osrf/vrx/wiki/installation_method_tutorial)|
 |:--|--:|

@@ -6,6 +6,7 @@ Follow the instructions in the linked page from the dockwater Wiki to prepare yo
 * Docker: a container management tool
 * Nvidia-toolkit: Nvidia's software for enabling GPU support from Docker images.
 * Rocker: a Docker wrapper that will help build and run your Docker image so it is correctly configured for your local hardware.
+
 Return to this page when finished.
 
 ## Step 2: Build the Base Image

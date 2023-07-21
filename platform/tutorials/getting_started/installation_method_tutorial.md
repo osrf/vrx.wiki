@@ -13,5 +13,6 @@ Set up a Docker container with the necessary dependencies, and run VRX inside th
 * This option is a little more complex conceptually, but has the advantage of leaving the configuration of your host machine (mostly) undisturbed. 
 * Choose this option if you are using the same host for multiple development projects that make use of different software environments (for example, different ROS versions), or just prefer not to install packages on your host system.
 
-|Back: [Sequence Overview](https://github.com/osrf/vrx/wiki/getting_started_tutorial)|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next (default): [Prepare Your System](https://github.com/osrf/vrx/wiki/preparing_system_tutorial)|Next (docker alternative): [Prepare Your Docker Container](https://github.com/osrf/vrx/wiki/docker_install_tutorial)|
-|:--|:-:|:-:|--:|
+|Back: [Sequence Overview](https://github.com/osrf/vrx/wiki/getting_started_tutorial)|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next (default): [Prepare Your System](https://github.com/osrf/vrx/wiki/preparing_system_tutorial)|
+|||Next (docker alternative): [Prepare Your Docker Container](https://github.com/osrf/vrx/wiki/docker_install_tutorial)|
+|:--|:-:|--:|

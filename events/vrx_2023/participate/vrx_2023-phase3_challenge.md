@@ -30,7 +30,9 @@ We expect to receive three files from each competitor prior to this event:
 * `thruster_config.yaml`: Defines the WAM-V thruster configuration ([see tutorial for examples](https://github.com/osrf/vrx/wiki/Customizing-the-WAM-V)).
 * `component_config.yaml`: Defines the WAM-V component configuration ([see tutorial for examples](https://github.com/osrf/vrx/wiki/Customizing-the-WAM-V)).
 
-**Important**: If you're using a private DockerHub repository, please grant access to the `virtualrobotx` DockerHub user. Otherwise we will not be able to evaluate your submission.
+#### Important: 
+* If you're using a private DockerHub repository, please grant access to the `virtualrobotx` DockerHub user. Otherwise we will not be able to evaluate your submission.
+* Follow the [WAMV Compliance Tutorial](https://github.com/osrf/vrx/wiki/wamv_compliance) to ensure your WAM-V configuration complies with the competition guidelines.
 
 ### Submission testing
 

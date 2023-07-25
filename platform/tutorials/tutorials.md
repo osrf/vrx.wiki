@@ -68,6 +68,7 @@ We recommend following the tutorials in numerical order as each one builds off t
   * [Phase 2 Practice Worlds](https://github.com/osrf/vrx/wiki/vrx_2023-phase2_practice_worlds)
 * [Phase 3: VRX Challenge](https://github.com/osrf/vrx/wiki/vrx_2023-phase3_challenge)
 * [Submission Process](https://github.com/osrf/vrx/wiki/vrx_2023-submission_process)
+* [WAMV Compliance](https://github.com/osrf/vrx/wiki/wamv_compliance)
 * [Validation](https://github.com/osrf/vrx/wiki/vrx_2023-validation)
 * [Testing](https://github.com/osrf/vrx/wiki/vrx_2023-testing)
 </details>

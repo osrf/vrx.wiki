@@ -109,8 +109,6 @@ Look at the WAM-V in the Sydney Regatta Centre. It should have your new thruster
 
 ![Screenshot from 2022-12-22 22-38-51](https://user-images.githubusercontent.com/1440739/209230756-d521e4e3-3b3e-484e-b8a0-fb0446bee0b9.png)
 
-
-
 ### Example Non-compliant Yaml Component Configuration File
 ```
 # Too many cameras
@@ -138,3 +136,5 @@ wamv_camera:
       Y: ${radians(90)}
       post_Y: ${radians(90)}
 ```
+|Back: [WAM-V Compliance](https://github.com/osrf/vrx/wiki/vrx_2023-wamv_compliance)|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Validation](https://github.com/osrf/vrx/wiki/vrx_2023-validation)|
+|:--|:-:|--:|

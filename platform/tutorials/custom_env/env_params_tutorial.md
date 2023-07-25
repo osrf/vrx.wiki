@@ -71,15 +71,11 @@ Parameters for the wavefield are broadcast to the `/vrx/wavefield/parameters` to
       <plugin filename="libPublisherPlugin.so" name="vrx::PublisherPlugin">
         <message type="gz.msgs.Param" topic="/vrx/wavefield/parameters"
                  every="2.0">
-  ...
           params {
             key: "direction"
             value {
-              type: VECTOR3D
-              vector3d_value {
-                x: 1
-                y: 
-              }
+              type: DOUBLE
+              double_value: 0.0
             }
           }
           params {
@@ -89,23 +85,20 @@ Parameters for the wavefield are broadcast to the `/vrx/wavefield/parameters` to
               double_value: 0.3
             }
           }
-  ...
           params {
             key: "period"
             value {
               type: DOUBLE
-              double_value: 5
+              double_value: 6.0
             }
           }
-  ...
           params {
             key: "steepness"
             value {
               type: DOUBLE
-              double_value: 0
+              double_value: 0.0
             }
           }
-  ...
         </message>
       </plugin>
   ```

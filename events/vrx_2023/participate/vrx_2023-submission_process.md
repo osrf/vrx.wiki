@@ -32,6 +32,7 @@ cd <teamname>
 ### 4. Test your submission (Phases 2 and 3 only)
 
 Before submitting your pull request we recommend that you validate your submission and evaluate it to verify that it works as expected. See the following tutorials for a walk through of this process:
+* [Check that your WAM-V configuration is compliant](https://github.com/osrf/vrx/wiki/vrx_2023-wamv_compliance)
 * [How to validate your submission](https://github.com/osrf/vrx/wiki/vrx_2023-validation).
 * [How to run a trial and score yourself](https://github.com/osrf/vrx/wiki/vrx_2023-testing).
 

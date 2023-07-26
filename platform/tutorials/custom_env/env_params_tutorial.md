@@ -102,7 +102,6 @@ Parameters for the wavefield are broadcast to the `/vrx/wavefield/parameters` to
         </message>
       </plugin>
   ```
-Note that the message values ommitted above are for use with a different wave model and can be ignored.
 
 * Compile your workspace:
   ```

@@ -2,7 +2,6 @@
 All WAM-V configuration files submitted as part of VRX competition solutions must adhere to the following rules:
 
 1. All components must be contained within one of the component bounding boxes (details [here](https://github.com/osrf/vrx/blob/main/vrx_urdf/vrx_gazebo/config/wamv_config/component_compliance/bounding_boxes.yaml)). The image below shows the position of the bounding boxes:
-
   ![vrx_component_bounding_boxes](https://github.com/osrf/vrx/assets/8611855/e4b87047-778f-45bf-a860-91ffa6a41cdb)
 
 1.  All thrusters must be contained within one of the thruster bounding boxes (details [here](https://github.com/osrf/vrx/blob/main/vrx_urdf/vrx_gazebo/config/wamv_config/thruster_compliance/bounding_boxes.yaml)). The image below shows the position of the bounding boxes:

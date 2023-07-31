@@ -1,8 +1,8 @@
 # Adjusting Fog Parameters
 * Fog can be specified as an element of `<scene>`. See the [sdformat spec](http://sdformat.org/spec?ver=1.10&elem=scene#scene_fog) for details.
 
-### Note: Under Construction!
-The steps outlined in this tutorial are not currently producing the expected effect. Thank you for your patience while we troubleshoot this issue.
+### _Under Construction!_
+_The steps outlined in this tutorial are not currently producing the expected effect. Thank you for your patience while we troubleshoot this issue._
 
 ## Steps
 

@@ -53,7 +53,12 @@ We recommend following the tutorials in numerical order as each one builds off t
 <details>
 <summary>How to specify wind and wave behavior, fog and ambient light.</summary>
 
-* [Customizing Environmental Parameters](https://github.com/osrf/vrx/wiki/env_params_tutorial)
+* [Overview](https://github.com/osrf/vrx/wiki/env_params_tutorial)
+* [Adjusting Wind Parameters](https://github.com/osrf/vrx/wiki/wind_params_tutorial)
+* [Adjusting Wave Parameters](https://github.com/osrf/vrx/wiki/wave_params_tutorial)
+* [Adjusting Fog Parameters](https://github.com/osrf/vrx/wiki/fog_params_tutorial)
+* [Adjusting Ambient Light](https://github.com/osrf/vrx/wiki/ambient_params_tutorial)
+
 </details>
 
 ## VRX Competition 2023

@@ -56,3 +56,6 @@ To see the effect on wind speed, press CTRL+C to terminate the echo command and 
 ros2 topic echo /vrx/debug/wind/speed
 ``` 
 You should see a series of wind velocity values varying around a mean of 5 m/s.
+
+|Back: [Env Params Overview](https://github.com/osrf/vrx/wiki/env_params_tutorial) |Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Adjusting Wave Parameters](https://github.com/osrf/vrx/wiki/wave_params_tutorial)|
+|:--|:-:|--:|

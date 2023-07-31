@@ -60,3 +60,6 @@ ros2 launch vrx_gz competition.launch.py world:=sydney_regatta
 ```
 
 You should observe your WAM-V slowly moving due to the wind and bigger waves impacting the WAM-V.
+
+|Back: [Adjusting Wind Parameters](https://github.com/osrf/vrx/wiki/wind_params_tutorial)|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Adjusting Fog and Ambient Light](https://github.com/osrf/vrx/wiki/fog_light_params_tutorial)|
+|:--|:-:|--:|

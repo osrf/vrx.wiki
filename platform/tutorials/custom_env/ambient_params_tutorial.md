@@ -37,9 +37,11 @@ ros2 launch vrx_gz competition.launch.py world:=sydney_regatta
 You should observe a sharpening of object shadows due to the absence of ambient light.
 
 #### Before:
+![ambient111](https://github.com/osrf/vrx/assets/8611855/74bd655f-2376-418c-a007-bdc4f1e935d1)
 
 This screenshot shows the shadows of the trees with `<ambient>1.0 1.0 1.0</ambient>`.
 #### After:
+![ambient000](https://github.com/osrf/vrx/assets/8611855/b257dbfa-a443-4e9a-ae8b-8753273ba558)
 
 This screenshot shows the shadows of the trees with `<ambient>0.0 0.0 0.0</ambient>`.
 

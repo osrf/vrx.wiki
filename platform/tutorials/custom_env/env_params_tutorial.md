@@ -9,7 +9,7 @@ This sequence gives examples explaining how to change wind, wave, fog and ambien
 
 ## Contents
 * [Adjusting Wind Parameters](https://github.com/osrf/vrx/wiki/wind_params_tutorial)
-* [Adjusting Wave Parameters](https://github.com/osrf/vrx/wiki/waves_params_tutorial)
+* [Adjusting Wave Parameters](https://github.com/osrf/vrx/wiki/wave_params_tutorial)
 * [Adjusting For and Ambient Light](https://github.com/osrf/vrx/wiki/fog_light_params_tutorial)
 
 |Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Adjusting Wind Parameters](https://github.com/osrf/vrx/wiki/wind_params_tutorial)|

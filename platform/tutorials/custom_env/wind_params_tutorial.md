@@ -1,5 +1,7 @@
 # Adjusting the Wind
-The wind parameters are stored in individual world files, found in `vrx_gz/worlds`. In this tutorial we will use the `sydney_regatta` world as an example. 
+* The wind can be characterized by a direction and mean velocity.
+* In the current implementation of VRX, the wind only affects the WAM-V.
+* The windage coefficients used for the WAM-V are based on the FAU report(Station-keeping control of an unmanned surface vehicle exposed to current and wind disturbances)[https://doi.org/10.1016/j.oceaneng.2016.09.037].
 
 ## Steps
 
@@ -30,10 +32,6 @@ Open `vrx/vrx_gz/worlds/sydney_regatta.sdf` and edit the values given in the win
  </plugin>
 ```
 For example, try changing `wind_mean_velocity` to 5 (m/s) and `wind_direction` to 180 (degrees).
-
-#### Note: 
-The windage coefficients for the WAM-V are based on the FAU report(Station-keeping control of an unmanned surface vehicle exposed to current and wind disturbances)[https://doi.org/10.1016/j.oceaneng.2016.09.037].
-
 
 ### Step 2: Rebuild
 Recompile your workspace:

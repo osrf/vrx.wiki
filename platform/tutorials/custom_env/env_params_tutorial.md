@@ -6,11 +6,14 @@
 * See the [Theory of Operations](https://github.com/osrf/vrx/wiki/vrx_theory) for an explanation of parameter values.
 
 This sequence gives examples explaining how to change wind, wave, fog and ambient lighting parameters.  
+* All parameters discussed are stored in individual world files, found in `vrx_gz/worlds`.
+* Throughout this sequence we will use the `sydney_regatta` world as an example. 
 
 ## Contents
 * [Adjusting Wind Parameters](https://github.com/osrf/vrx/wiki/wind_params_tutorial)
 * [Adjusting Wave Parameters](https://github.com/osrf/vrx/wiki/wave_params_tutorial)
-* [Adjusting Fog and Ambient Light](https://github.com/osrf/vrx/wiki/fog_light_params_tutorial)
+* [Adjusting Fog Parameters](https://github.com/osrf/vrx/wiki/fog_params_tutorial)
+* [Adjusting Ambient Light](https://github.com/osrf/vrx/wiki/ambient_params_tutorial)
 
 |Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Adjusting Wind Parameters](https://github.com/osrf/vrx/wiki/wind_params_tutorial)|
 |:--|--:|

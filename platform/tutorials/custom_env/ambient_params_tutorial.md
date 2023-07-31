@@ -44,5 +44,5 @@ This screenshot shows the shadows of the trees with `<ambient>1.0 1.0 1.0</ambie
 This screenshot shows the shadows of the trees with `<ambient>0.0 0.0 0.0</ambient>`.
 
 
-|Back: [Adjusting Wave Parameters](https://github.com/osrf/vrx/wiki/wave_params_tutorial) |Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|
+|Back: [Adjusting Fog Parameters](https://github.com/osrf/vrx/wiki/fog_params_tutorial) |Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|
 |:--|--:|

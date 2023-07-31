@@ -1,7 +1,7 @@
 ## VRX Competition 2023
 * RoboNation [VRX Main Page](https://robotx.org/programs/vrx-competition-2023/): Includes overview of the VRX project, registration information, dates, etc.
-* [VRX 2023 Task Descriptions, Version 1.1](https://robonation.org/app/uploads/sites/2/2023/05/VRX2023_Task-Descriptions_v1.1.pdf)
-* [VRX 2023 Technical Guide, Version 1.1](https://robonation.org/app/uploads/sites/2/2023/05/VRX2023_Technical-Guide_v1.1.pdf)
+* [VRX 2023 Task Descriptions, Version 1.2](https://robonation.org/app/uploads/sites/2/2023/07/VRX2023_Task-Descriptions_v1.2.pdf)
+* [VRX 2023 Technical Guide, Version 1.2](https://robonation.org/app/uploads/sites/2/2023/07/VRX2023_Technical-Guide_v1.2.pdf)
 
 ## VRX Simulation Platform Information
 1. [System Requirements](https://github.com/osrf/vrx/wiki/system_requirements_classic)

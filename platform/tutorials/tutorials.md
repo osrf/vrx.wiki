@@ -1,5 +1,3 @@
-[Note: Under construction. Thanks for your patience as we update these tutorials for VRX 2.0.0+. Tutorials and sequences marked with asterisk are still under development.]
-
 # Tutorials
 
 We recommend following the tutorials in numerical order as each one builds off the last. At the end of these tutorials you will be familiar with Gazebo, ROS, and how to use VRX. 
@@ -42,9 +40,9 @@ We recommend following the tutorials in numerical order as each one builds off t
 * [Customizing WAM-V Components](https://github.com/osrf/vrx/wiki/custom_components_tutorial)
 </details>
 
-### [Customizing the WAM-V (Intermediate)](https://github.com/osrf/vrx/wiki/wamv_params_tutorial)\*
+### [Customizing the WAM-V (Intermediate)](https://github.com/osrf/vrx/wiki/wamv_params_tutorial)
 <details>
-<summary>How to specify custom dynamics and propulsion characteristics (coming soon)</summary>
+<summary>How to specify custom dynamics and propulsion characteristics (under construction)</summary>
 
 * [WAM-V Hydrodynamics and Propulsion Characteristics](https://github.com/osrf/vrx/wiki/wamv_params_tutorial)
 </details>

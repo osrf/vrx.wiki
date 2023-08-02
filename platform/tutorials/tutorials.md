@@ -42,11 +42,11 @@ We recommend following the tutorials in numerical order as each one builds off t
 * [Customizing WAM-V Components](https://github.com/osrf/vrx/wiki/custom_components_tutorial)
 </details>
 
-### [Customizing the WAM-V (Intermediate)](https://github.com/osrf/vrx/wiki/env_params_tutorial)\*
+### [Customizing the WAM-V (Intermediate)](https://github.com/osrf/vrx/wiki/wamv_params_tutorial)\*
 <details>
-<summary>How to specify custom dynamics and propulsion characterists (coming soon)</summary>
+<summary>How to specify custom dynamics and propulsion characteristics (coming soon)</summary>
 
-* [WAM-V Hydrodynamics and Propulsion Characteristics](https://github.com/osrf/vrx/wiki/env_params_tutorial)
+* [WAM-V Hydrodynamics and Propulsion Characteristics](https://github.com/osrf/vrx/wiki/wamv_params_tutorial)
 </details>
 
 ### [Customizing Environmental Factors](https://github.com/osrf/vrx/wiki/env_params_tutorial)

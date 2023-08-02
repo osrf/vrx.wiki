@@ -1,7 +1,7 @@
-# Adjusting Fog Parameters
-
 ### _Note: Fog Not Yet Implemented in Gazebo Sim_
 _VRX fog relies on Gazebo Sim's implementation of the fog element described in the sdformat spec. This functionality was available in Gazebo classic, but has not yet been ported to Gazebo Garden. Until this port is complete, the steps outlined in the tutorial below will not produce a fog effect._
+
+# Adjusting Fog Parameters
 
 * Fog can be specified as an element of `<scene>`. See the [sdformat spec](http://sdformat.org/spec?ver=1.10&elem=scene#scene_fog) for details.
 

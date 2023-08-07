@@ -63,7 +63,7 @@ Follow the steps below to get a minimal version of a competitor image up and run
   * The `FROM` command tells Docker to begin from the `ros:humble-ros-base-jammy` image.
   * The `RUN` command executes arbitrary commands as if running them on the command line. In this case, they execute `apt` to install utilities and ROS packages. We don't actually need these packages yet. They are included as an examples of packages that might be useful later. 
     * Note that a common pattern for `RUN` commands is to chain sequences of commands together using `&&` so each command is only run if the previous command succeeds. The reason for grouping commands together in this way is that environmental variables do not persist from one line of the `Dockerfile` to the next. Only changes that would be written to disk persist.
-    * Conversely, we clear out temporary files after each call to `apt` to avoid written unneeded files to the disk and cluttering the image.
+    * Conversely, we clear out temporary files after each call to `apt` to avoid writing unneeded files to the disk and cluttering the image.
   * The `COPY` command copies files from the host file system into the specified location in the docker image. In this case, the two files referenced do not yet exist. We will create them in the next step.
 
 ### Step 2: Create scripts locally

@@ -44,7 +44,7 @@ In this example we assume that, instead of the `vrx` repository, a team would li
   ```
   COPY my_source /vrx_ws/src/vrx
   ```
-  so it copies the repo you cloned from you the host file system to the desired path in the image. For example:
+  so it copies the repo you cloned from the host file system to the desired path in the image. For example:
    ```
   COPY myrepo /vrx_ws/src/myrepo
   ```

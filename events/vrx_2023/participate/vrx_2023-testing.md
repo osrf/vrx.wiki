@@ -1,5 +1,3 @@
-[Note: This tutorial is currently under construction pending updates to the vrx-docker repository. Thank you for your patience]
-
 # Testing your solution
 This tutorial will allow you to verify that your submission is working as expected.
 

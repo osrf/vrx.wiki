@@ -16,11 +16,11 @@ Videos should be limited to no more than 5 minutes in length.
 ### Competitor Image Deliverable
 
 In addition to the video, teams should also create and submit a minimal working system, packaged as a Docker image with two WAM-V configuration files. Note that the system does not have to solve any of the tasks yet; the sole purpose of this exercise is to take an early look at the process of packaging your submission for phases two and three. The files needed for this deliverable can be produced by walking through the following tutorials (no customization required):
-* [Docker Orientation for VRX Competitors]()
+* [Docker Orientation for VRX Competitors](https://github.com/osrf/vrx/wiki/tutorials-vrx_docker_orientation)
 * [Creating a Competitor Image](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image)
-* [Customizing the WAM-V](https://github.com/osrf/vrx/wiki/Customizing-the-WAM-V).
+* [Customizing the WAM-V](https://github.com/osrf/vrx/wiki/Customizing-the-WAM-V)
 
-## Preparing your system
+## Resources for preparing your system
 
 * Teams have access to the [VRX code, documentation and tutorials](https://github.com/osrf/vrx) to support setting up their local development environment.
 * The VRX 2023 Task Descriptions document, available on the [VRX website](https://robotx.org/vrx-2023), has all the details about the tasks and about the environmental envelope expected in the unseen competition scenarios.

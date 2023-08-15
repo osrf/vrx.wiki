@@ -45,16 +45,21 @@ We expect to receive four files from each competitor prior to this event:
 
 ### Submission testing
 
-Before submitting your pull request we recommend that you validate your submission and evaluate it to verify that it works as expected. See the following tutorials for a walk through of this process:
-* [How to validate your submission](https://github.com/osrf/vrx/wiki/vrx_2023-validation)\*.
-* [How to run a trial and score yourself](https://github.com/osrf/vrx/wiki/vrx_2023-testing)\*.
+Before submitting your pull request we recommend that you validate your submission to verify that it complies with the submission requirements. The following tutorial will guide you through this process: 
+* [How to validate your submission](https://github.com/osrf/vrx/wiki/vrx_2023-validation).
 
 Once you submit the pull request, the VRX technical team will do two things before merging (accepting) the submission:
 
 1. Check that the WAM-V thruster and component configuration complies with the configuration constraints described in the VRX Technical Guide.
 2. Check that the DockerHub image is accessible by the `virtualrobotx` DockerHub user.
 
-Once those two requirements are met, the pull request will be merged and your submission is considered ready.
+Once those two requirements are met, the pull request will be merged and your submission is accepted. All submissions that pass the validation checks above will be accepted, and the submitting teams will advance to the next phase regardless of whether the system is in a working state.
+
+### Additional testing
+Teams are also encouraged to verify that the submission runs properly and is able to communicate with the VRX server that will eventually be used to score the competition. The tutorial below provides instructions for testing whether this is the case:
+* [How to run a trial and score yourself](https://github.com/osrf/vrx/wiki/vrx_2023-testing).
+
+If working properly, you should see the WAM-V move in response to whatever commands you have sent from your competitor image.
 
 ## Important dates
 | Date                           | Description                            |
@@ -63,11 +68,11 @@ Once those two requirements are met, the pull request will be merged and your su
 | 2023, September 5, 23:59 PST   | Deadline for submitting a correction   |
 | 2023, September 6              | Results published                      |
 
-Note on submitting a correction: We allocate an extra day in the schedule for fixing any problems related with the content of `video_link.txt` (e.g.: A typo writing the URL of the video). Teams are not allowed to modify the video after the initial video submission deadline.
+Note on submitting a correction: We allocate an extra day in the schedule for fixing any problems related with the content of the submission files (e.g.: A typo in the URL of the video in `video_link.txt`, a noncompliant component or thruster configuration, a typo pointing to the DockerHub image, a problem with DockerHub permissions not letting us to download your solution image, etc.). Teams are not allowed to modify the video or Docker image after the initial submission deadline.
 
 ## Prizes
 
-While there is no official prizes for this first phase, if there are outstanding entries we hope to be able to recognize them appropriately.
+While there are no official prizes for this first phase, if there are outstanding entries we hope to be able to recognize them appropriately.
 
 |Back: [Overview](https://github.com/osrf/vrx/wiki/vrx_2023-participation_overview)|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Phase 2: Dress Rehearsal](https://github.com/osrf/vrx/wiki/vrx_2023-phase2_dress_rehearsal)|
 |:--|:-:|--:|

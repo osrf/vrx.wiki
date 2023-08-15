@@ -64,7 +64,7 @@ If working properly, you should see the WAM-V move in response to whatever comma
 ## Important dates
 | Date                           | Description                            |
 |--------------------------------|----------------------------------------|
-| 2023, September 4, 23:59 PST   | Deadline for submitting your video     |
+| 2023, September 4, 23:59 PST   | Deadline for submitting your files     |
 | 2023, September 5, 23:59 PST   | Deadline for submitting a correction   |
 | 2023, September 6              | Results published                      |
 

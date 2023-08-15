@@ -2,17 +2,20 @@
 
 This simple check encourages teams to start early and is a means to identify technical issues with the simulation environment. The goal of this phase is for teams to demonstrate that they can run the VRX simulation environment locally, on their own computers, and to demonstrate early prototype solutions to the VRX tasks.
 
-**New**: To encourage teams to familiarize themselves with the submission process for later phases, we are now requesting that teams submit a minimal Docker image and WAM-V configuration in phase 1. See below for details.
+**New**: To encourage teams to familiarize themselves with the submission process for later phases, we are now requesting that teams also submit a minimal Docker image and WAM-V configuration along with your video. See below for details.
 
-## Video Deliverable
+## Deliverables
+The deliverables in this phase consist of a video and a minimal competitor image with WAM-V configuration files.
 
-The primary deliverable for this stage of the VRX challenge is an online video.  The content of the video is intentionally open-ended.  We encourage you to think creatively about how you present your current status. The only requirement is that your video demonstrate that your team has been able to setup the VRX environment locally.  To take it to the next level, we suggest teams consider including more information about their status and to show off what they have been able to achieve.  Consider the submission a highlight video of your team's status.  
+### Video Deliverable
+
+The primary deliverable for this stage of the VRX challenge is an online video. The content of the video is intentionally open-ended. We encourage you to think creatively about how you present your current status. The only requirement is that your video demonstrate that your team has been able to setup the VRX environment locally. To take it to the next level, we suggest teams consider including more information about their status and to show off what they have been able to achieve.  Consider the submission a highlight video of your team's status.  
 
 Videos should be limited to no more than 5 minutes in length.
 
-## Competitor Image Deliverable
+### Competitor Image Deliverable
 
-In addition to the video, teams should also create and submit a minimal working system, packaged in a Docker image with two WAM-V configuration files. Note that the system does not have to solve any of the tasks yet; the sole purpose of this exercise is to take an early look at the process of packaging your submission for phases two and three. The files needed for this deliverable can be produced by walking through the following tutorials (no customization required):
+In addition to the video, teams should also create and submit a minimal working system, packaged as a Docker image with two WAM-V configuration files. Note that the system does not have to solve any of the tasks yet; the sole purpose of this exercise is to take an early look at the process of packaging your submission for phases two and three. The files needed for this deliverable can be produced by walking through the following tutorials (no customization required):
 * [Docker Orientation for VRX Competitors]()
 * [Creating a Competitor Image](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image)
 * [Customizing the WAM-V](https://github.com/osrf/vrx/wiki/Customizing-the-WAM-V).

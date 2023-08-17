@@ -25,7 +25,7 @@ After we receive all submissions for a phase, we simulate the competition by run
 * Teams have much greater control of their execution environment.
 * Docker creates an abstraction layer between submitted solutions and the host system where they will be evaluated:
     * Teams don't have to know the details of the host system to ensure their software runs correctly.
-    * Likewise, the organizers don't have to know the details of the container environment.
+    * Likewise, the organizers don't have to know the details of the competitor's container environment.
 
 #### The VRX Server Image 
 * All code and documentation for the VRX server image is available in the [`vrx-docker` github repository](https://github.com/osrf/vrx-docker).

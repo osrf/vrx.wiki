@@ -30,7 +30,7 @@ After we receive all submissions for a phase, we simulate the competition by run
 #### The VRX Server Image 
 * All code and documentation for the VRX server image is available in the [`vrx-docker` github repository](https://github.com/osrf/vrx-docker).
 * Teams are encouraged to build this image locally and run the competition themselves to score their submissions.
-* See the [testing tutorial](https://github.com/osrf/vrx/wiki/vrx_2022-testing) for an explanation of how to do this.
+* See the [testing tutorial](https://github.com/osrf/vrx/wiki/vrx_2023-testing) for an explanation of how to do this.
 
 #### The Competitor Image
 * The competitor image represents a team's platform.

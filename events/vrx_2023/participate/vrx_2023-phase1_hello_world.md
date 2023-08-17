@@ -9,7 +9,7 @@ The deliverables in this phase consist of a video and a minimal competitor image
 
 ### Video Deliverable
 
-The primary deliverable for this stage of the VRX challenge is an online video. The content of the video is intentionally open-ended. We encourage you to think creatively about how you present your current status. The only requirement is that your video demonstrate that your team has been able to setup the VRX environment locally. To take it to the next level, we suggest teams consider including more information about their status and to show off what they have been able to achieve.  Consider the submission a highlight video of your team's status.  
+The primary deliverable for this stage of the VRX challenge is an online video. The content of the video is intentionally open-ended. We encourage you to think creatively about how you present your current status. The only requirement is that your video demonstrates that your team has been able to setup the VRX environment locally. To take it to the next level, we suggest teams consider including more information about their status and to show off what they have been able to achieve.  Consider the submission a highlight video of your team's status.  
 
 Videos should be limited to no more than 5 minutes in length.
 

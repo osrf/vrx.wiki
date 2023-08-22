@@ -64,9 +64,9 @@ If working properly, you should see the WAM-V move in response to whatever comma
 ## Important dates
 | Date                           | Description                            |
 |--------------------------------|----------------------------------------|
-| 2023, September 4, 23:59 PST   | Deadline for submitting your files     |
-| 2023, September 5, 23:59 PST   | Deadline for submitting a correction   |
-| 2023, September 6              | Results published                      |
+| 2023, September 5, 23:59 PST   | Deadline for submitting your files     |
+| 2023, September 6, 23:59 PST   | Deadline for submitting a correction   |
+| 2023, September 7              | Results published                      |
 
 Note on submitting a correction: We allocate an extra day in the schedule for fixing any problems related with the content of the submission files (e.g.: A typo in the URL of the video in `video_link.txt`, a noncompliant component or thruster configuration, a typo pointing to the DockerHub image, a problem with DockerHub permissions not letting us to download your solution image, etc.). Teams are not allowed to modify the video or Docker image after the initial submission deadline.
 

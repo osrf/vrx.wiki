@@ -21,7 +21,7 @@ To submit an entry, you must do the following:
 * Create a solution to one or more tasks.
 * [Create a Docker image containing your solution upload it to Docker Hub.](https://github.com/osrf/vrx/wiki/tutorials-vrx_competitor_image)
 * Create the required files described in the submission format section (below);
-* Follow the instructions in the [submission process tutorial](https://github.com/osrf/vrx/wiki/vrx_2023-submission_process)\* to submit these files.
+* Follow the instructions in the [submission process tutorial](https://github.com/osrf/vrx/wiki/vrx_2023-submission_process) to submit these files.
 
 ### Submission format
 We expect to receive three files from each competitor prior to this event: 
@@ -41,8 +41,8 @@ We highly recommend that each team test their solution and the docker image by f
 ### Submission process notes
 
 Before submitting your pull request we recommend that you validate your submission and evaluate it to verify that it works as expected. See the following tutorials for a walk through of this process:
-* [How to validate your submission](https://github.com/osrf/vrx/wiki/vrx_2023-validation)\*.
-* [How to run a trial and score yourself](https://github.com/osrf/vrx/wiki/vrx_2023-testing)\*.
+* [How to validate your submission](https://github.com/osrf/vrx/wiki/vrx_2023-validation).
+* [How to run a trial and score yourself](https://github.com/osrf/vrx/wiki/vrx_2023-testing).
 
 Once you submit the pull request, the VRX technical team will do two things before merging (accepting) the submission:
 

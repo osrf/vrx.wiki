@@ -9,12 +9,12 @@ The [`vrx-docker` repository](https://github.com/osrf/vrx-docker) contains scrip
   * `vrx_2023_simple`: An example `Dockerfile` for VRX 2023, using ROS 2 and Gazebo Garden.
 * More details about all three images are documented in the vrx-docker repository, [here](https://github.com/osrf/vrx-docker/tree/master/mwes).
 
-## The `vrx_2023_starter` image
-In this tutorial we use the `Dockerfile` provided for the `vrx_2023_starter` 
+## The `vrx_2023_simple` image
+In this tutorial we use the `Dockerfile` provided for the `vrx_2023_simple` 
 as a starting point for developing a competitor image. 
 
 ### Download and build:
-* Instructions for building this image are available in the vrx-docker repository, [here](https://github.com/osrf/vrx-docker/tree/master/mwes/2022/vrx_2022_starter).
+* Instructions for building this image are available in the vrx-docker repository, [here](https://github.com/osrf/vrx-docker/tree/master/mwes/2023/vrx_2023_simple).
 * Note that these instructions omit the Github username and tag when building the image.
   * This is fine for local development. However, the image will need to be renamed before pushing to the Dockerhub repository.
   * You can accomplish this with the [`docker tag` command](https://docs.docker.com/engine/reference/commandline/tag/). For example:
@@ -22,7 +22,7 @@ as a starting point for developing a competitor image.
   docker tag <my_image> <username>/<my_image>:<tag>
   ```
 ### Adapting the `Dockerfile`
-The [`Dockerfile`](https://github.com/osrf/vrx-docker/blob/master/mwes/2022/vrx_2022_starter/Dockerfile) provided is organized into the sections as follows:
+The [`Dockerfile`](https://github.com/osrf/vrx-docker/blob/master/mwes/2023/vrx_2023_simple/Dockerfile) provided is organized into the sections as follows:
 * setting environment variables
 * setting locale information
 * installing utilities

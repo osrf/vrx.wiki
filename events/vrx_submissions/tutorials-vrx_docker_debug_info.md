@@ -10,7 +10,7 @@ In this tutorial we will walk through how to get this information using `docker`
 
 ### Preparation
 Before you begin, open two terminals:
-* In one terminal, we will run the trial you want to debug, using [the testing instructions](https://github.com/osrf/vrx/wiki/vrx_2022-testing).
+* In one terminal, we will run the trial you want to debug, using [the testing instructions](https://github.com/osrf/vrx/wiki/vrx_2023-testing).
 * In the the other terminal we will run some Docker commands to get information about your container.
 
 ### Is your container running?

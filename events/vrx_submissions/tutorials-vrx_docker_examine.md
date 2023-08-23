@@ -10,7 +10,7 @@ competitor image while it is in the middle of a trial.
 
 ### Preparation
 As in the previous tutorial, open two terminals before you begin:
-* In one terminal, we will run the trial you want to debug, using [the testing instructions](https://github.com/osrf/vrx/wiki/vrx_2022-testing).
+* In one terminal, we will run the trial you want to debug, using [the testing instructions](https://github.com/osrf/vrx/wiki/vrx_2023-testing).
 * In the the other terminal we will open a bash session into your competitor container.
 
 ### Opening a shell

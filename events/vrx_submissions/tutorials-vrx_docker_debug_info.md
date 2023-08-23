@@ -66,7 +66,7 @@ These instructions assume you have modified your `run_trial.bash` script as desc
   * In this case, the most likely culprit is the spelling of the url in your dockerhub_image.txt.
   * A second possibility is that your image is stored in a private repository and you do not have access from your terminal.
   * This situation should be very noticeable because the entire trial will exit early when your image cannot be downloaded.
-  * In either case, the best way to troubleshoot is to re-run the [validation tutorial](https://github.com/osrf/vrx/wiki/vrx_2022-validation) and make sure you can pull your image.
+  * In either case, the best way to troubleshoot is to re-run the [validation tutorial](https://github.com/osrf/vrx/wiki/vrx_2023-validation) and make sure you can pull your image.
 * If your container ran, but exited early, the output of the command should like something like: 
   ```
   CONTAINER ID   IMAGE                                COMMAND                  CREATED              STATUS                            PORTS     NAMES

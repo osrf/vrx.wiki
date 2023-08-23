@@ -4,7 +4,7 @@ These troubleshooting tutorials are intended to help find and resolve problems w
 * [Build a competitor image](https://github.com/osrf/vrx/wiki/tutorials-vrx_make_competitor_image)
 * Prepare the submission files for a [phase 1](https://github.com/osrf/vrx/wiki/vrx_2023-phase1_hello_world), [phase 2](https://github.com/osrf/vrx/wiki/vrx_2023-phase2_dress_rehearsal) or [phase 3](https://github.com/osrf/vrx/wiki/vrx_2023-phase3_challenge) submission.
 * [Validate your submission files](https://github.com/osrf/vrx/wiki/vrx_2023-validation).
-* [Run a trial with the vrx-docker server](https://github.com/osrf/vrx/wiki/vrx_2022-testing).
+* [Run a trial with the vrx-docker server](https://github.com/osrf/vrx/wiki/vrx_2023-testing).
 
 ## Next Steps
 If you have completed the steps above and playback of your trial shows that:

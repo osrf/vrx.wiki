@@ -6,7 +6,7 @@ The [`vrx-docker` repository](https://github.com/osrf/vrx-docker) contains scrip
   * `vrx_2019_simple`: A minimal competitor image used to test the VRX server in the VRX 2019 competition
   * `vrx_2022_simple`: A minimal competitor image used to test the VRX server in the VRX 2022 competition
   * `vrx_2022_starter`: A slightly more developed example of a `Dockerfile` for the VRX 2022 competition that builds a workspace from source code on the host.
-  * `vrx_2023_starter`: An example `Dockerfile` for VRX 2023, using ROS 2 and Gazebo Garden.
+  * `vrx_2023_mwes`: An example `Dockerfile` for VRX 2023, using ROS 2 and Gazebo Garden.
 * More details about all three images are documented in the vrx-docker repository, [here](https://github.com/osrf/vrx-docker/tree/master/mwes).
 
 ## The `vrx_2023_starter` image

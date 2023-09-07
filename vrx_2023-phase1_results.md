@@ -8,13 +8,13 @@ Affiliation | Team  | Video URL
 ------------- | ------------- | ------------- 
  National University of Singapore | Bumblebee Autonomous Systems | https://youtu.be/lHnEIidr84c
  City University of Hong Kong | Charlie's Robotic Team | https://www.canva.com/design/DAFtmOw3Nm4/MOZVDbeQYUgdb0IAMztnZg/watch?utm_content=DAFtmOw3Nm4&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink
-   | IMU-VRX | https://www.youtube.com/watch?v=p46Bg7Hq6UY
+  -- | IMU-VRX | https://www.youtube.com/watch?v=p46Bg7Hq6UY
 Korea Maritime & Ocean University | KMOU MACRO | https://youtu.be/MTjUmouQfOc
 Kyushu Institute of Technology | OUXT-Polaris | https://youtu.be/NQLN5Y_JmaI
-  | Team Aritra | https://www.youtube.com/watch?v=iqYZ-_MDPzQ
+ -- | Team Aritra | https://www.youtube.com/watch?v=iqYZ-_MDPzQ
 Indian Institute of Technology Bombay | AUV-IITB | https://www.youtube.com/watch?v=-GFl0JshtYs
 Creek Wood High School | Red Hawks | https://www.youtube.com/watch?v=-6SMleRUdE4
-  | Team Epoxsea | https://www.youtube.com/watch?v=LzYm37bNHfo
+ -- | Team Epoxsea | https://www.youtube.com/watch?v=LzYm37bNHfo
 University College London | FRL | https://www.youtube.com/watch?v=qk0TVtLOAK0
 Chesapeake Math & IT Academy | Team Illusion | https://www.youtube.com/watch?v=dXvikQecH0U
 Embry-Riddle Aeronautical University | Team Minion | https://youtu.be/JlAJ94la2Qk

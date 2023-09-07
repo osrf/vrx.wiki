@@ -11,10 +11,10 @@ Affiliation | Team  | Video URL
  Istambul Medeniyet University | IMU-VRX | https://www.youtube.com/watch?v=p46Bg7Hq6UY
 Korea Maritime & Ocean University | KMOU MACRO | https://youtu.be/MTjUmouQfOc
 Kyushu Institute of Technology | OUXT-Polaris | https://youtu.be/NQLN5Y_JmaI
- -- | Team Aritra | https://www.youtube.com/watch?v=iqYZ-_MDPzQ
+Indian Institute of Technology - Madras  | Team Aritra | https://www.youtube.com/watch?v=iqYZ-_MDPzQ
 Indian Institute of Technology Bombay | AUV-IITB | https://www.youtube.com/watch?v=-GFl0JshtYs
 Creek Wood High School | Red Hawks | https://www.youtube.com/watch?v=-6SMleRUdE4
- -- | Team Epoxsea | https://www.youtube.com/watch?v=LzYm37bNHfo
+Hong Kong University of Science and Technology | Team Epoxsea | https://www.youtube.com/watch?v=LzYm37bNHfo
 University College London | FRL | https://www.youtube.com/watch?v=qk0TVtLOAK0
 Chesapeake Math & IT Academy | Team Illusion | https://www.youtube.com/watch?v=dXvikQecH0U
 Embry-Riddle Aeronautical University | Team Minion | https://youtu.be/JlAJ94la2Qk

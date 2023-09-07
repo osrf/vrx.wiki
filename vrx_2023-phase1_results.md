@@ -8,7 +8,7 @@ Affiliation | Team  | Video URL
 ------------- | ------------- | ------------- 
  National University of Singapore | Bumblebee Autonomous Systems | https://youtu.be/lHnEIidr84c
  City University of Hong Kong | Charlie's Robotic Team | https://www.canva.com/design/DAFtmOw3Nm4/MOZVDbeQYUgdb0IAMztnZg/watch?utm_content=DAFtmOw3Nm4&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink
-  -- | IMU-VRX | https://www.youtube.com/watch?v=p46Bg7Hq6UY
+ -- | IMU-VRX | https://www.youtube.com/watch?v=p46Bg7Hq6UY
 Korea Maritime & Ocean University | KMOU MACRO | https://youtu.be/MTjUmouQfOc
 Kyushu Institute of Technology | OUXT-Polaris | https://youtu.be/NQLN5Y_JmaI
  -- | Team Aritra | https://www.youtube.com/watch?v=iqYZ-_MDPzQ

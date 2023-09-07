@@ -21,5 +21,5 @@ Embry-Riddle Aeronautical University | Team Minion | https://youtu.be/JlAJ94la2Q
 Purdue University | PACE | https://youtu.be/qeBoUxD3ir8
 Electronic Engineering Polytechnic Institute of Surabaya | PENShip | https://youtu.be/cjf6bOi_o3k
 Lake Superior State University | Team AMORE | https://www.youtube.com/watch?v=Y6aHhAiaPvE
-University of Florida | NaviGator | 
+University of Florida | NaviGator | TBA
 The University of Sydney | USYD Sealions | https://youtu.be/EVSdj7vLv44

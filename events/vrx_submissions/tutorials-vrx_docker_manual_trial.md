@@ -33,7 +33,7 @@ In this tutorial we assume the following:
   (Replace the example values above with the desired values.)
 * Specify the name and tag for your vrx-server image:
   ```
-  SERVER_IMG="vrx-server-noetic-nvidia:latest"
+  SERVER_IMG="vrx-server-humble-nvidia:latest"
   ```
   Unless you customized the vrx-server build process, the default value shown above is probably correct.
 * Change to the root of the `vrx-docker` repository:
@@ -66,7 +66,7 @@ In this tutorial we assume the following:
 * Now open a second terminal for the competitor container.
 * Set the name of your competitor image.
   ```
-  COMPETITOR_IMG="virtualrobotx/vrx_2022_simple:test"
+  COMPETITOR_IMG="virtualrobotx/vrx_2023_simple:test"
   ```
   This is the value you chose when building your image.
 * Start the competitor image:

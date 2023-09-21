@@ -16,7 +16,7 @@ As in the previous tutorial, open two terminals before you begin:
 ### Opening a shell
 * Begin running your trial as described in the testing tutorial, using the command:
   ```
-  ./run_trial.bash -n $TEAM $TASK $TRIAL
+  ./run_trial.bash $TEAM $TASK $TRIAL
   ```
 * Wait for the competitor container to launch (you can use `docker container ls` to check).
 * Once the competitor container is running, run the following in your other terminal to open an interactive shell:

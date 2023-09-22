@@ -17,6 +17,7 @@ Creek Wood High School | Red Hawks | https://www.youtube.com/watch?v=-6SMleRUdE4
 Hong Kong University of Science and Technology | Team Epoxsea | https://www.youtube.com/watch?v=LzYm37bNHfo
 University College London | FRL | https://www.youtube.com/watch?v=qk0TVtLOAK0
 Chesapeake Math & IT Academy | Team Illusion | https://www.youtube.com/watch?v=dXvikQecH0U
+Advancing Science Technology and Arts | Team Inspiration | https://drive.google.com/file/d/1EYWC2h4DFLR73t_Rfz_i1Mj-HFZ26-FF/view?usp=drive_link
 Embry-Riddle Aeronautical University | Team Minion | https://youtu.be/JlAJ94la2Qk
 Purdue University | PACE | https://youtu.be/qeBoUxD3ir8
 Electronic Engineering Polytechnic Institute of Surabaya | PENShip | https://youtu.be/cjf6bOi_o3k

@@ -1,9 +1,5 @@
 # Results for VRX 2023 Phase 2: Dress Rehearsal
 
-### Logs ###
-
-Logs will be available soon.
-
 ### Overall Ranking ###
 
 The following table includes the overall ranking for each team. The "Total" is the sum of the rank scores for each task.

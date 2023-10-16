@@ -10,9 +10,9 @@ The following table includes the overall ranking for each team. The "Total" is t
 
 Team                  |    Total   |  Ranking  |
 --------------------  | ---------  | --------  |
-BumblebeeAS           |    31      |    1      |
-aritra                |    32.5    |    2      |
-EPOXSEA               |    41      |    3      |
+aritra                |    22      |    1      |
+BumblebeeAS           |    31      |    2      |
+EPOXSEA               |    31.5    |    3      |
 GTMRG                 |    52      |    4      |
 team_illusion         |    61.5    |    5      |
 team-imu-vrx          |    66.5    |    6      |
@@ -33,10 +33,10 @@ The following table includes the rank score for each of the six VRX tasks.
 Team                  | Station keeping | Wayfinding | Perception | Acoustic perception | Wildlife  | Follow the path  | Acoustic tracking  | Scan, dock and deliver |
 --------------------  | ------------    |--------    | --------   | ------------------- | -------   | ---------------- | ------------------ |----------------------|
 abyss                 |     10          |   8        |   9.5      |    10               |  14       |        9         | 13                 | 8                     |
-aritra                |     3           |   1        |   3        |    3                |  1        |       11.5       | 2                  | 8                     |
+aritra                |     3           |   1        |   3        |    3                |  1        |       1       | 2                  | 8                     |
 AUVIITB               |     15          |   15       |   1        |    10               |  13       |       9          | 3                  | 8                     |
 BumblebeeAS           |     1           |   2        |   2        |    2                |  3        |        9         | 4                  | 8                     |
-EPOXSEA               |     4           |   4        |   9.5      |    1                |  2        |        11.5      | 1                  | 8                     |
+EPOXSEA               |     4           |   4        |   9.5      |    1                |  2        |        2      | 1                  | 8                     |
 FRL                   |     14          |   5        |   9.5      |    10               |  8.5      |        9         | 15                 | 8                     |
 GTMRG                 |     5           |   3        |   9.5      |    4                |  8.5      |        9         | 5                 | 8                     |
 inspiration           |     9           |   7        |   9.5      |    10               |  12.5     |        9         | 10                 | 8                     |

@@ -67,3 +67,8 @@ Team_Amore            |     2.29        |   68.01    |   10       |    1800     
 team_illusion         |     7.79        |   42.30    |   10       |    1800             |  1434.71  |        0         | 50.1                  | 0                     |
 team-imu-vrx          |     8.24        |   68       |   10       |    1800             |  1560     |        0         | 52.6                | 0                     |
 
+### Late submissions ###
+
+Team                  | Station keeping | Wayfinding | Perception | Acoustic perception | Wildlife  | Follow the path  | Acoustic tracking  | Scan, dock and deliver |
+--------------------  | ------------    |--------    | --------   | ------------------- | -------   | ---------------- | ------------------ |----------------------|
+caleuche               |     13.81       |   68.04    |   2       |    1800             |  1560     |        20         | 52.59                 | 0                    |

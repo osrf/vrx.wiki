@@ -72,3 +72,4 @@ team-imu-vrx          |     8.24        |   68       |   10       |    1800     
 Team                  | Station keeping | Wayfinding | Perception | Acoustic perception | Wildlife  | Follow the path  | Acoustic tracking  | Scan, dock and deliver |
 --------------------  | ------------    |--------    | --------   | ------------------- | -------   | ---------------- | ------------------ |----------------------|
 caleuche               |     13.81       |   68.04    |   2       |    1800             |  1560     |        20         | 52.59                 | 0                    |
+coolcats               |     17.00       |   68.02    |   8.88    |    1800             |  1680     |        20         | 52.59                 | 0                    |

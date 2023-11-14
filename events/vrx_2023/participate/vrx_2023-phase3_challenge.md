@@ -57,7 +57,7 @@ Once those two requirements are met, the pull request will be merged and your su
 |-------------------------------|----------------------------------------|
 | 2023, November 1, 23:59 PDT   | Deadline for submitting your solution  |
 | 2023, November 2, 23:59 PDT   | Deadline for submitting a correction   |
-| 2023, November 13              | Results published                      |
+| 2023, November 16             | Results published                      |
 
 **note on submitting a correction**: we allocate an extra day in the schedule for fixing any problems related with the content of the submission files (e.g.: a noncompliant component or thruster configuration, a typo pointing to the dockerhub image, a problem with dockerhub permissions not letting open robotics to download your solution image). teams are not allowed to modify the dockerhub image after the deadline for submitting a solution.
 

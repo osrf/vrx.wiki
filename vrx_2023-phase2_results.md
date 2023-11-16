@@ -9,7 +9,7 @@ Team                  |    Total   |  Ranking  |
 aritra                |    22      |    1      |
 BumblebeeAS           |    31      |    2      |
 EPOXSEA               |    31.5    |    3      |
-GTMRG                 |    52      |    4      |
+GTMRG                 |    52      |    4      |a
 team_illusion         |    61.5    |    5      |
 team-imu-vrx          |    66.5    |    6      |
 Team_Amore            |    70      |    7      |
@@ -24,7 +24,7 @@ abyss                 |    81.5    |   15      |
 
 ### Ranking by task ###
 
-The following table includes the rank score for each of the six VRX tasks.
+The following table includes the rank score for each of the eight VRX tasks.
 
 Team                  | Station keeping | Wayfinding | Perception | Acoustic perception | Wildlife  | Follow the path  | Acoustic tracking  | Scan, dock and deliver |
 --------------------  | ------------    |--------    | --------   | ------------------- | -------   | ---------------- | ------------------ |----------------------|

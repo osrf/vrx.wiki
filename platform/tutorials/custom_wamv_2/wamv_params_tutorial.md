@@ -8,7 +8,7 @@
 Details for deriving many of the numerical values, as well as a greater dive into the theory, are discussed in this FAU Publication https://doi.org/10.1016/j.oceaneng.2016.09.037
 
 ## Contents
-* [Adjusting Hydrodynamic Parameters]()
+* [Adjusting Hydrodynamic Parameters](https://github.com/osrf/vrx/wiki/hydrodynamic_params_tutorial)
 
 * [Adjusting Propulsion Characteristics]()
 

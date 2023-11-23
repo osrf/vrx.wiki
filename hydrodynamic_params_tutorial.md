@@ -73,7 +73,7 @@ For the Simple Hydrodynamics plugin
   <nRR>800.0</nRR>
 </plugin>
 ```
-`xU` and `xUU` are the linear and nonlinear drag terms, respectively, in the surge direction. Increase each value to the point of being able to see a visible change in the simulation (muliplying by two seems like a good start). Then, rebuild following Steps 2 & 3.
+`xU` and `xUU` are the linear and nonlinear drag terms, respectively, in the surge direction. Increase the value of each variable to the point of being able to see a visible change in the simulation (muliplying by two seems like a good start). Then, rebuild following Steps 2 & 3.
 
 The WAM-V's driving characteristics should have changed noticeably. If you increased the values as suggested, the WAM-V should seem slower in the surge direction.
 

@@ -1,6 +1,6 @@
 # Tutorials
 
-We recommend following the tutorials in numerical order as each one builds off the last. At the end of these tutorials you will be familiar with Gazebo, ROS, and how to use VRX. 
+We recommend following the tutorials in order as each one builds off the last. At the end of these tutorials you will be familiar with Gazebo, ROS, and how to use VRX. 
 
 ## Introduction to the VRX Simulation Environment
 

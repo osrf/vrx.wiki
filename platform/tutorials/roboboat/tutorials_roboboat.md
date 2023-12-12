@@ -17,9 +17,10 @@ We recommend following the tutorials in order as each one builds off the last. A
 </details>
 
 <details>
-<summary>Running the RoboBoat Example World</summary>
+<summary>Running VRX</summary>
 
 * [Running the RoboBoat Example World](https://github.com/osrf/vrx/wiki/running_vrx_tutorial) (TODO: new tutorial)
+* [Running VRX with the WAM-V](https://github.com/osrf/vrx/wiki/running_vrx_tutorial)
 </details>
 
 ### [Getting Around (new landing page)](https://github.com/osrf/vrx/wiki/roboboat_getting_around_tutorial)

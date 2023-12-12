@@ -25,7 +25,7 @@ We recommend following the tutorials in order as each one builds off the last. A
 
 ### [Getting Around (new landing page)](https://github.com/osrf/vrx/wiki/roboboat_getting_around_tutorial)
 <details>
-<summary>Some simple tutorials for interacting with VRX.</summary>
+<summary>Some simple tutorials for interacting with VRX</summary>
 
 * [Overview (new landing page)](https://github.com/osrf/vrx/wiki/roboboat_getting_around_tutorial)
 * [Loading the Example Vehicle (TODO: new tutorial)](https://github.com/osrf/vrx/wiki/getting_around_tutorial)

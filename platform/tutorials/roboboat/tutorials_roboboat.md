@@ -6,7 +6,7 @@ We recommend following the tutorials in order as each one builds off the last. A
 
 ### [Getting Started with VRX for RoboBoat (new landing page)](https://github.com/osrf/vrx/wiki/roboboat_getting_started_tutorial)
 <details>
-<summary>How to install and run the VRX environment.</summary>
+<summary>How to install the VRX environment</summary>
 
 * [Overview](https://github.com/osrf/vrx/wiki/roboboat_getting_started_tutorial)
 * [Choose Installation Method](https://github.com/osrf/vrx/wiki/installation_method_tutorial)
@@ -36,7 +36,7 @@ We recommend following the tutorials in order as each one builds off the last. A
 
 ### [Customizing RoboBoat (new landing page)](https://github.com/osrf/vrx/wiki/roboboat_customizing_tutorial)
 <details>
-<summary>How to modify the RoboBoat environment and create your own custom vehicle.</summary>
+<summary>How to modify the RoboBoat environment and create your own custom vehicle</summary>
 
 * [Overview (new landing page)](https://github.com/osrf/vrx/wiki/roboboat_customizing_tutorial)
 * [Adding Course Elements](https://github.com/osrf/vrx/wiki/Adding-course-elements_tutorial)

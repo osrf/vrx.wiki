@@ -1,4 +1,4 @@
-This page provides a description of the environment and demonstrates how to spawn a USV in this world. It also assume that you have gone through the [installation_tutorial tutorial](https://github.com/osrf/vrx/wiki/installation_tutorial) and are familiar with the basics of running the Gazebo simulator and ROS development tools.
+This page provides a description of the environment and demonstrates how to spawn a USV in this world. It also assume that you have gone through the [installation tutorial](https://github.com/osrf/vrx/wiki/installation_tutorial) and are familiar with the basics of running the Gazebo simulator and ROS development tools.
 
 ## The Nathan Benderson Park environment
 

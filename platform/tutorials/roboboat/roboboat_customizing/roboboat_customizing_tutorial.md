@@ -1,6 +1,5 @@
 # Overview
-The purpose of this tutorial sequence is to demonstrate how to modify one of the provided Roboboat reference models.
-
+The purpose of this tutorial is to demonstrate how to modify one of the provided Roboboat reference models.
 
 # Creating your custom workspace
 

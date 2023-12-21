@@ -4,7 +4,7 @@ This page provides a description of the environment and demonstrates how to spaw
 
 The venue for the Roboboat competition is Nathan Benderson Park, in Sarasota County, Florida, USA:
 
-![NB Park](https://github.com/osrf/vrx/blob/main/images/nbpark.png)
+![NB Park](images/nbpark.png)
 
 ## Running the empty world
 

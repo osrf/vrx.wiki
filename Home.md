@@ -2,6 +2,17 @@
 This Wiki provides technical documentation and tutorials for the VRX Simulation Environment, as well as virtual events and competitions that the VRX environment supports.
 
 ## The VRX Simulation Environment
+The general-purpose VRX Simulation Environment is an extensible foundation designed to support the design, development and evaluation of uncrewed surface vessel (USV) autonomy.  
+
+* Competitions and Challenges
+  * The Virtual RobotX (VRX) Competitions: [2023](https://github.com/osrf/vrx/wiki/vrx_2023-participation_overview), [2022](https://robotx.org/programs/vrx-competition-2022/), [2019](https://robotx.org/programs/2019-virtual-robotx-competition/)
+  * The 2019 RobotX Interactive Forum Hackathon [(PDF)](https://robonation.org/app/uploads/sites/2/2019/09/2019-RobotX-Interactive-Forum-2019-Program.pdf)
+  * [The Virtual Ocean Robotics Challenge (VORC)](https://www.oceanroboticschallenge.com/)
+* Research and Development: See [citations](https://ieeexplore.ieee.org/document/8962724/citations?tabFilter=papers#citations) of our OCEANS paper.  Specific examples include...
+  * [Deep-Reinforcement-Learning-Based Motion Control for Unmanned Surface Vehicles with Environmental Disturbances](https://ieeexplore.ieee.org/document/10318284)
+  * [Vision-Guided UAV Landing on a Swaying Ocean Platform in Simulation](https://ieeexplore.ieee.org/document/10249476)
+
+
 As of Release 2.0, the VRX Simulation Environment now runs with Gazebo Sim and Ros 2 by default. This is the recommended starting point for new users, and the tutorials linked below assume this configuration.
 
 ## [The VRX 2023 Competition](https://github.com/osrf/vrx/wiki/vrx_2023-participation_overview)

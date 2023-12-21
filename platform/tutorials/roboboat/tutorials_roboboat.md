@@ -33,7 +33,7 @@ We recommend following the tutorials in order as each one builds off the last. A
 * [Overview (new landing page)](https://github.com/osrf/vrx/wiki/roboboat_customizing_tutorial)
 * [Adding Course Elements](https://github.com/osrf/vrx/wiki/Adding-course-elements_tutorial)
 * [Customizing VRX Environmental Parameters](https://github.com/osrf/vrx/wiki/env_params_tutorial)
-* [Customizing a Vehicle (new tutorial)](https://github.com/osrf/vrx/wiki/empty_wamv_tutorial)
+* [Customizing a Vehicle (new tutorial)](https://github.com/osrf/vrx/wiki/roboboat_customizing_tutorial)
 </details>
 
 

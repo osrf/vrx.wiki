@@ -2,22 +2,28 @@
 This Wiki provides technical documentation and tutorials for the VRX Simulation Environment, as well as virtual events and competitions that the VRX environment supports.
 
 ## The VRX Simulation Environment
-The general-purpose VRX Simulation Environment is an extensible foundation designed to support the design, development and evaluation of uncrewed surface vessel (USV) autonomy.  The original impetus for the development of the simulation infrastructure is the following series of competitions:
+## The VRX Simulation Environment
 
-  * The Virtual RobotX (VRX) Competitions: [2023](https://github.com/osrf/vrx/wiki/vrx_2023-participation_overview), [2022](https://robotx.org/programs/vrx-competition-2022/), [2019](https://robotx.org/programs/2019-virtual-robotx-competition/)
-  * The 2019 RobotX Interactive Forum Hackathon [(PDF)](https://robonation.org/app/uploads/sites/2/2019/09/2019-RobotX-Interactive-Forum-2019-Program.pdf)
-  * [The Virtual Ocean Robotics Challenge (VORC)](https://www.oceanroboticschallenge.com/)
+The versatile VRX Simulation Environment serves as an extensible framework dedicated to facilitating the design, development, and evaluation of uncrewed surface vessel (USV) autonomy. Initially conceived to address the demands of various competitions, such as:
 
-Because of the similarities with the [RobotBoat](https://robonation.org/programs/roboboat/), the team has added worlds and models to support teams developing RoboBoat solutions (link coming soon...)
+- [Virtual RobotX (VRX) Competitions 2023](https://github.com/osrf/vrx/wiki/vrx_2023-participation_overview)
+- [2022](https://robotx.org/programs/vrx-competition-2022/)
+- [2019](https://robotx.org/programs/2019-virtual-robotx-competition/)
+- [2019 RobotX Interactive Forum Hackathon (PDF)](https://robonation.org/app/uploads/sites/2/2019/09/2019-RobotX-Interactive-Forum-2019-Program.pdf)
+- [Virtual Ocean Robotics Challenge (VORC)](https://www.oceanroboticschallenge.com/)
 
-Independently, the maritime robotics community has adapted and extended the VRX simulation environment to support innovations in perception, learning and control - as well as new applications for USV capabilities The simulation capability.  See [citations](https://ieeexplore.ieee.org/document/8962724/citations?tabFilter=papers#citations) of our OCEANS paper.  Specific examples include...
-  * [Deep-Reinforcement-Learning-Based Motion Control for Unmanned Surface Vehicles with Environmental Disturbances](https://ieeexplore.ieee.org/document/10318284)
-  * [Dynamic Obstacle Avoidance for USVs Using Cross-Domain Deep Reinforcement Learning and Neural Network Model Predictive Controller](https://www.mdpi.com/1424-8220/23/7/3572)
-  * [Vision-Guided UAV Landing on a Swaying Ocean Platform in Simulation](https://ieeexplore.ieee.org/document/10249476)
-  * [COLREG-Compliant Simulation Environment for Verifying USV Motion Planning Algorithms](https://ieeexplore.ieee.org/document/10244676) with [source code](https://github.com/FieldRoboticsLab/MultiVessel_Simulation)
-  * [Multi-domain inspection of offshore wind farms using an autonomous surface vehicle](https://link.springer.com/article/10.1007/s42452-021-04451-5)
+Given the parallels with [RobotBoat](https://robonation.org/programs/roboboat/), the team has expanded the environment by incorporating worlds and models to specifically support teams engaged in developing RoboBoat solutions (link coming soon...).
 
-As of Release 2.0, the VRX Simulation Environment now runs with Gazebo Sim and Ros 2 by default. This is the recommended starting point for new users, and the tutorials linked below assume this configuration.
+The VRX simulation environment has been embraced by the maritime robotics research and development community, evolving to accommodate advancements in perception, learning, and control, along with exploring novel applications for USV capabilities. Refer to [citations](https://ieeexplore.ieee.org/document/8962724/citations?tabFilter=papers#citations) of our OCEANS paper for further details. Notable examples include:
+
+- [Deep-Reinforcement-Learning-Based Motion Control for Unmanned Surface Vehicles with Environmental Disturbances](https://ieeexplore.ieee.org/document/10318284)
+- [Dynamic Obstacle Avoidance for USVs Using Cross-Domain Deep Reinforcement Learning and Neural Network Model Predictive Controller](https://www.mdpi.com/1424-8220/23/7/3572)
+- [Vision-Guided UAV Landing on a Swaying Ocean Platform in Simulation](https://ieeexplore.ieee.org/document/10249476)
+- [COLREG-Compliant Simulation Environment for Verifying USV Motion Planning Algorithms](https://ieeexplore.ieee.org/document/10244676) with corresponding [source code](https://github.com/FieldRoboticsLab/MultiVessel_Simulation)
+- [Multi-domain inspection of offshore wind farms using an autonomous surface vehicle](https://link.springer.com/article/10.1007/s42452-021-04451-5)
+
+
+As of Release 2.0, the VRX Simulation Environment now runs with Gazebo Sim and ROS 2 by default. This is the recommended starting point for new users, and the tutorials linked below assume this configuration.
 
 ## [The VRX 2023 Competition](https://github.com/osrf/vrx/wiki/vrx_2023-participation_overview)
 The VRX 2023 competition is coming up this fall! Follow the link above for an overview of the competition and information about how to participate.

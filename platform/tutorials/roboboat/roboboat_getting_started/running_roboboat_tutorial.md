@@ -11,7 +11,7 @@ The venue for the Roboboat competition is Nathan Benderson Park, in Sarasota Cou
 This can take some time due to size of the environment. The first time this world is launched, it will also download 3D models from the [vrx collection on Fuel](https://app.ignitionrobotics.org/OpenRobotics/fuel/collections/vrx)
 
 ```
-ros2 launch vrx_gz vrx_environment.launch.py world:=nb_park
+ros2 launch vrx_gz vrx_environment.launch.py world:=nbpark
 ```
 
 ## Adding a vehicle
@@ -28,7 +28,7 @@ To open the world file with one of the example Roboboat vehicles (or your own cu
 
 Launch the modified world:
 ```
-ros2 launch vrx_gz vrx_environment.launch.py world:=nb_park
+ros2 launch vrx_gz vrx_environment.launch.py world:=nbpark
 ```
 
 |Back: [Installing VRX](https://github.com/osrf/vrx/wiki/installation_tutorial)|Top: [Roboboat Tutorials](https://github.com/osrf/vrx/wiki/tutorials_roboboat)|

@@ -22,6 +22,6 @@ curl https://raw.githubusercontent.com/wiki/osrf/vrx/files/my_roboboat/meshes/gp
 For now, this is a very similar model to the RoboBoat01 available in VRX. Let's test it. Open the 
 
 ```bash
-export GZ_SIM_RESOURCE_PATH=:$HOME/gazebo_maritime/models
+export GZ_SIM_RESOURCE_PATH=:$HOME/gazebo_maritime/models:$GZ_SIM_RESOURCE_PATH
 ```
 

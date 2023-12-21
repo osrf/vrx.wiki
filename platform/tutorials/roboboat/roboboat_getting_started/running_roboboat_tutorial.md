@@ -16,7 +16,7 @@ ros2 launch vrx_gz vrx_environment.launch.py world:=nbpark
 
 ## Adding a vehicle
 
-To open the world file with one of the example Roboboat vehicles (or your own custom vehicle), you'll need to add it to the world.  Open the nb_park.sdf file, located in ~/vrx_ws/src/vrx/vrx_gz/worlds, and add the following code block:
+To open the world file with one of the example Roboboat vehicles (or your own custom vehicle), you'll need to add it to the world.  Open the nbpark.sdf file, located in ~/vrx_ws/src/vrx/vrx_gz/worlds, and add the following code block:
 ```
 <!-- RoboBoat 01 -->
 <include>

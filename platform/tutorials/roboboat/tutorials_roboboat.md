@@ -13,7 +13,7 @@ We recommend following the tutorials in order as each one builds off the last. A
 * [Prepare Your System](https://github.com/osrf/vrx/wiki/preparing_system_tutorial)
 * [Alternative: Prepare Your Docker Container](https://github.com/osrf/vrx/wiki/docker_install_tutorial)
 * [Installing VRX](https://github.com/osrf/vrx/wiki/installation_tutorial)
-* [Running the RoboBoat Example World](https://github.com/osrf/vrx/wiki/running_vrx_tutorial) (TODO: new tutorial)
+* [Running the RoboBoat Example World](https://github.com/osrf/vrx/wiki/running_roboboat_tutorial) 
 </details>
 
 ### [Getting Around (new landing page)](https://github.com/osrf/vrx/wiki/roboboat_getting_around_tutorial)

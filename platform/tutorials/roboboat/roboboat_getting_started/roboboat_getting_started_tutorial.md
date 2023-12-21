@@ -8,7 +8,7 @@ The following tutorials are included in this sequence:
 * [Preparing Your System](https://github.com/osrf/vrx/wiki/preparing_system_tutorial)
 * [Alternative: Prepare Your Docker Container](https://github.com/osrf/vrx/wiki/docker_install_tutorial)
 * [Installing VRX](https://github.com/osrf/vrx/wiki/installation_tutorial)
+* [Running the RoboBoat Example World](https://github.com/osrf/vrx/wiki/running_vrx_tutorial) (TODO: new tutorial)
 
-
-|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials_roboboat)|Next: [Choose Installation Method](https://github.com/osrf/vrx/wiki/installation_method_tutorial)|
+|Top: [Roboboat Tutorials](https://github.com/osrf/vrx/wiki/tutorials_roboboat)|Next: [Choose Installation Method](https://github.com/osrf/vrx/wiki/installation_method_tutorial)|
 |:--|--:|

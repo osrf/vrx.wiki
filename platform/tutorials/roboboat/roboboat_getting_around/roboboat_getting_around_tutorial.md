@@ -4,7 +4,6 @@ This sequence introduces the VRX simulation and Roboboat world with some simple 
 ## Contents
 The following tutorials are included in this sequence:
 
-* [Loading the Example Vehicle (TODO: new tutorial)](https://github.com/osrf/vrx/wiki/getting_around_tutorial)
 * [Driving the RoboBoat (TODO: new tutorial)](https://github.com/osrf/vrx/wiki/teleop_tutorial)
 * [Thruster Articulation (TODO: new tutorial)](https://github.com/osrf/vrx/wiki/thruster_articulation_tutorial)
 * [Visualizing with Rviz (TODO: new tutorial)](https://github.com/osrf/vrx/wiki/rviz_tutorial)

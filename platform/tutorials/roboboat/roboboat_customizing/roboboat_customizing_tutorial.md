@@ -7,7 +7,7 @@ Roboboat Customization Tutorials
 ## Contents
 * [Adding Course Elements](https://github.com/osrf/vrx/wiki/Adding-course-elements_tutorial)
 * [Customizing VRX Environmental Parameters](https://github.com/osrf/vrx/wiki/env_params_tutorial)
-* [Creating a custom vehicle (new tutorial)](https://github.com/osrf/vrx/wiki/empty_wamv_tutorial)
+* [Customizing a Vehicle (new tutorial)](https://github.com/osrf/vrx/wiki/empty_wamv_tutorial)
 
 |Top: [Roboboat Tutorials](https://github.com/osrf/vrx/wiki/tutorials_roboboat)|Next: [Adding Course Elements](https://github.com/osrf/vrx/wiki/Adding-course-elements_tutorial)|
 |:--|--:|

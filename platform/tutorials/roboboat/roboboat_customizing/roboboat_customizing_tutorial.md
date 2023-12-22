@@ -35,7 +35,7 @@ Go to your VRX workspace, recompile, and run Gazebo:
 export GZ_SIM_RESOURCE_PATH=:$HOME/gazebo_maritime/models:$GZ_SIM_RESOURCE_PATH
 cd ~/vrx_2023
 colcon build --merge-install
-ros2 launch vrx_gz competition.launch.py world:=nbpark
+ros2 launch vrx_gz vrx_environment.launch.py world:=nbpark
 ```
 
 You should see your model successfully loaded within the Nathan Benderson park.
@@ -68,7 +68,7 @@ Note that we're adding a sensor and a visual. The visual just adds an antenna at
 Let's test our modification in Gazebo:
 
 ```bash
-ros2 launch vrx_gz competition.launch.py world:=nbpark
+ros2 launch vrx_gz vrx_environment.launch.py world:=nbpark
 ```
 
 ![Screenshot from 2023-12-21 21-39-41](https://github.com/osrf/vrx/assets/1440739/dbbf9930-aae7-492c-ba43-8a850f6046bc)

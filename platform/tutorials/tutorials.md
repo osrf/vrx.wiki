@@ -61,7 +61,7 @@ We recommend following the tutorials in order as each one builds off the last. A
 
 ## RoboBoat
 
-### [RoboBoat users](https://github.com/osrf/vrx/wiki/tutorials_roboboat)
+### [RoboBoat overview](https://github.com/osrf/vrx/wiki/tutorials_roboboat)
 <details>
 <summary>How to use VRX if you are a RoboBoat user.</summary>
 

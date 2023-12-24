@@ -1,39 +1,9 @@
-# Welcome to VRX for RoboBoat!
+# Overview
 
-We recommend following the tutorials in order as each one builds off the last. At the end of these tutorials you will be familiar with Gazebo, ROS, and how to work with your RoboBoat model in the VRX environment. 
+We recommend following the tutorials in order as each one builds off the last. At the end of these tutorials you will be familiar with how to work with your RoboBoat model in the VRX environment. 
 
-## Introduction to the VRX Simulation Environment
-
-### [Getting Started with VRX for RoboBoat (new landing page)](https://github.com/osrf/vrx/wiki/roboboat_getting_started_tutorial)
-<details>
-<summary>How to install the VRX environment</summary>
-
-* [Overview](https://github.com/osrf/vrx/wiki/roboboat_getting_started_tutorial)
-* [Choose Installation Method](https://github.com/osrf/vrx/wiki/installation_method_tutorial)
-* [Prepare Your System](https://github.com/osrf/vrx/wiki/preparing_system_tutorial)
-* [Alternative: Prepare Your Docker Container](https://github.com/osrf/vrx/wiki/docker_install_tutorial)
-* [Installing VRX](https://github.com/osrf/vrx/wiki/installation_tutorial)
-* [Running the RoboBoat Example World](https://github.com/osrf/vrx/wiki/running_roboboat_tutorial) 
-</details>
-
-### [Getting Around (new landing page)](https://github.com/osrf/vrx/wiki/roboboat_getting_around_tutorial)
-<details>
-<summary>Some simple tutorials for interacting with VRX</summary>
-
-* [Overview (new landing page)](https://github.com/osrf/vrx/wiki/roboboat_getting_around_tutorial)
-* [Driving the RoboBoat (TODO: new tutorial)](https://github.com/osrf/vrx/wiki/teleop_tutorial)
-* [Thruster Articulation (TODO: new tutorial)](https://github.com/osrf/vrx/wiki/thruster_articulation_tutorial)
-* [Visualizing with Rviz (TODO: new tutorial)](https://github.com/osrf/vrx/wiki/rviz_tutorial)
-</details>
-
-### [Customizing RoboBoat (new landing page)](https://github.com/osrf/vrx/wiki/roboboat_customizing_tutorial)
-<details>
-<summary>How to modify the RoboBoat environment and example vehicles</summary>
-
-* [Overview (new landing page)](https://github.com/osrf/vrx/wiki/roboboat_customizing_tutorial)
-* [Adding Course Elements](https://github.com/osrf/vrx/wiki/Adding-course-elements_tutorial)
-* [Customizing VRX Environmental Parameters](https://github.com/osrf/vrx/wiki/env_params_tutorial)
-* [Customizing a Vehicle (new tutorial)](https://github.com/osrf/vrx/wiki/roboboat_customizing_tutorial)
-</details>
-
-
+## Contents
+* [Overview](https://github.com/osrf/vrx/wiki/tutorials_roboboat)
+* [Running the RoboBoat example world](https://github.com/osrf/vrx/wiki/running_roboboat_tutorial)
+* [Teleoperate your vehicle (ToDo]()
+* [Customize your vehicle](https://github.com/osrf/vrx/wiki/roboboat_customizing_tutorial)

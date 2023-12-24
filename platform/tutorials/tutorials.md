@@ -59,6 +59,18 @@ We recommend following the tutorials in order as each one builds off the last. A
 
 </details>
 
+## RoboBoat
+
+### [RoboBoat users](https://github.com/osrf/vrx/wiki/tutorials_roboboat)
+<details>
+<summary>How to use VRX if you are a RoboBoat user.</summary>
+
+* [Overview](https://github.com/osrf/vrx/wiki/tutorials_roboboat)
+* [Running the RoboBoat example world](https://github.com/osrf/vrx/wiki/running_roboboat_tutorial)
+* [Teleoperate your vehicle](ToDo)
+* [Customize your vehicle](https://github.com/osrf/vrx/wiki/roboboat_customizing_tutorial)
+</details>
+
 ## VRX Competition 2023
 
 ### [How to Participate](https://github.com/osrf/vrx/wiki/vrx_2023-participation_overview)

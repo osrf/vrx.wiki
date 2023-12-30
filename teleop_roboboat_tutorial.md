@@ -1,4 +1,4 @@
-This page provides a description of how to drive the spawned USV. It assumes you've gone through the preceding tutorials regarding [installation](), and [spawning](). It also assumes a basic familiarity with Gazebo.
+This page provides a description of how to drive the spawned USV. It assumes you've gone through the preceding tutorials regarding [installation](https://github.com/osrf/vrx/wiki/installation_tutorial), and [spawning](https://github.com/osrf/vrx/wiki/running_roboboat_tutorial). It also assumes a basic familiarity with Gazebo.
 
 ## Thruster Setup
 The actuators for the boat we spawned in the previous tutorial are defined by the Gazebo Sim [Thruster Class](). While there are a number of ways to control heading, with two thrusters we can simply employ differential thrust.

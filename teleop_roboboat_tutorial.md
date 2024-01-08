@@ -18,10 +18,38 @@ and for the right thruster:
 ```
 ros2 run ros_gz_bridge parameter_bridge /model/roboboat01/joint/right_engine_propeller_joint/cmd_thrust@std_msgs/msg/Float64]gz.msgs.Double
 ```
+#### Test the Bridges
 You can test that the bridges are working by publishing a topic to one or both of the thrusters:
 ```
 ros2 topic pub /model/roboboat01/joint/left_engine_propeller_joint/cmd_thrust std_msgs/msg/Float64 "data: 150"
 ```
 using this command you should see your boat going in circles.
 ### Joystick Teleoperation
-In Progress
+#### Config Adjustment
+To make sure our launch file finds the correct configuration file for our boat, open `/vrx/vrx_gz/launch/usv_joy_teleop.py` and replace
+```
+parameters_file = os.path.join(
+        get_package_share_directory('vrx_gz'),
+        'config', 'wamv.yaml'
+    )
+```
+with 
+```
+parameters_file = os.path.join(
+        get_package_share_directory('vrx_gz'),
+        'config', 'roboboat.yaml'
+    )
+```
+#### Time to Launch
+With both bridge commands running, in a separate terminal launch
+```
+ros2 launch vrx_gz usv_joy_teleop.py
+```
+
+The gamepad drives the left and right thrusters directly - similar to a [differential drive wheeled robot](https://en.wikipedia.org/wiki/Differential_wheeled_robot).
+
+* The `L1` button needs to be pressed all the time in addition to the following commands (dead man's switch),
+* the left stick up/down axis (axis 1) is mapped to the left thruster forward/reverse,
+* the right stick up/down axis (axis 3) is mapped to the right thruster forward/reverse
+
+Therefore, pushing both sticks forward should cause the boat to drive forward.

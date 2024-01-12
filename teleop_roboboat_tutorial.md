@@ -5,7 +5,18 @@ The actuators for the boat we spawned in the previous tutorial are defined by th
 
 ## Launching Teleoperation Nodes
 ### Launch the ROS/Gazebo bridge
-First, launch the environment:
+
+To open the world file with one of the example RoboBoat vehicles (or your own custom vehicle), you'll need to add it to the world.  Open the `nbpark.sdf` file, located in ~/vrx_ws/src/vrx/vrx_gz/worlds, and add the following code block:
+```
+<!-- RoboBoat 01 -->
+<include>
+  <name>roboboat01</name>
+  <pose>-185 1088 0 0 0 0</pose>
+  <uri>roboboat01</uri>
+</include>
+```
+
+Then, launch the environment:
 ```
 ros2 launch vrx_gz vrx_environment.launch.py world:=nbpark
 ```

@@ -26,24 +26,10 @@ ros2 topic pub /model/roboboat01/joint/left_engine_propeller_joint/cmd_thrust st
 using this command you should see your boat going in circles.
 ### Joystick Teleoperation
 #### Config Adjustment
-To make sure our launch file finds the correct configuration file for our boat, open `/vrx/vrx_gz/launch/usv_joy_teleop.py` and replace
-```
-parameters_file = os.path.join(
-        get_package_share_directory('vrx_gz'),
-        'config', 'wamv.yaml'
-    )
-```
-with 
-```
-parameters_file = os.path.join(
-        get_package_share_directory('vrx_gz'),
-        'config', 'roboboat.yaml'
-    )
-```
-#### Time to Launch
+
 With both bridge commands running, in a separate terminal launch
 ```
-ros2 launch vrx_gz usv_joy_teleop.py
+ros2 launch vrx_gz usv_joy_teleop.py teleop_config:=/home/caguero/vrx2023_ws/src/vrx/vrx_gz/config/roboboat.yaml
 ```
 
 The gamepad drives the left and right thrusters directly - similar to a [differential drive wheeled robot](https://en.wikipedia.org/wiki/Differential_wheeled_robot).

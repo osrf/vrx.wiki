@@ -1,1 +1,0 @@
-propulsion_characteristics_tutorial

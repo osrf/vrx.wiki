@@ -21,7 +21,7 @@ This launches an environment with a WAM-V, two articulated aft thrusters, contro
 
 Install the following dependencies:
 ```
-sudo apt install ros-humble-joy-teleop
+sudo apt install ros-jazzy-joy-teleop
 ```
 
 To enable teleoperation using a gamepad, run: 

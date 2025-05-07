@@ -12,7 +12,7 @@ Once you have set up your development environment, the following steps will down
 1. Source your ROS 2 installation.
 
    ```
-   source /opt/ros/humble/setup.bash
+   source /opt/ros/jazzy/setup.bash
    ```
 
 1. Build the workspace

@@ -37,7 +37,7 @@ For example, try changing `wind_mean_velocity` to 5 (m/s) and `wind_direction` t
 Recompile your workspace:
 ```
 cd <VRX_WS>
-GZ_VERSION=garden colcon build --merge-install
+GZ_VERSION=harmonic colcon build --merge-install
 ```
 ### Step 3: Test 
 Launch the simulation:

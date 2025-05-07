@@ -21,9 +21,9 @@ The [system setup tutorials](https://github.com/osrf/vrx/wiki/tutorials) provide
 
 The VRX software support is provided for the following software environment:
 
-- Ubuntu Desktop 22.04 Jammy (64-bit)
-- Gazebo Sim 7.0.0+
-- ROS 2 Humble
+- Ubuntu Desktop 24.04 Jammy (64-bit)
+- Gazebo Sim 8.0.0+ (Gazebo Harmonic)
+- ROS 2 Jazzy
 
 ### Peripherals ###
 

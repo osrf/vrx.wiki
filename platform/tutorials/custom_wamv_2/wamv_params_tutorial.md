@@ -1,7 +1,7 @@
 # Overview
 
 * The WAM-V's behavior is determined by a set of [Gazebo Plugins](https://gazebosim.org/api/sim/8/createsystemplugins.html).
-* The parameters related to hydrodynamics and propulsion characterists are set in two `xacro` files.
+* The parameters related to hydrodynamics and propulsion characteristics are set in two `xacro` files.
 * Hydrodynamic parameters such as drag and added mass are set in `wamv_gazebo_dynamics_plugin.xacro`
 * Propulsion characteristics, such as force limits and linear/nonlinear mapping, are set in `wamv_gazebo_thruster_config.xacro`
 

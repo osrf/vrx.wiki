@@ -35,7 +35,7 @@ It's worth noting that the plugin assumes a cylindrical hull by default, but it 
 Recompile your workspace:
 ```
 cd <VRX_WS>
-GZ_VERSION=garden 
+GZ_VERSION=harmonic 
 colcon build --merge-install
 ```
 ### Step 3: Test 

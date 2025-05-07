@@ -15,15 +15,15 @@ Next clone the dockwater repository itself:
 git clone https://github.com/Field-Robotics-Lab/dockwater.git
 cd dockwater
 ```
-Now build the jammy/humble/garden image:
+Now build the noble/jazzy/harmonic image:
 ```
-./build.bash humble
+./build.bash jazzy
 ```
 
 ## Step 3: Run your container
 If successful, the `build.bash` script will print instructions for running the container. Assuming the default configuration, you should be able to run with the following command:
 ```
-./run.bash dockwater:humble
+./run.bash dockwater:jazzy
 ```
 The `run.bash` script will call Rocker to customize your image. The following customizations are included by default:
 * The image will be configured with the same username and `uid` as your local host, and will mount your home directory so you can work with files in your local host file system.

@@ -1,5 +1,5 @@
 # Install VRX Using a Docker Container
-Instead of installing ROS and other dependencies directly on your host machine, you can use a Docker Container to create the environment you need to build and run the VRX simulation platform. To make this easier, we will rely on NPS's [dockwater repository](https://github.com/Field-Robotics-Lab/dockwater), which contains scripts for building a variety of Docker images that include all the dependencies needed for VRX. 
+Instead of installing ROS and other dependencies directly on your host machine, you can use a Docker Container to create the environment you need to build and run the VRX simulation platform. 
 
 ## Step 1: [Install Dependencies](https://github.com/Field-Robotics-Lab/dockwater/wiki/Install-Dependencies)
 Follow the instructions in the linked page from the dockwater Wiki to prepare your system to build the image. This tutorial will guide you through installation of the following tools:
@@ -7,28 +7,27 @@ Follow the instructions in the linked page from the dockwater Wiki to prepare yo
 * Nvidia-toolkit: Nvidia's software for enabling GPU support from Docker images.
 * Rocker: a Docker wrapper that will help build and run your Docker image so it is correctly configured for your local hardware.
 
-Return to this page when finished.
+## Step 2: Build and run the devel VRX image
 
-## Step 2: Build the Base Image
-Next clone the dockwater repository itself:
+Next clone the VRX repository itself:
 ```
-git clone https://github.com/Field-Robotics-Lab/dockwater.git
-cd dockwater
+git clone https://github.com/osrf/vrx.git
+cd docker
 ```
-Now build the noble/jazzy/harmonic image:
+Now use docker compose to build the development image
 ```
-./build.bash jazzy
+docker compose build devel --with-dependencies
 ```
 
 ## Step 3: Run your container
-If successful, the `build.bash` script will print instructions for running the container. Assuming the default configuration, you should be able to run with the following command:
+Assuming the default configuration, you should be able to run with the following command:
 ```
-./run.bash dockwater:jazzy
+rocker --x11 --nvidia --user --home vrx-devel /bin/bash
 ```
 The `run.bash` script will call Rocker to customize your image. The following customizations are included by default:
 * The image will be configured with the same username and `uid` as your local host, and will mount your home directory so you can work with files in your local host file system.
 * It will also connect to your Nvidia GPU and X windows so you can run Gazebo with accelerated graphics.
-* For a full list of customizations and options available, see the [`run.bash`](https://github.com/Field-Robotics-Lab/dockwater/blob/main/run.bash) script.
+* For a full list of customizations and options available, see the `rocker --help`
 
 Once the image has been customized, the script will then launch a container that you will be able to interact with through a bash shell.
 * If successful, you will now have a terminal running a bash shell inside your container (it may look very similar to the terminal you launched from but the prompt will change to reflect the container ID).

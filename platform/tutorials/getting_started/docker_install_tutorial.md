@@ -24,7 +24,7 @@ Assuming the default configuration, you should be able to run with the following
 ```
 rocker --x11 --nvidia --user --home vrx-devel /bin/bash
 ```
-The `run.bash` script will call Rocker to customize your image. The following customizations are included by default:
+The Rocker command will customize your image. The following customizations are included by default:
 * The image will be configured with the same username and `uid` as your local host, and will mount your home directory so you can work with files in your local host file system.
 * It will also connect to your Nvidia GPU and X windows so you can run Gazebo with accelerated graphics.
 * For a full list of customizations and options available, see the `rocker --help`

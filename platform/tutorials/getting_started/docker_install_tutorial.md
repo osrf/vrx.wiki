@@ -22,11 +22,13 @@ docker compose build devel --with-dependencies
 ## Step 3: Run your container
 Assuming the default configuration, you should be able to run with the following command:
 ```
-rocker --x11 --nvidia --user --home vrx-devel /bin/bash
+rocker --devices /dev/input/js0 --x11 --nvidia --user --home vrx-devel /bin/bash
 ```
+
 The Rocker command will customize your image. The following customizations are included by default:
 * The image will be configured with the same username and `uid` as your local host, and will mount your home directory so you can work with files in your local host file system.
 * It will also connect to your Nvidia GPU and X windows so you can run Gazebo with accelerated graphics.
+* It will allow to use a joystick (if exists)
 * For a full list of customizations and options available, see the `rocker --help`
 
 Once the image has been customized, the script will then launch a container that you will be able to interact with through a bash shell.

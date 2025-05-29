@@ -7,22 +7,10 @@ Follow the instructions in the linked page from the dockwater Wiki to prepare yo
 * Nvidia-toolkit: Nvidia's software for enabling GPU support from Docker images.
 * Rocker: a Docker wrapper that will help build and run your Docker image so it is correctly configured for your local hardware.
 
-## Step 2: Build and run the devel VRX image
-
-Next clone the VRX repository itself:
-```
-git clone https://github.com/osrf/vrx.git
-cd docker
-```
-Now use docker compose to build the development image
-```
-docker compose build devel --with-dependencies
-```
-
-## Step 3: Run your container
+## Step 2: Run your container
 Assuming the default configuration, you should be able to run with the following command:
 ```
-rocker --devices /dev/input/js0 --x11 --nvidia --user --home vrx-devel /bin/bash
+rocker --devices /dev/input/js0 --x11 --nvidia --user --home ghcr.io/osrf/vrx-devel:latest /bin/bash
 ```
 
 The Rocker command will customize your image. The following customizations are included by default:

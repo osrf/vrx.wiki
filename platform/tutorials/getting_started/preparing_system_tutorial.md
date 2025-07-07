@@ -8,7 +8,7 @@ Follow the installation instructions provided and return here when finished:
 
 ## Step 2: Install additional dependencies:
 ```
-sudo apt install python3-sdformat14 ros-jazzy-xacro
+sudo apt install python3-sdformat14 ros-jazzy-xacro ros-jazzy-ros-gz-interfaces
 ```
 
 |Back: [Choose Installation Method](https://github.com/osrf/vrx/wiki/installation_method_tutorial)|Top: [VRX Tutorials](https://github.com/osrf/vrx/wiki/tutorials)|Next: [Installing VRX](https://github.com/osrf/vrx/wiki/installation_tutorial)|

@@ -10,7 +10,7 @@ Follow the instructions in the linked page from the dockwater Wiki to prepare yo
 ## Step 2: Run your container
 Assuming the default configuration, you should be able to run with the following command:
 ```
-rocker --devices /dev/input/js0 --x11 --nvidia --user --home ghcr.io/osrf/vrx-devel:latest /bin/bash
+rocker --pull --devices /dev/input/js0 --x11 --nvidia --user --home ghcr.io/osrf/vrx-devel:latest /bin/bash
 ```
 
 The Rocker command will customize your image. The following customizations are included by default:

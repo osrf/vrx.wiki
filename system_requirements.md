@@ -9,7 +9,7 @@ In order to run VRX we recommend the following minimum hardware:
 
 - Modern multi-core CPU, e.g. Intel Core i5
 - 8 Gb of RAM
-- Nvidia Graphics Card, e.g. Nvidia GTX 650
+- Nvidia Graphics Card, e.g. Nvidia RTX 3060
 
 Though other hardware configurations may be possible, we only offer official support for systems meeting the above specifications.
 

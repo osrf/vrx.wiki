@@ -3,7 +3,13 @@ This Wiki provides technical documentation and tutorials for the VRX Simulation 
 
 ## The VRX Simulation Environment
 
-The versatile VRX Simulation Environment serves as an extensible framework dedicated to facilitating the design, development, and evaluation of uncrewed surface vessel (USV) autonomy. Initially conceived to address the demands of various competitions, such as:
+The versatile VRX Simulation Environment serves as an extensible framework dedicated to facilitating the design, development, and evaluation of uncrewed surface vessel (USV) autonomy.
+
+## [Tutorials](https://github.com/osrf/vrx/wiki/tutorials)
+How to use the VRX Simulation Environment.
+
+## Competitions
+VRX was initially conceived to address the demands of various competitions, such as:
 
 - [2023 Virtual RobotX (VRX) Competition](https://github.com/osrf/vrx/wiki/vrx_2023-participation_overview)
 - [2022 Virtual RobotX (VRX) Competition](https://robotx.org/programs/vrx-competition-2022/)
@@ -11,7 +17,9 @@ The versatile VRX Simulation Environment serves as an extensible framework dedic
 - [2019 Virtual RobotX (VRX) Competition](https://robotx.org/programs/2019-virtual-robotx-competition/)
 - [2019 RobotX Interactive Forum Hackathon (PDF)](https://robonation.org/app/uploads/sites/2/2019/09/2019-RobotX-Interactive-Forum-2019-Program.pdf)
 
-Given the parallels with [RobotBoat](https://robonation.org/programs/roboboat/), the team has expanded the environment by incorporating worlds and models to specifically support teams engaged in developing [roboboat solutions](https://github.com/osrf/vrx/wiki/tutorials#roboboat).
+Given the parallels with [RobotBoat](https://robonation.org/programs/roboboat/), the team has expanded the environment by incorporating worlds and models to specifically support teams engaged in developing [RoboBoat solutions](https://github.com/osrf/vrx/wiki/tutorials#roboboat).
+
+## Research
 
 The VRX simulation environment has been embraced by the maritime robotics research and development community, evolving to accommodate advancements in perception, learning, and control, along with exploring novel applications for USV capabilities. Refer to [citations](https://ieeexplore.ieee.org/document/8962724/citations?tabFilter=papers#citations) of our OCEANS paper for further details. Notable examples include:
 
@@ -23,9 +31,6 @@ The VRX simulation environment has been embraced by the maritime robotics resear
 
 
 As of Release 2.0, the VRX Simulation Environment now runs with Gazebo Sim and ROS 2 by default. This is the recommended starting point for new users, and the tutorials linked below assume this configuration.
-
-## [Tutorials](https://github.com/osrf/vrx/wiki/tutorials)
-How to use the VRX Simulation Environment.
 
 ## VRX Classic
 Users who wish to maintain compatibility with Gazebo Classic and ROS 1 may do so by building against the `gazebo_classic` branch of this repository. 

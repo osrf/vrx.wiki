@@ -11,7 +11,7 @@ The versatile VRX Simulation Environment serves as an extensible framework dedic
 - [2019 Virtual RobotX (VRX) Competition](https://robotx.org/programs/2019-virtual-robotx-competition/)
 - [2019 RobotX Interactive Forum Hackathon (PDF)](https://robonation.org/app/uploads/sites/2/2019/09/2019-RobotX-Interactive-Forum-2019-Program.pdf)
 
-Given the parallels with [RobotBoat](https://robonation.org/programs/roboboat/), the team has expanded the environment by incorporating worlds and models to specifically support teams engaged in developing RoboBoat solutions (link coming soon...).
+Given the parallels with [RobotBoat](https://robonation.org/programs/roboboat/), the team has expanded the environment by incorporating worlds and models to specifically support teams engaged in developing [roboboat solutions](https://github.com/osrf/vrx/wiki/tutorials#roboboat).
 
 The VRX simulation environment has been embraced by the maritime robotics research and development community, evolving to accommodate advancements in perception, learning, and control, along with exploring novel applications for USV capabilities. Refer to [citations](https://ieeexplore.ieee.org/document/8962724/citations?tabFilter=papers#citations) of our OCEANS paper for further details. Notable examples include:
 

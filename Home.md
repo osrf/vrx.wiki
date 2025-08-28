@@ -30,7 +30,7 @@ How to use the VRX Simulation Environment.
 ## VRX Classic
 Users who wish to maintain compatibility with Gazebo Classic and ROS 1 may do so by building against the `gazebo_classic` branch of this repository. 
 * [Click here to access the Wiki pages for VRX Classic.](https://github.com/osrf/vrx/wiki/VRX-Classic-Home)
-* **Important**: We will be transitioning the `gazebo_classic` branch from an officially supported branch to a community supported branch by Spring 2023.
+* **Important**: We transitioned the `gazebo_classic` branch from an officially supported branch to a community supported branch by Spring 2023.
 
 ## How to Cite
 

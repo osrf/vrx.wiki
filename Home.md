@@ -30,7 +30,7 @@ The VRX simulation environment has been embraced by the maritime robotics resear
 - [Multi-domain inspection of offshore wind farms using an autonomous surface vehicle](https://link.springer.com/article/10.1007/s42452-021-04451-5)
 
 
-As of Release 2.0, the VRX Simulation Environment now runs with Gazebo Sim and ROS 2 by default. This is the recommended starting point for new users, and the tutorials linked below assume this configuration.
+As of Release 3.0, the VRX Simulation Environment now runs with Gazebo Sim Harmonic and ROS 2 Jazzy by default. This is the recommended starting point for new users, and the tutorials linked below assume this configuration.
 
 ## VRX Classic
 Users who wish to maintain compatibility with Gazebo Classic and ROS 1 may do so by building against the `gazebo_classic` branch of this repository. 

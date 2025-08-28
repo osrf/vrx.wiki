@@ -5,11 +5,11 @@ This Wiki provides technical documentation and tutorials for the VRX Simulation 
 
 The versatile VRX Simulation Environment serves as an extensible framework dedicated to facilitating the design, development, and evaluation of uncrewed surface vessel (USV) autonomy. Initially conceived to address the demands of various competitions, such as:
 
-- [Virtual RobotX (VRX) Competitions 2023](https://github.com/osrf/vrx/wiki/vrx_2023-participation_overview)
-- [2022](https://robotx.org/programs/vrx-competition-2022/)
-- [2019](https://robotx.org/programs/2019-virtual-robotx-competition/)
+- [2023 Virtual RobotX (VRX) Competition](https://github.com/osrf/vrx/wiki/vrx_2023-participation_overview)
+- [2022 Virtual RobotX (VRX) Competition](https://robotx.org/programs/vrx-competition-2022/)
+- 2020 Virtual Ocean Robotics Challenge (VORC)
+- [2019 Virtual RobotX (VRX) Competition](https://robotx.org/programs/2019-virtual-robotx-competition/)
 - [2019 RobotX Interactive Forum Hackathon (PDF)](https://robonation.org/app/uploads/sites/2/2019/09/2019-RobotX-Interactive-Forum-2019-Program.pdf)
-- [Virtual Ocean Robotics Challenge (VORC)](https://www.oceanroboticschallenge.com/)
 
 Given the parallels with [RobotBoat](https://robonation.org/programs/roboboat/), the team has expanded the environment by incorporating worlds and models to specifically support teams engaged in developing RoboBoat solutions (link coming soon...).
 

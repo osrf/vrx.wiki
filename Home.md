@@ -24,9 +24,6 @@ The VRX simulation environment has been embraced by the maritime robotics resear
 
 As of Release 2.0, the VRX Simulation Environment now runs with Gazebo Sim and ROS 2 by default. This is the recommended starting point for new users, and the tutorials linked below assume this configuration.
 
-## [The VRX 2023 Competition](https://github.com/osrf/vrx/wiki/vrx_2023-participation_overview)
-The VRX 2023 competition is coming up this fall! Follow the link above for an overview of the competition and information about how to participate.
-
 ## [Tutorials](https://github.com/osrf/vrx/wiki/tutorials)
 How to use the VRX Simulation Environment.
 

@@ -4,7 +4,7 @@
 * The coefficients of this plugin characterize the linear and nonlinear drag on the WAM-V.
 * The buoyancy model we use for our default USV is implemented via our [Surface plugin](https://github.com/osrf/vrx/blob/main/vrx_gz/src/Surface.hh).
 * This simulates buoyancy of objects at the surface of a fluid. 
-* We attach an instance to each of Surface plugin to each hull, and an instance of the Simple Hydrodynamics plugin to the whole boat (`wamv_gazebo_dynamics_plugin.xacro`).
+* We attach an instance of the Surface plugin to each hull, and an instance of the Simple Hydrodynamics plugin to the whole boat (`wamv_gazebo_dynamics_plugin.xacro`).
 
 ## Steps
 
